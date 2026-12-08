@@ -2123,5 +2123,1202 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ha",
+  "file": "Human_Action.pdf",
+  "title": "Human Action: A Treatise on Economics (Scholar's Edition)",
+  "short": "HA",
+  "author": "Ludwig von Mises",
+  "offset": 37,
+  "end": 881,
+  "runningHeads": [
+   "Human Action",
+   "Introduction",
+   "Acting Man",
+   "The Epistemological ",
+   "Economics and the Re",
+   "A First Analysis of ",
+   "Time",
+   "Uncertainty",
+   "Action Within the Wo",
+   "Human Society",
+   "The Role of Ideas",
+   "Exchange Within Soci",
+   "Valuation Without Ca",
+   "The Sphere of Econom",
+   "Monetary Calculation",
+   "The Scope and Method",
+   "The Market",
+   "Prices",
+   "Indirect Exchange",
+   "Action in the Passin",
+   "The Rate of Interest",
+   "Interest, Credit Exp",
+   "Work and Wages",
+   "The Nonhuman Origina",
+   "The Data of the Mark",
+   "Harmony and Conflict",
+   "The Imaginary Constr",
+   "The Impossibility of",
+   "The Government and t",
+   "Interference by Taxa",
+   "Restriction of Produ",
+   "Interference with th",
+   "Currency and Credit ",
+   "Confiscation and Red",
+   "Syndicalism and Corp",
+   "The Economics of War",
+   "The Welfare Principl",
+   "The Crisis of Interv",
+   "The Nondescript Char",
+   "The Place of Economi",
+   "Economics and the Es"
+  ],
+  "headRegex": "^(\\d+\\s+)?H\\w{2,5}\\s?\\w? ?Ac\\w{2,5}(\\s+\\d+)?$|^\\d{1,3}$",
+  "ocrFix": true,
+  "chapters": [
+   {
+    "key": "intro",
+    "num": 0,
+    "part": "",
+    "title": "Introduction",
+    "start": 1,
+    "sections": [
+     {
+      "title": "1. Economics and Praxeology",
+      "page": 1
+     },
+     {
+      "title": "2. The Epistemological Problem of a General Theory of Human Action",
+      "page": 4
+     },
+     {
+      "title": "3. Economic Theory and the Practice of Human Action",
+      "page": 7
+     },
+     {
+      "title": "4. RCsumC",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "key": "ch1",
+    "num": 1,
+    "part": "Part One: Human Action",
+    "title": "Acting Man",
+    "start": 11,
+    "sections": [
+     {
+      "title": "1. Purposeful Action and Animal Reaction",
+      "page": 11
+     },
+     {
+      "title": "2. The Prerequisites of Human Action",
+      "page": 13
+     },
+     {
+      "title": "3. Human Action as an Ultimate Given",
+      "page": 13
+     },
+     {
+      "title": "4. Rationality and Irrationality; Subjectivism and Objectivity of Praxeological Research",
+      "page": 13
+     },
+     {
+      "title": "5. Causality as a Requirement of Action",
+      "page": 22
+     },
+     {
+      "title": "6. The Alter Ego",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "key": "ch2",
+    "num": 2,
+    "part": "Part One: Human Action",
+    "title": "The Epistemological Problems of the Sciences of Human Action",
+    "start": 30,
+    "sections": [
+     {
+      "title": "1. Praxeology and History",
+      "page": 30
+     },
+     {
+      "title": "2. The Formal and Aprioristic Character of Praxeology",
+      "page": 32
+     },
+     {
+      "title": "3. The A Priori and Reality",
+      "page": 38
+     },
+     {
+      "title": "4. The Principle of hiethodological Individualism",
+      "page": 38
+     },
+     {
+      "title": "5. The Principle of Methodological Singularism",
+      "page": 41
+     },
+     {
+      "title": "6. The Individual and Changing Features of Human",
+      "page": 46
+     },
+     {
+      "title": "7. The Scope and the Specific Method of History",
+      "page": 47
+     },
+     {
+      "title": "8. Conception and Understanding hTaturalHistory and Human History",
+      "page": 51
+     },
+     {
+      "title": "9. On Ideal Types",
+      "page": 59
+     },
+     {
+      "title": "10. The Procedure of Economics",
+      "page": 64
+     },
+     {
+      "title": "11. The Limitations on Praxeological Concepts",
+      "page": 69
+     }
+    ]
+   },
+   {
+    "key": "ch3",
+    "num": 3,
+    "part": "Part One: Human Action",
+    "title": "Economics and the Revolt Against Reason",
+    "start": 72,
+    "sections": [
+     {
+      "title": "1. The Revolt Against Reason",
+      "page": 72
+     },
+     {
+      "title": "2. The Logical Aspect of Polylogism",
+      "page": 75
+     },
+     {
+      "title": "3. The Praxeological Aspect of Palylogism",
+      "page": 77
+     },
+     {
+      "title": "4. Racial Polylogism",
+      "page": 84
+     },
+     {
+      "title": "5. Polylogism and Understanding",
+      "page": 87
+     },
+     {
+      "title": "6. The Case for Reason",
+      "page": 89
+     }
+    ]
+   },
+   {
+    "key": "ch4",
+    "num": 4,
+    "part": "Part One: Human Action",
+    "title": "A First Analysis of the Category of Action",
+    "start": 92,
+    "sections": [
+     {
+      "title": "1. Ends and Means",
+      "page": 92
+     },
+     {
+      "title": "2. The ScaIe of Value",
+      "page": 92
+     },
+     {
+      "title": "3. The Scale of Needs",
+      "page": 96
+     },
+     {
+      "title": "4. Action as an Exchange",
+      "page": 97
+     }
+    ]
+   },
+   {
+    "key": "ch5",
+    "num": 5,
+    "part": "Part One: Human Action",
+    "title": "Time",
+    "start": 99,
+    "sections": [
+     {
+      "title": "1. The Temporal Character of Praxeology",
+      "page": 99
+     },
+     {
+      "title": "2. Past, Present, and Future",
+      "page": 100
+     },
+     {
+      "title": "3. The Economization of Time",
+      "page": 101
+     },
+     {
+      "title": "4. The Temporal ReIation Between Actions",
+      "page": 101
+     }
+    ]
+   },
+   {
+    "key": "ch6",
+    "num": 6,
+    "part": "Part One: Human Action",
+    "title": "Uncertainty",
+    "start": 105,
+    "sections": [
+     {
+      "title": "1. Encertainty and Acting",
+      "page": 105
+     },
+     {
+      "title": "2. The Meaningof",
+      "page": 106
+     },
+     {
+      "title": "3. Class Probability",
+      "page": 107
+     },
+     {
+      "title": "4. Case Probability",
+      "page": 110
+     },
+     {
+      "title": "5. Numerical Evaluation of Case Probability",
+      "page": 113
+     },
+     {
+      "title": "6. Betting, Gambling, and Playing Games",
+      "page": 115
+     },
+     {
+      "title": "7. Praxeological Prediction",
+      "page": 115
+     }
+    ]
+   },
+   {
+    "key": "ch7",
+    "num": 7,
+    "part": "Part One: Human Action",
+    "title": "Action Within the World",
+    "start": 119,
+    "sections": [
+     {
+      "title": "1. The Law of Marginal Utility",
+      "page": 119
+     },
+     {
+      "title": "2. Human Labor as a Means fying Labor",
+      "page": 131
+     },
+     {
+      "title": "3. Production",
+      "page": 131
+     }
+    ]
+   },
+   {
+    "key": "ch8",
+    "num": 8,
+    "part": "Part Two: Action Within the Framework of Society",
+    "title": "Human Society",
+    "start": 143,
+    "sections": [
+     {
+      "title": "1. Human Cooperation",
+      "page": 143
+     },
+     {
+      "title": "2. A Critique of the Holistic and Metaphysical View of Society",
+      "page": 145
+     },
+     {
+      "title": "3. The Division of Labor",
+      "page": 145
+     },
+     {
+      "title": "4. The Ricardian Law of Association",
+      "page": 158
+     },
+     {
+      "title": "5. The Effects of the Division of Labor",
+      "page": 163
+     },
+     {
+      "title": "6. The Individual Within Society",
+      "page": 164
+     },
+     {
+      "title": "7. The Great Society",
+      "page": 168
+     },
+     {
+      "title": "8. The Instinct of Agression and Destruction",
+      "page": 168
+     }
+    ]
+   },
+   {
+    "key": "ch9",
+    "num": 9,
+    "part": "Part Two: Action Within the Framework of Society",
+    "title": "The Role of Ideas",
+    "start": 177,
+    "sections": [
+     {
+      "title": "1. Human Reason",
+      "page": 177
+     },
+     {
+      "title": "2. World View and Ideology",
+      "page": 178
+     },
+     {
+      "title": "3. Might",
+      "page": 188
+     },
+     {
+      "title": "4. Meliorism and the Idea of Progress",
+      "page": 192
+     }
+    ]
+   },
+   {
+    "key": "ch10",
+    "num": 10,
+    "part": "Part Two: Action Within the Framework of Society",
+    "title": "Exchange Within Society",
+    "start": 195,
+    "sections": [
+     {
+      "title": "1. Autistic Exchange and Interpersonal Exchange",
+      "page": 195
+     },
+     {
+      "title": "2. Contractual Bonds and Hegemonic Bonds",
+      "page": 196
+     },
+     {
+      "title": "3. Calculative Action",
+      "page": 199
+     }
+    ]
+   },
+   {
+    "key": "ch11",
+    "num": 11,
+    "part": "Part Three: Economic Calculation",
+    "title": "Valuation Without Calculation",
+    "start": 201,
+    "sections": [
+     {
+      "title": "1. The Gradation of the Means",
+      "page": 201
+     },
+     {
+      "title": "2. The Barter-Fiction of the Elementary Theory of",
+      "page": 202
+     },
+     {
+      "title": "3. The Problem of Economic Calculation",
+      "page": 207
+     },
+     {
+      "title": "4. Economic Calculation and the Market",
+      "page": 207
+     }
+    ]
+   },
+   {
+    "key": "ch12",
+    "num": 12,
+    "part": "Part Three: Economic Calculation",
+    "title": "The Sphere of Economic Calculation",
+    "start": 213,
+    "sections": [
+     {
+      "title": "1. The Character of the Monetary Entries",
+      "page": 213
+     },
+     {
+      "title": "2. The Limits of Economic Calculation",
+      "page": 215
+     },
+     {
+      "title": "3. The Changeability of Prices",
+      "page": 218
+     },
+     {
+      "title": "4. Stabilization",
+      "page": 220
+     },
+     {
+      "title": "5. The Root of the Stabilization Idea",
+      "page": 225
+     }
+    ]
+   },
+   {
+    "key": "ch13",
+    "num": 13,
+    "part": "Part Three: Economic Calculation",
+    "title": "Monetary Calculation as a Tool of Action",
+    "start": 230,
+    "sections": [
+     {
+      "title": "1. Monetary Calculation as a Method of Thinking",
+      "page": 230
+     },
+     {
+      "title": "2. Economic Calculation and the Science of Human",
+      "page": 230
+     }
+    ]
+   },
+   {
+    "key": "ch14",
+    "num": 14,
+    "part": "Part Four: Catallactics",
+    "title": "The Scope and Method of Catallactics",
+    "start": 233,
+    "sections": [
+     {
+      "title": "1. The Delimitation of the CataIlactic Problems",
+      "page": 233
+     },
+     {
+      "title": "2. The Method of Imaginary Constructions",
+      "page": 237
+     },
+     {
+      "title": "3. The Pure Market Economy",
+      "page": 238
+     },
+     {
+      "title": "4. The Autistic Economy",
+      "page": 244
+     },
+     {
+      "title": "5. The State of Rest and the Evenly Rotating Economy",
+      "page": 245
+     },
+     {
+      "title": "6. The Stationary Economy",
+      "page": 251
+     },
+     {
+      "title": "7. The Integration of Catallactic Functions",
+      "page": 252
+     }
+    ]
+   },
+   {
+    "key": "ch15",
+    "num": 15,
+    "part": "Part Four: Catallactics",
+    "title": "The Market",
+    "start": 258,
+    "sections": []
+   },
+   {
+    "key": "ch16",
+    "num": 16,
+    "part": "Part Four: Catallactics",
+    "title": "Prices",
+    "start": 324,
+    "sections": [
+     {
+      "title": "1. The Pricing Process",
+      "page": 324
+     },
+     {
+      "title": "2. Valuation and Appraisement",
+      "page": 328
+     },
+     {
+      "title": "4. Cost Accounting",
+      "page": 336
+     },
+     {
+      "title": "5. Logical Catallactics Versus Mathematical Catallactics",
+      "page": 347
+     },
+     {
+      "title": "6. Monopoly Prices",
+      "page": 354
+     },
+     {
+      "title": "7. Good Will",
+      "page": 361
+     },
+     {
+      "title": "8. Monopoly of Demand",
+      "page": 380
+     },
+     {
+      "title": "9. Consumption as Affected by Monopoly Prices",
+      "page": 381
+     },
+     {
+      "title": "10. Price Discrimination on the Part of the Seller",
+      "page": 385
+     },
+     {
+      "title": "11. 1 Price Discrimination on the Part of the Buyer",
+      "page": 385
+     },
+     {
+      "title": "12. 2 The Connexity of Prices",
+      "page": 385
+     },
+     {
+      "title": "13. 3 Prices and Income",
+      "page": 390
+     },
+     {
+      "title": "14. Prices and Production",
+      "page": 391
+     },
+     {
+      "title": "15. The Chimera of Nonmarket Prices",
+      "page": 392
+     }
+    ]
+   },
+   {
+    "key": "ch17",
+    "num": 17,
+    "part": "Part Four: Catallactics",
+    "title": "Indirect Exchange",
+    "start": 395,
+    "sections": []
+   },
+   {
+    "key": "ch18",
+    "num": 18,
+    "part": "Part Four: Catallactics",
+    "title": "Action in the Passing of Time",
+    "start": 476,
+    "sections": [
+     {
+      "title": "1. Perspective in the Valuation of Time Periods",
+      "page": 476
+     },
+     {
+      "title": "2. Time Preference as an Essential Requisite of Action",
+      "page": 480
+     },
+     {
+      "title": "3. Capital Goods",
+      "page": 481
+     },
+     {
+      "title": "4. Period of Prodction,Waiting Time, and Period of",
+      "page": 481
+     },
+     {
+      "title": "5. The Convertibility of Capital Goods",
+      "page": 499
+     },
+     {
+      "title": "6. The Influence of the Past Upon Action",
+      "page": 502
+     },
+     {
+      "title": "7. Accumulation, Maintenance, and Consumption of",
+      "page": 511
+     },
+     {
+      "title": "8. The Mobility of the Investor",
+      "page": 514
+     },
+     {
+      "title": "9. Money and Capital; Saving and Investment",
+      "page": 517
+     }
+    ]
+   },
+   {
+    "key": "ch19",
+    "num": 19,
+    "part": "Part Four: Catallactics",
+    "title": "The Rate of Interest",
+    "start": 521,
+    "sections": [
+     {
+      "title": "1. The Phenomenon of Interest",
+      "page": 521
+     },
+     {
+      "title": "2. The Height of Interest Rates",
+      "page": 529
+     },
+     {
+      "title": "3. Originary Intercst in the Changing Economy",
+      "page": 529
+     },
+     {
+      "title": "4. The Computation of Interest",
+      "page": 533
+     }
+    ]
+   },
+   {
+    "key": "ch20",
+    "num": 20,
+    "part": "Part Four: Catallactics",
+    "title": "Interest, Credit Expansion, and the Trade Cycle",
+    "start": 535,
+    "sections": [
+     {
+      "title": "1. The Problens ket Katc of Interest",
+      "page": 535
+     },
+     {
+      "title": "2. The Price Premium as a Component of the Gross",
+      "page": 538
+     },
+     {
+      "title": "3. The Loan Market",
+      "page": 538
+     },
+     {
+      "title": "4. The Effects of Changes in the Money Relation Upon",
+      "page": 540
+     },
+     {
+      "title": "5. The Gross Market Rate of Interest as Affected by",
+      "page": 540
+     },
+     {
+      "title": "6. The Gross Market Rate of Interest as Affected bv",
+      "page": 540
+     },
+     {
+      "title": "7. The Monetary or Circulation Credit Theory of the",
+      "page": 568
+     },
+     {
+      "title": "8. Th rence of the Trade Cycle",
+      "page": 568
+     }
+    ]
+   },
+   {
+    "key": "ch21",
+    "num": 21,
+    "part": "Part Four: Catallactics",
+    "title": "Work and Wages",
+    "start": 584,
+    "sections": [
+     {
+      "title": "1. Introversive Labor and Extroversive Labor",
+      "page": 584
+     },
+     {
+      "title": "2. Joy and Tedium of Labor",
+      "page": 585
+     },
+     {
+      "title": "3. Wages",
+      "page": 585
+     },
+     {
+      "title": "4. Catallactic Unemployment",
+      "page": 595
+     },
+     {
+      "title": "5. Gross Wage Rates and Net Wage Rates",
+      "page": 598
+     },
+     {
+      "title": "6. Wages and Subsistence",
+      "page": 600
+     },
+     {
+      "title": "7. The Supply of Labor as Affected by the Disutility of Labor",
+      "page": 600
+     },
+     {
+      "title": "8. Wage Rates as Affected by the Vicissitudes of the",
+      "page": 600
+     },
+     {
+      "title": "9. The Labor Market",
+      "page": 620
+     }
+    ]
+   },
+   {
+    "key": "ch22",
+    "num": 22,
+    "part": "Part Four: Catallactics",
+    "title": "The Nonhuman Original Factors of Production",
+    "start": 631,
+    "sections": [
+     {
+      "title": "1. General Observations Concerning the Theory of",
+      "page": 631
+     },
+     {
+      "title": "2. The Time Factor in Land Utilization",
+      "page": 634
+     },
+     {
+      "title": "3. The Submarginal Land",
+      "page": 636
+     },
+     {
+      "title": "4. The Land as Standing Room",
+      "page": 638
+     },
+     {
+      "title": "5. The Prices of Land",
+      "page": 639
+     },
+     {
+      "title": "6. The Theory and the Data",
+      "page": 639
+     },
+     {
+      "title": "7. The Role of Power",
+      "page": 639
+     },
+     {
+      "title": "8. The Historical Role of War and Conquest",
+      "page": 639
+     },
+     {
+      "title": "9. The Period of Adjustment",
+      "page": 639
+     },
+     {
+      "title": "10. The Limits of Property Rights and the Problems of",
+      "page": 639
+     }
+    ]
+   },
+   {
+    "key": "ch23",
+    "num": 23,
+    "part": "Part Four: Catallactics",
+    "title": "The Data of the Market",
+    "start": 642,
+    "sections": []
+   },
+   {
+    "key": "ch24",
+    "num": 24,
+    "part": "Part Four: Catallactics",
+    "title": "Harmony and Conflict of Interests",
+    "start": 660,
+    "sections": [
+     {
+      "title": "1. The Ultimate Source of Profit and Loss on the",
+      "page": 660
+     },
+     {
+      "title": "2. The Harmony of the \"Rightly Understood\" Inter",
+      "page": 669
+     },
+     {
+      "title": "3. Private Property",
+      "page": 678
+     },
+     {
+      "title": "4. The Conflicts of Our Age",
+      "page": 680
+     }
+    ]
+   },
+   {
+    "key": "ch25",
+    "num": 25,
+    "part": "Part Five: Social Cooperation Without a Market",
+    "title": "The Imaginary Construction of a Socialist Society",
+    "start": 685,
+    "sections": [
+     {
+      "title": "1. The Historical Origin of the Socialist Idea",
+      "page": 685
+     },
+     {
+      "title": "2. The Socialist Doctrine",
+      "page": 689
+     },
+     {
+      "title": "3. The Praxeological Character of Socialism",
+      "page": 691
+     }
+    ]
+   },
+   {
+    "key": "ch26",
+    "num": 26,
+    "part": "Part Five: Social Cooperation Without a Market",
+    "title": "The Impossibility of Economic Calculation Under Socialism",
+    "start": 694,
+    "sections": [
+     {
+      "title": "1. The Problem",
+      "page": 694
+     },
+     {
+      "title": "2. Past Failures to Conceive the Problem",
+      "page": 697
+     },
+     {
+      "title": "3. Recent Suggestions for Socialist Economic Calculation",
+      "page": 699
+     },
+     {
+      "title": "4. Trial and Error",
+      "page": 700
+     },
+     {
+      "title": "5. The Quasi-market",
+      "page": 701
+     },
+     {
+      "title": "6. The Differential Equations of Mathematical Economics",
+      "page": 701
+     }
+    ]
+   },
+   {
+    "key": "ch27",
+    "num": 27,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "The Government and the Market",
+    "start": 712,
+    "sections": [
+     {
+      "title": "1. The Idea of a Third System",
+      "page": 712
+     },
+     {
+      "title": "2. The Delimitation of Governmental Functions",
+      "page": 715
+     },
+     {
+      "title": "3. Righteousness as the Ultimate Standard of the Individual's Actions",
+      "page": 719
+     },
+     {
+      "title": "4. The Meaning of Laissez Faire",
+      "page": 725
+     },
+     {
+      "title": "5. Direct Government Interference with Consumption",
+      "page": 727
+     }
+    ]
+   },
+   {
+    "key": "ch28",
+    "num": 28,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "Interference by Taxation",
+    "start": 730,
+    "sections": [
+     {
+      "title": "1. The Neutral Tax",
+      "page": 730
+     },
+     {
+      "title": "2. The Total Tax",
+      "page": 731
+     },
+     {
+      "title": "3. Fiscal and Nonfiscal Objectives of Taxation",
+      "page": 733
+     },
+     {
+      "title": "4. The Three Classes of Tax Interventionism",
+      "page": 734
+     }
+    ]
+   },
+   {
+    "key": "ch29",
+    "num": 29,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "Restriction of Production",
+    "start": 736,
+    "sections": [
+     {
+      "title": "1. The Kature of Restriction",
+      "page": 736
+     },
+     {
+      "title": "2. The Prize of Restriction",
+      "page": 737
+     },
+     {
+      "title": "3. Restriction as a Privilege",
+      "page": 741
+     },
+     {
+      "title": "4. Restriction as an Economic System",
+      "page": 749
+     }
+    ]
+   },
+   {
+    "key": "ch30",
+    "num": 30,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "Interference with the Structure of Prices",
+    "start": 752,
+    "sections": [
+     {
+      "title": "1. The Government and the Autonomy of the Market 7 jt",
+      "page": 758
+     },
+     {
+      "title": "2. The Market's Reaction to Government Interference",
+      "page": 758
+     },
+     {
+      "title": "3. Minimum Wage Rates",
+      "page": 763
+     }
+    ]
+   },
+   {
+    "key": "ch31",
+    "num": 31,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "Currency and Credit Manipulation",
+    "start": 774,
+    "sections": [
+     {
+      "title": "1. The Government and the Currency tion",
+      "page": 774
+     },
+     {
+      "title": "2. The Evolution of Modern Methods of Currency",
+      "page": 780
+     },
+     {
+      "title": "3. The Objectives of Currency Devaluation",
+      "page": 783
+     },
+     {
+      "title": "4. Credit Expansion",
+      "page": 783
+     },
+     {
+      "title": "5. Foreign Exchange Control and Bilateral Exchange",
+      "page": 794
+     }
+    ]
+   },
+   {
+    "key": "ch32",
+    "num": 32,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "Confiscation and Redistribution",
+    "start": 800,
+    "sections": [
+     {
+      "title": "1. Confiscatory Taxation",
+      "page": 802
+     }
+    ]
+   },
+   {
+    "key": "ch33",
+    "num": 33,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "Syndicalism and Corporativism",
+    "start": 808,
+    "sections": [
+     {
+      "title": "1. The Syndicalist Idea",
+      "page": 808
+     },
+     {
+      "title": "2. The FaIlacies of Syndicalism",
+      "page": 808
+     },
+     {
+      "title": "3. Syndicalist Elements in Popular Policies",
+      "page": 811
+     },
+     {
+      "title": "4. Guild Socialism and Corporativism",
+      "page": 812
+     }
+    ]
+   },
+   {
+    "key": "ch34",
+    "num": 34,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "The Economics of War",
+    "start": 817,
+    "sections": [
+     {
+      "title": "1. Total War",
+      "page": 817
+     },
+     {
+      "title": "2. War and the Market Economy",
+      "page": 821
+     },
+     {
+      "title": "3. War and Autarky",
+      "page": 824
+     },
+     {
+      "title": "4. The Futility of War",
+      "page": 827
+     }
+    ]
+   },
+   {
+    "key": "ch35",
+    "num": 35,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "The Welfare Principle Versus the Market Principle",
+    "start": 829,
+    "sections": [
+     {
+      "title": "1. The Case Against the Market Economy",
+      "page": 829
+     },
+     {
+      "title": "2. Poverty",
+      "page": 829
+     },
+     {
+      "title": "3. Inequality",
+      "page": 831
+     },
+     {
+      "title": "4. Insecurity",
+      "page": 831
+     },
+     {
+      "title": "5. Social Justice",
+      "page": 849
+     }
+    ]
+   },
+   {
+    "key": "ch36",
+    "num": 36,
+    "part": "Part Six: The Hampered Market Economy",
+    "title": "The Crisis of Interventionism",
+    "start": 851,
+    "sections": [
+     {
+      "title": "1. The Harvest of Interventionism",
+      "page": 851
+     },
+     {
+      "title": "2. The Exhaustion of the Reserve Fund",
+      "page": 851
+     },
+     {
+      "title": "3. The End of Interventionism",
+      "page": 854
+     }
+    ]
+   },
+   {
+    "key": "ch37",
+    "num": 37,
+    "part": "Part Seven: The Place of Economics in Society",
+    "title": "The Nondescript Character of Economics",
+    "start": 858,
+    "sections": [
+     {
+      "title": "1. The Singularity of Economics",
+      "page": 858
+     },
+     {
+      "title": "2. Economics and Public Opinion",
+      "page": 859
+     },
+     {
+      "title": "3. The Illusion of the Old Liberals",
+      "page": 860
+     }
+    ]
+   },
+   {
+    "key": "ch38",
+    "num": 38,
+    "part": "Part Seven: The Place of Economics in Society",
+    "title": "The Place of Economics in Learning",
+    "start": 863,
+    "sections": [
+     {
+      "title": "1. The Study of Economics",
+      "page": 863
+     },
+     {
+      "title": "2. Economics as a Profession",
+      "page": 865
+     },
+     {
+      "title": "3. Forecasting as a Profession",
+      "page": 865
+     },
+     {
+      "title": "4. Economics and the Universities",
+      "page": 868
+     },
+     {
+      "title": "5. General Education and Economics",
+      "page": 872
+     },
+     {
+      "title": "6. Economics and the Citizen",
+      "page": 874
+     },
+     {
+      "title": "7. Economics and Freedom",
+      "page": 875
+     }
+    ]
+   },
+   {
+    "key": "ch39",
+    "num": 39,
+    "part": "Part Seven: The Place of Economics in Society",
+    "title": "Economics and the Essential Problems of Human Existence",
+    "start": 877,
+    "sections": [
+     {
+      "title": "1. Science and Life",
+      "page": 877
+     },
+     {
+      "title": "2. Economics and Judgments of Value",
+      "page": 879
+     },
+     {
+      "title": "3. Economic Cognition and Human Action",
+      "page": 881
+     }
+    ]
+   }
+  ]
  }
 ]

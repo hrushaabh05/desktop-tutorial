@@ -38,13 +38,13 @@ R.bestSentences = function (text, terms, n = 2) {
 let samplePromise = null;
 R.sampler = () => samplePromise || (samplePromise = (window.claude && window.claude.use ? window.claude.use('sample').catch(() => null) : Promise.resolve(null)));
 R.apiKey = () => { try { return localStorage.getItem('praxlab.key') || ''; } catch { return ''; } };
-const SYS = 'You are a tutor in Austrian economics. Answer ONLY from the numbered source passages, which come from Murray Rothbard\'s "Man, Economy, and State with Power and Market" (MES) and "Economic Thought Before Adam Smith" (HET-I). Cite every claim inline as [n] using the passage numbers. If the passages do not contain the answer, say so plainly. Explain clearly for a student, then end with one short practice question.';
+const SYS = 'You are a tutor in Austrian economics. Answer ONLY from the numbered source passages, which come from Ludwig von Mises\'s "Human Action" (HA) and Murray Rothbard\'s "Man, Economy, and State with Power and Market" (MES) and "Economic Thought Before Adam Smith" (HET-I). Some HA passages come from OCR and contain scanning errors; read through them. Cite every claim inline as [n] using the passage numbers. If the passages do not contain the answer, say so plainly. Explain clearly for a student, then end with one short practice question.';
 R.prompt = (q, hits) => `${SYS}\n\nSOURCE PASSAGES\n${hits.map((h, i) => `[${i + 1}] (${R.cite(h.page)}; ${R.chapterTitle(h.page[3])})\n${h.text}`).join('\n\n')}\n\nQUESTION: ${q}`;
 R.chapterTitle = id => { for (const b of R.lib.books) for (const c of b.chapters) if (c.id === id) return c.title; return ''; };
 R.generate = async function (q, hits, onText, signal) {
   const sample = await R.sampler();
   if (sample) {
-    const tools = [{ name: 'search_library', description: 'Search the two Rothbard books for more passages. Returns passages with citations; cite them as [S#].', inputSchema: { type: 'object', properties: { query: { type: 'string' } }, required: ['query'] },
+    const tools = [{ name: 'search_library', description: 'Search Human Action and the two Rothbard books for more passages. Returns passages with citations; cite them as [S#].', inputSchema: { type: 'object', properties: { query: { type: 'string' } }, required: ['query'] },
       execute: ({ query }) => R.search(query, 4).map((h, i) => `[S${i + 1}] (${R.cite(h.page)}) ${h.text.slice(0, 900)}`).join('\n\n') }];
     const r = await sample(R.prompt(q, hits), { onText: ({ text }) => onText(text), signal, tools, modelTier: 'default', cache: false });
     return r.text;

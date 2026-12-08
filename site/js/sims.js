@@ -293,4 +293,63 @@ S.tradeBalance = { title: 'Mercantilism and the price-specie flow', theory: 'Mer
       if (sub >= 30) done('The trade surplus corrected through prices.'); };
     watch(fig, draw);
   } };
+
+S.probability = { title: 'Class probability versus case probability', theory: 'For a class of events (dice, mortality) we know the frequency of the whole class but nothing about each case; that risk can be insured. For a unique case (an election, a new product) we know some factors but not all; no frequency exists and the judgment is the entrepreneur’s understanding, not a number.', task: 'Roll the die 200 times and see the frequency settle; then try to “compute” the case event.',
+  mount(root, done) {
+    const { ctl, fig, read } = layout(root); let rolls = [], hist = [], caseSeen = false;
+    const check = () => { if (caseSeen && rolls.length >= 200) done('Distinguished class from case probability.'); };
+    btn(ctl, 'Roll the die 50 times', () => { for (let i = 0; i < 50; i++) { rolls.push(1 + Math.floor(Math.random() * 6)); hist.push([rolls.length, rolls.filter(r => r === 6).length / rolls.length * 100]); } draw(); });
+    btn(ctl, 'Try to compute: will the new product succeed?', () => { caseSeen = true; read.innerHTML = '<p class="big">No frequency to compute</p><p>This launch happens once. Its success depends on unique factors: rivals’ plans, tastes, timing. Mises calls this <b>case probability</b>: entrepreneurs judge it by understanding, and profit or loss shows who judged better.</p>'; check(); }, 'ghost');
+    const draw = () => { chart(fig, [{ name: 'Share of sixes so far', pts: hist.length ? hist : [[0, 0]], color: C.a }], { ymin: 0, ymax: 40, xl: 'rolls', yl: '%', hlines: [{ y: 100 / 6, label: '1/6 = 16.7%' }] });
+      read.innerHTML = `<p class="big">${rolls.length} rolls · sixes ${rolls.length ? fmt(rolls.filter(r => r === 6).length / rolls.length * 100, 1) : 0}%</p><p>Class probability: the share converges on 1/6, yet nothing tells you the next roll. Insurers price such risks.</p>`; check(); };
+    watch(fig, draw);
+  } };
+
+S.calculation = { title: 'Economic calculation: market vs socialist planner', theory: 'To know which way of producing a good wastes fewer resources, inputs must be reduced to a common unit. Market prices for the means of production do this. A socialist planner, without private ownership of the means of production, has only physical quantities and cannot tell which plan is cheaper (Human Action, ch. XXVI).', task: 'Pick the cheaper bridge design using market prices, then try again as the planner.',
+  mount(root, done) {
+    const plans = [{ n: 'Steel bridge', q: { steel: 120, concrete: 40, labor: 900, energy: 300 } }, { n: 'Concrete bridge', q: { steel: 30, concrete: 260, labor: 1300, energy: 180 } }, { n: 'Timber bridge', q: { steel: 10, concrete: 20, labor: 1600, energy: 90, timber: 400 } }];
+    const prices = { steel: 900, concrete: 120, labor: 40, energy: 60, timber: 55 }; let socialist = false; const picked = { m: false, s: false };
+    const { ctl, fig, read } = layout(root);
+    const mode = btn(ctl, 'Switch to socialist planner (no market for inputs)', () => { socialist = !socialist; mode.textContent = socialist ? 'Switch back to the market economy' : 'Switch to socialist planner (no market for inputs)'; draw(); });
+    btn(ctl, 'Shock: steel becomes scarce', () => { prices.steel *= 1.8; draw(); }, 'ghost');
+    const choice = h('div', { class: 'opts' }); ctl.append(choice);
+    const cost = p => Object.entries(p.q).reduce((a, [k, v]) => a + v * prices[k], 0);
+    const pick = p => { const best = plans.reduce((a, b) => cost(a) < cost(b) ? a : b);
+      if (socialist) { picked.s = true; read.innerHTML = '<p class="big">Was that right? The planner cannot know.</p><p>Tons of steel, cubic meters of concrete and hours of labor cannot be added together. Without prices for the means of production there is no way to tell which plan uses less of society’s scarce resources.</p>'; }
+      else { if (p === best) picked.m = true; read.innerHTML = p === best ? `<p class="big">Correct: ${p.n} costs least ($${fmt(cost(p))})</p><p>Prices made every input comparable in one unit.</p>` : `<p class="big">Not the cheapest</p><p>${best.n} costs $${fmt(cost(best))}. Read the totals.</p>`; }
+      if (picked.m && picked.s) done('You saw why calculation needs market prices.'); };
+    const draw = () => {
+      fig.innerHTML = `<div class="scroll"><table><thead><tr><th>Input</th>${plans.map(p => `<th>${p.n}</th>`).join('')}</tr></thead><tbody>${Object.keys(prices).map(k => `<tr><td>${k}${socialist ? '' : ` <span class="meta">@ $${fmt(prices[k])}</span>`}</td>${plans.map(p => `<td class="n">${p.q[k] || 0}</td>`).join('')}</tr>`).join('')}<tr><td><b>Total cost</b></td>${plans.map(p => `<td class="n"><b>${socialist ? '?' : '$' + fmt(cost(p))}</b></td>`).join('')}</tr></tbody></table></div>`;
+      choice.innerHTML = ''; plans.forEach(p => btn(choice, 'Build: ' + p.n, () => pick(p), 'ghost sm'));
+      if (!read.innerHTML) read.innerHTML = '<p>Choose a design.</p>';
+    };
+    draw();
+  } };
+
+S.regression = { title: 'The regression theorem', theory: 'People demand money today because of the purchasing power it had yesterday; that purchasing power rested on the day before, back to the day the good was first used as a medium of exchange, when its value came only from its use as a commodity (Human Action, ch. XVII).', task: 'Trace the purchasing power of gold back to its origin as a commodity.',
+  mount(root, done) {
+    const steps = [['Today', 'You accept gold coins because you expect them to buy what they bought yesterday.'], ['Yesterday', 'Yesterday’s purchasing power depended on the demand for money the day before.'], ['Decades ago', 'Each day’s value of money rests on the previous day’s experience of its prices.'], ['First day of indirect exchange', 'Gold was first accepted in exchange because it was already valued.'], ['Before money', 'Gold’s value came only from direct use: ornament, craft. Here the regress ends: money must begin as a commodity.']];
+    const { ctl, fig, read } = layout(root); let i = 0;
+    btn(ctl, 'Go one step further back', () => { if (i < steps.length - 1) i++; draw(); }); btn(ctl, 'Restart', () => { i = 0; draw(); }, 'ghost');
+    const draw = () => { fig.innerHTML = '<div class="ladder">' + steps.map((s, k) => `<div class="rung ${k <= i ? 'on' : ''} ${k === i ? 'mu' : ''}"><b>${k + 1}</b><span>${s[0]}</span>${k === i ? '<em>you are here</em>' : ''}</div>`).join('') + '</div>';
+      read.innerHTML = `<p class="big">${steps[i][0]}</p><p>${steps[i][1]}</p>`; if (i === steps.length - 1) done('Purchasing power regresses to a commodity origin.'); };
+    draw();
+  } };
+
+S.interventionism = { title: 'The interventionist spiral', theory: 'A single intervention fails by its own standards and creates new problems. The government must either repeal it or add more controls, step by step, until the whole economy is controlled. Mises’ example is a price ceiling on milk (Human Action, chs. XXVII–XXX).', task: 'Play the government through the milk example and reach an outcome.',
+  mount(root, done) {
+    const steps = [
+      { s: 'Milk is expensive. The government sets a maximum price below the market price.', a: ['Keep the ceiling', 'Repeal it'] },
+      { s: 'Marginal dairy farmers lose money and sell their cows for meat. Milk is scarcer than before.', a: ['Cap the prices of feed and labor too', 'Repeal all controls'] },
+      { s: 'Feed producers cut output; capital and labor move to uncontrolled industries.', a: ['Control those industries as well', 'Repeal all controls'] },
+      { s: 'Every price is fixed; the government decides what is produced, how and for whom.', a: [] }];
+    const { ctl, fig, read } = layout(root); let i = 0, out = null;
+    const draw = () => { fig.innerHTML = '<div class="ladder">' + steps.map((x, k) => `<div class="rung ${k <= i ? 'on' : ''} ${k === i && !out ? 'mu' : ''}"><b>${k + 1}</b><span>${x.s}</span></div>`).join('') + '</div>';
+      ctl.innerHTML = '';
+      if (!out && !steps[i].a.length) { out = '<p class="big">Outcome: socialism of the German pattern</p><p>Every price is set by decree; the market is gone in all but name. Interventionism was not a stable middle way.</p>'; done('Followed interventionism to its end.'); }
+      if (out) { read.innerHTML = out; btn(ctl, 'Play again', () => { i = 0; out = null; draw(); }, 'ghost'); return; }
+      steps[i].a.forEach((t, k) => btn(ctl, t, () => { if (k === 1) { out = '<p class="big">Outcome: back to the market</p><p>Prices rise to clear the market and supply recovers. The only alternative to the spiral is repeal.</p>'; done('Chose to return to the market.'); } else i++; draw(); }, k ? 'ghost' : ''));
+      read.innerHTML = '<p>What will you do?</p>'; };
+    draw();
+  } };
 }

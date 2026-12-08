@@ -8,6 +8,9 @@ const KEY = 'praxlab.v1';
 let ST = { read: {}, drill: {}, sims: {}, quiz: {}, last: '' };
 try { ST = Object.assign(ST, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch {} };
+const ROM = n => { let r = '', v = [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]; for (const [k, l] of v) while (n >= k) { r += l; n -= k; } return r; };
+const chLabel = c => c.book.id === 'ha' ? (c.num ? `Chapter ${ROM(c.num)}` : 'Introduction') : c.part ? `${c.part}, ch. ${c.num}` : `Chapter ${c.num}`;
+const shortNum = c => c.book.id === 'ha' ? (c.num ? 'ch. ' + ROM(c.num) : 'Intro') : (c.part === 'Power and Market' ? 'P&M ch. ' : 'ch. ') + c.num;
 const chapters = () => LIB.books.flatMap(b => b.chapters.map(c => ({ ...c, book: b })));
 const chap = id => chapters().find(c => c.id === id);
 const pagesOf = id => LIB.pages.map((p, i) => [p, i]).filter(([p]) => p[3] === id);
@@ -18,12 +21,12 @@ const V = {};
 V.home = () => {
   const all = chapters(); const tot = all.reduce((a, c) => { const s = chStats(c); a.r += s.read; a.d += s.drilled; return a; }, { r: 0, d: 0 });
   const last = ST.last && chap(ST.last);
-  main.innerHTML = `<section class="hero band"><div class="herotext"><h1>Praxeology Lab</h1><p class="lede">A training simulator for every chapter of Rothbard’s <i>Man, Economy, and State with Power and Market</i> and <i>Economic Thought Before Adam Smith</i>. Run the theories as live models, drill every page, and ask the library questions answered from the text with page citations.</p>
+  main.innerHTML = `<section class="hero band"><div class="herotext"><h1>Praxeology Lab</h1><p class="lede">A training simulator for every chapter of Mises’s <i>Human Action</i> and Rothbard’s <i>Man, Economy, and State with Power and Market</i> and <i>Economic Thought Before Adam Smith</i>. Run the theories as live models, drill every page, and ask the library questions answered from the text with page citations.</p>
   <div class="stats"><div><b>${LIB.books.length}</b>books</div><div><b>${all.length}</b>chapters</div><div><b>${LIB.pages.length.toLocaleString()}</b>pages indexed</div><div><b>${Object.keys(SIMS).length}</b>simulations</div></div>
   <div class="row">${last ? `<a class="btn" href="#ch-${last.id}">Continue: ${esc(last.title)}</a>` : `<a class="btn" href="#ch-mes-mes1">Start with Chapter 1</a>`}<a class="btn ghost" href="#ask">Ask the library</a><a class="btn ghost" href="#drill">Page drill</a></div>
   <p class="note">Your progress: ${tot.r} pages read, ${tot.d} pages drilled, ${Object.keys(ST.sims).length} simulations mastered.</p></div>
   <div class="herosim card" id="heroSim"></div></section>
-  ${LIB.books.map(b => `<section class="band"><h2>${esc(b.title)}</h2><div class="chgrid">${b.chapters.map(c => { const s = chStats(c); return `<a class="chcard" href="#ch-${c.id}"><span class="part">${esc(c.part || 'Chapter')} ${c.num}</span><b>${esc(c.title)}</b><span class="meta">${s.n} pages · ${(CONTENT[c.id]?.sims || []).length} sims</span><span class="meter"><i style="width:${s.pct}%"></i></span></a>`; }).join('')}</div></section>`).join('')}`;
+  ${LIB.books.map(b => `<section class="band"><h2>${esc(b.title)}</h2><div class="chgrid">${b.chapters.map(c => { const s = chStats(c); return `<a class="chcard" href="#ch-${c.id}"><span class="part">${esc(chLabel({ ...c, book: b }))}</span><b>${esc(c.title)}</b><span class="meta">${s.n} pages · ${(CONTENT[c.id]?.sims || []).length} sims</span><span class="meter"><i style="width:${s.pct}%"></i></span></a>`; }).join('')}</div></section>`).join('')}`;
   mountSim($('#heroSim'), 'horseMarket', true);
 };
 
@@ -35,7 +38,7 @@ function mountSim(box, name, compact) {
 V.chapter = id => {
   const c = chap(id); if (!c) return V.home();
   ST.last = id; save(); const K = CONTENT[id] || { sum: '', theories: [], sims: [], quiz: [] }; const ps = pagesOf(id); const s = chStats(c);
-  main.innerHTML = `<section class="band chhead"><a class="crumb" href="#home">${esc(c.book.title)}</a><h1>${esc(c.part ? c.part + ', ch. ' + c.num : 'Chapter ' + c.num)}: ${esc(c.title)}</h1><p class="lede">${esc(K.sum)}</p>
+  main.innerHTML = `<section class="band chhead"><a class="crumb" href="#home">${esc(c.book.title)}</a><h1>${esc(chLabel(c))}: ${esc(c.title)}</h1><p class="lede">${esc(K.sum)}</p>
    <div class="row"><span class="pill">${c.book.short} pp. ${c.start}–${c.endPdf - (c.startPdf - c.start)}</span><span class="pill">${s.read}/${s.n} read</span><span class="pill">${s.drilled}/${s.n} drilled</span><span class="pill">quiz ${Math.round(s.q * 100)}%</span></div>
    <nav class="tabs scroll"><a href="#" data-t="theory" class="on">Theories</a><a href="#" data-t="sims">Simulations</a><a href="#" data-t="pages">Every page</a><a href="#" data-t="quiz">Chapter check</a></nav></section>
    <section class="band" id="tab"></section>`;
@@ -99,14 +102,14 @@ function quiz(el, c, K) {
   $('#again', el).onclick = () => quiz(el, c, K);
 }
 
-V.sims = () => { main.innerHTML = `<section class="band"><h1>Simulations</h1><p class="lede">Each model trains one theory. Complete its task to mark it mastered. Linked chapters show where Rothbard develops it.</p><div class="chgrid">${Object.entries(SIMS).map(([k, s]) => `<a class="chcard" href="#sim-${k}"><b>${esc(s.title)}</b><span class="meta">${chapters().filter(c => CONTENT[c.id]?.sims.includes(k)).map(c => c.book.short + ' ' + (c.part === 'Power and Market' ? 'P&M ' : '') + c.num).join(' · ')}</span>${ST.sims[k] ? '<span class="ok">Mastered</span>' : ''}</a>`).join('')}</div></section>`; };
-V.sim = k => { if (!SIMS[k]) return V.sims(); const links = chapters().filter(c => CONTENT[c.id]?.sims.includes(k)); main.innerHTML = `<section class="band"><a class="crumb" href="#sims">All simulations</a><div class="card simcard" id="one"></div><h3>Where this theory appears</h3><ul>${links.map(c => `<li><a href="#ch-${c.id}">${esc(c.book.short)} ${esc(c.part === 'Power and Market' ? 'P&M ' : '')}ch. ${c.num}: ${esc(c.title)}</a></li>`).join('')}</ul></section>`; mountSim($('#one'), k); };
+V.sims = () => { main.innerHTML = `<section class="band"><h1>Simulations</h1><p class="lede">Each model trains one theory. Complete its task to mark it mastered. Linked chapters show where Rothbard develops it.</p><div class="chgrid">${Object.entries(SIMS).map(([k, s]) => `<a class="chcard" href="#sim-${k}"><b>${esc(s.title)}</b><span class="meta">${chapters().filter(c => CONTENT[c.id]?.sims.includes(k)).map(c => c.book.short + ' ' + shortNum(c)).join(' · ')}</span>${ST.sims[k] ? '<span class="ok">Mastered</span>' : ''}</a>`).join('')}</div></section>`; };
+V.sim = k => { if (!SIMS[k]) return V.sims(); const links = chapters().filter(c => CONTENT[c.id]?.sims.includes(k)); main.innerHTML = `<section class="band"><a class="crumb" href="#sims">All simulations</a><div class="card simcard" id="one"></div><h3>Where this theory appears</h3><ul>${links.map(c => `<li><a href="#ch-${c.id}">${esc(c.book.short)} ${esc(shortNum(c))}: ${esc(c.title)}</a></li>`).join('')}</ul></section>`; mountSim($('#one'), k); };
 
 let ASKQ = '';
 V.ask = () => {
-  main.innerHTML = `<section class="band ask"><h1>Ask the library</h1><p class="lede">Your question is matched against ${RAG.P.length.toLocaleString()} passages from both books. The best passages are shown with page citations and passed to Claude, which answers only from them.</p>
-  <form id="af" class="askf"><input id="aq" placeholder="e.g. Why does credit expansion cause a depression?" autocomplete="off"><select id="ab"><option value="">Both books</option>${LIB.books.map((b, i) => `<option value="${i}">${esc(b.short)}</option>`).join('')}</select><button class="btn">Ask</button></form>
-  <div class="row sugg">${['What is time preference?', 'How is the market price formed?', 'What did Oresme say about debasement?', 'Is a general sales tax shifted to consumers?', 'Who was Cantillon’s entrepreneur?', 'Why do cartels break up?'].map(s => `<button class="btn ghost sm">${s}</button>`).join('')}</div>
+  main.innerHTML = `<section class="band ask"><h1>Ask the library</h1><p class="lede">Your question is matched against ${RAG.P.length.toLocaleString()} passages from all three books. The best passages are shown with page citations and passed to Claude, which answers only from them.</p>
+  <form id="af" class="askf"><input id="aq" placeholder="e.g. Why does credit expansion cause a depression?" autocomplete="off"><select id="ab"><option value="">All books</option>${LIB.books.map((b, i) => `<option value="${i}">${esc(b.short)}</option>`).join('')}</select><button class="btn">Ask</button></form>
+  <div class="row sugg">${['What is time preference?', 'How is the market price formed?', 'What did Oresme say about debasement?', 'Is a general sales tax shifted to consumers?', 'Who was Cantillon’s entrepreneur?', 'Why do cartels break up?', 'Why is economic calculation impossible under socialism?', 'What is the regression theorem?'].map(s => `<button class="btn ghost sm">${s}</button>`).join('')}</div>
   <div id="aout"></div>
   <details class="keybox"><summary>Using this outside claude.ai?</summary><p>On claude.ai the page asks Claude itself. When you run the site on your own computer, paste an Anthropic API key to enable generated answers. It is stored only in this browser.</p><input id="key" type="password" placeholder="sk-ant-…" value="${esc(RAG.apiKey())}"><button class="btn ghost sm" id="sk">Save key</button></details></section>`;
   $('#sk').onclick = () => { try { localStorage.setItem('praxlab.key', $('#key').value.trim()); } catch {} };
@@ -128,7 +131,7 @@ const hl = (s, terms) => esc(s).replace(/\b([A-Za-z][\w-]+)\b/g, w => terms.incl
 let PENDING = null;
 
 V.drill = () => {
-  main.innerHTML = `<section class="band"><h1>Page drill</h1><p class="lede">A sentence from a random page, with a key term removed. Every page of both books is in the pool; pages you have not drilled come first.</p><div class="row"><select id="db"><option value="">Both books</option>${LIB.books.map((b, i) => `<option value="${i}">${esc(b.short)}</option>`).join('')}</select><span class="pill" id="dscore">0 / 0</span></div><div class="card" id="dbox"></div></section>`;
+  main.innerHTML = `<section class="band"><h1>Page drill</h1><p class="lede">A sentence from a random page, with a key term removed. Every page of every book is in the pool; pages you have not drilled come first.</p><div class="row"><select id="db"><option value="">All books</option>${LIB.books.map((b, i) => `<option value="${i}">${esc(b.short)}</option>`).join('')}</select><span class="pill" id="dscore">0 / 0</span></div><div class="card" id="dbox"></div></section>`;
   let r = 0, n = 0;
   const next = () => {
     const bk = $('#db').value; const pool = LIB.pages.filter(p => (bk === '' || p[0] === +bk) && !ST.drill[p[0] + ':' + p[1]]); const src = pool.length ? pool : LIB.pages;
@@ -143,7 +146,7 @@ V.drill = () => {
 
 V.progress = () => {
   const rows = chapters().map(c => [c, chStats(c)]);
-  main.innerHTML = `<section class="band"><h1>Progress</h1><p class="lede">Saved in this browser only.</p><div class="scroll"><table class="stack"><thead><tr><th>Chapter</th><th>Read</th><th>Drilled</th><th>Sims</th><th>Quiz</th><th>Overall</th></tr></thead><tbody>${rows.map(([c, s]) => `<tr><td><a href="#ch-${c.id}">${esc(c.book.short)} ${c.part === 'Power and Market' ? 'P&amp;M ' : ''}${c.num}. ${esc(c.title)}</a></td><td class="n">${s.read}/${s.n}</td><td class="n">${s.drilled}/${s.n}</td><td class="n">${s.sims}/${s.simN}</td><td class="n">${Math.round(s.q * 100)}%</td><td><span class="meter"><i style="width:${s.pct}%"></i></span></td></tr>`).join('')}</tbody></table></div><button class="btn ghost" id="rst">Reset progress</button><p class="fb"></p></section>`;
+  main.innerHTML = `<section class="band"><h1>Progress</h1><p class="lede">Saved in this browser only.</p><div class="scroll"><table class="stack"><thead><tr><th>Chapter</th><th>Read</th><th>Drilled</th><th>Sims</th><th>Quiz</th><th>Overall</th></tr></thead><tbody>${rows.map(([c, s]) => `<tr><td><a href="#ch-${c.id}">${esc(c.book.short)} ${esc(shortNum(c))}. ${esc(c.title)}</a></td><td class="n">${s.read}/${s.n}</td><td class="n">${s.drilled}/${s.n}</td><td class="n">${s.sims}/${s.simN}</td><td class="n">${Math.round(s.q * 100)}%</td><td><span class="meter"><i style="width:${s.pct}%"></i></span></td></tr>`).join('')}</tbody></table></div><button class="btn ghost" id="rst">Reset progress</button><p class="fb"></p></section>`;
   $('#rst').onclick = e => { if (e.target.dataset.c) { ST = { read: {}, drill: {}, sims: {}, quiz: {}, last: '' }; save(); V.progress(); } else { e.target.dataset.c = 1; e.target.textContent = 'Click again to erase all progress'; } };
 };
 
@@ -163,7 +166,7 @@ $('#gs').onsubmit = e => { e.preventDefault(); ASKQ = $('#gq').value; $('#gq').v
   try {
     const res = await fetch('data/corpus.json'); if (!res.ok) throw new Error('HTTP ' + res.status);
     const reader = res.body.getReader(); const parts = []; let got = 0;
-    for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); got += value.length; lt.textContent = `Loading the library… ${(got / 1048576).toFixed(1)} MB`; bar.style.width = Math.min(95, got / 4.3e6 * 100) + '%'; }
+    for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); got += value.length; lt.textContent = `Loading the library… ${(got / 1048576).toFixed(1)} MB`; bar.style.width = Math.min(95, got / 6.7e6 * 100) + '%'; }
     const text = new TextDecoder().decode(await new Blob(parts).arrayBuffer());
     LIB = JSON.parse(text); lt.textContent = 'Building the search index…'; await new Promise(r => setTimeout(r, 20));
     RAG.build(LIB); $('#load').remove(); route();

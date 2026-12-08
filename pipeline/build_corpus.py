@@ -16,7 +16,7 @@ def extract_pages(pdf):
     txt = subprocess.run(['pdftotext', pdf, '-'], capture_output=True, text=True, check=True).stdout
     return txt.split('\f')
 
-def clean(page, running_heads):
+def clean(page, running_heads, head_re=None, ocr=False):
     lines = [l.rstrip() for l in page.split('\n')]
     out = []
     for i, l in enumerate(lines):
@@ -25,7 +25,7 @@ def clean(page, running_heads):
             out.append(''); continue
         if re.fullmatch(r'[\divxlc]{1,5}', s):            # bare page numbers
             continue
-        if (i < 4 or i > len(lines) - 4) and any(s.startswith(h) for h in running_heads):
+        if (i < 4 or i > len(lines) - 4) and (any(s.startswith(h) for h in running_heads) or (head_re and re.match(head_re, s))):
             continue
         out.append(s)
     text = '\n'.join(out)
@@ -33,6 +33,9 @@ def clean(page, running_heads):
     text = re.sub(r'(?<!\n)\n(?!\n)', ' ', text)           # unwrap lines
     text = re.sub(r'\n{2,}', '\n\n', text)
     text = re.sub(r'[ \t]{2,}', ' ', text)
+    if ocr:  # join OCR-split words such as 'T h e' and fix common misreads
+        text = re.sub(r'\b([A-Z])((?: [a-z]){1,})\b', lambda m: m.group(1) + m.group(2).replace(' ', ''), text)
+        text = text.replace('wouId', 'would').replace('IabO', 'labo').replace('~', '')
     return text.strip()
 
 def main():
@@ -61,7 +64,7 @@ def main():
         for ch in chapters:
             for p in range(ch['startPdf'], ch['endPdf'] + 1):
                 if p - 1 >= len(raw): break
-                t = clean(raw[p - 1], b.get('runningHeads', []))
+                t = clean(raw[p - 1], b.get('runningHeads', []), b.get('headRegex'), b.get('ocrFix', False))
                 if len(t) < 40: continue
                 lib['pages'].append([bi, p, p - off, ch['id'], t])
         lib['books'].append({k: b[k] for k in ('id', 'title', 'short', 'author', 'chapters')})
