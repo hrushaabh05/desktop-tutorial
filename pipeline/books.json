@@ -1,0 +1,2127 @@
+[
+ {
+  "id": "mes",
+  "file": "man_economy_and_state_with_power_and_market_3.pdf",
+  "title": "Man, Economy, and State with Power and Market",
+  "short": "MES",
+  "author": "Murray N. Rothbard",
+  "offset": 65,
+  "end": 1370,
+  "runningHeads": [
+   "Man, Economy, and State",
+   "Man, Economy, and State with Power and Market"
+  ],
+  "chapters": [
+   {
+    "key": "mes1",
+    "num": 1,
+    "part": "Man, Economy, and State",
+    "title": "Fundamentals of Human Action",
+    "start": 1,
+    "sections": [
+     {
+      "title": "1. The Concept of Action",
+      "page": 1
+     },
+     {
+      "title": "2. First Implications of the Concept",
+      "page": 2
+     },
+     {
+      "title": "3. Further Implications: The Means",
+      "page": 8
+     },
+     {
+      "title": "4. Further Implications: Time",
+      "page": 13
+     },
+     {
+      "title": "5. Further Implications",
+      "page": 17
+     },
+     {
+      "title": "A. Ends and Values",
+      "page": 17
+     },
+     {
+      "title": "B. The Law of Marginal Utility",
+      "page": 21
+     },
+     {
+      "title": "6. Factors of Production: The Law of Returns",
+      "page": 33
+     },
+     {
+      "title": "7. Factors of Production: Convertibility and Valuation",
+      "page": 38
+     },
+     {
+      "title": "8. Factors of Production: Labor versus Leisure",
+      "page": 42
+     },
+     {
+      "title": "9. The Formation of Capital",
+      "page": 47
+     },
+     {
+      "title": "10. Action as an Exchange",
+      "page": 70
+     },
+     {
+      "title": "Appendix A: Praxeology and Economics",
+      "page": 72
+     },
+     {
+      "title": "Appendix B: On Means and Ends",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "key": "mes2",
+    "num": 2,
+    "part": "Man, Economy, and State",
+    "title": "Direct Exchange",
+    "start": 79,
+    "sections": [
+     {
+      "title": "1. Types of Interpersonal Action: Violence",
+      "page": 79
+     },
+     {
+      "title": "2. Types of Interpersonal Action: Voluntary Exchange and the Contractual Society",
+      "page": 84
+     },
+     {
+      "title": "3. Exchange and the Division of Labor",
+      "page": 95
+     },
+     {
+      "title": "4. Terms of Exchange",
+      "page": 103
+     },
+     {
+      "title": "5. Determination of Price: Equilibrium Price",
+      "page": 106
+     },
+     {
+      "title": "6. Elasticity of Demand",
+      "page": 126
+     },
+     {
+      "title": "7. Speculation and Supply and Demand Schedules",
+      "page": 130
+     },
+     {
+      "title": "8. Stock and the Total Demand to Hold",
+      "page": 137
+     },
+     {
+      "title": "9. Continuing Markets and Changes in Price",
+      "page": 142
+     },
+     {
+      "title": "10. Specialization and Production of Stock",
+      "page": 153
+     },
+     {
+      "title": "11. Types of Exchangeable Goods",
+      "page": 162
+     },
+     {
+      "title": "12. Property: The Appropriation of Raw Land",
+      "page": 169
+     },
+     {
+      "title": "13. Enforcement Against Invasion of Property",
+      "page": 176
+     }
+    ]
+   },
+   {
+    "key": "mes3",
+    "num": 3,
+    "part": "Man, Economy, and State",
+    "title": "The Pattern of Indirect Exchange",
+    "start": 187,
+    "sections": [
+     {
+      "title": "1. The Limitations of Direct Exchange",
+      "page": 187
+     },
+     {
+      "title": "2. The Emergence of Indirect Exchange",
+      "page": 189
+     },
+     {
+      "title": "3. Some Implications of the Emergence of Money",
+      "page": 193
+     },
+     {
+      "title": "4. The Monetary Unit",
+      "page": 196
+     },
+     {
+      "title": "5. Money Income and Money Expenditures",
+      "page": 198
+     },
+     {
+      "title": "6. Producers\u2019 Expenditures",
+      "page": 206
+     },
+     {
+      "title": "7. Maximizing Income and Allocating Resources",
+      "page": 213
+     }
+    ]
+   },
+   {
+    "key": "mes4",
+    "num": 4,
+    "part": "Man, Economy, and State",
+    "title": "Prices and Consumption",
+    "start": 233,
+    "sections": [
+     {
+      "title": "1. Money Prices",
+      "page": 233
+     },
+     {
+      "title": "2. Determination of Money Prices",
+      "page": 238
+     },
+     {
+      "title": "3. Determination of Supply and Demand Schedules",
+      "page": 249
+     },
+     {
+      "title": "4. The Gains of Exchange",
+      "page": 257
+     },
+     {
+      "title": "5. The Marginal Utility of Money",
+      "page": 261
+     },
+     {
+      "title": "A. The Consumer",
+      "page": 261
+     },
+     {
+      "title": "B. The Money Regression",
+      "page": 268
+     },
+     {
+      "title": "C. Utility and Costs",
+      "page": 276
+     },
+     {
+      "title": "D. Planning and the Range of Choice",
+      "page": 279
+     },
+     {
+      "title": "6. Interrelations among the Prices of Consumers\u2019 Goods",
+      "page": 280
+     },
+     {
+      "title": "7. The Prices of Durable Goods and Their Services",
+      "page": 288
+     },
+     {
+      "title": "8. Welfare Comparisons and the Ultimate Satisfactions of the Consumer",
+      "page": 298
+     },
+     {
+      "title": "Appendix A: The Diminishing Marginal Utility of Money",
+      "page": 311
+     },
+     {
+      "title": "Appendix B: On Value",
+      "page": 316
+     }
+    ]
+   },
+   {
+    "key": "mes5",
+    "num": 5,
+    "part": "Man, Economy, and State",
+    "title": "Production: The Structure",
+    "start": 319,
+    "sections": [
+     {
+      "title": "1. Some Fundamental Principles of Action",
+      "page": 319
+     },
+     {
+      "title": "2. The Evenly Rotating Economy",
+      "page": 320
+     },
+     {
+      "title": "3. The Structure of Production: A World of Specific Factors",
+      "page": 329
+     },
+     {
+      "title": "4. Joint Ownership of the Product by the Owners of the Factors",
+      "page": 333
+     },
+     {
+      "title": "5. Cost",
+      "page": 340
+     },
+     {
+      "title": "6. Ownership of the Product by Capitalists: Amalgamated Stages",
+      "page": 345
+     },
+     {
+      "title": "7. Present and Future Goods: The Pure Rate of Interest",
+      "page": 348
+     },
+     {
+      "title": "8. Money Costs, Prices, and Alfred Marshall",
+      "page": 353
+     },
+     {
+      "title": "9. Pricing and the Theory of Bargaining",
+      "page": 362
+     }
+    ]
+   },
+   {
+    "key": "mes6",
+    "num": 6,
+    "part": "Man, Economy, and State",
+    "title": "Production: The Rate of Interest and Its Determination",
+    "start": 367,
+    "sections": [
+     {
+      "title": "1. Many Stages: The Pure Rate of Interest",
+      "page": 367
+     },
+     {
+      "title": "2. The Determination of the Pure Rate of Interest: The Time Market",
+      "page": 375
+     },
+     {
+      "title": "3. Time Preference and Individual Value Scales",
+      "page": 379
+     },
+     {
+      "title": "4. The Time Market and the Production Structure",
+      "page": 390
+     },
+     {
+      "title": "5. Time Preference, Capitalists, and Individual Money Stock",
+      "page": 410
+     },
+     {
+      "title": "6. The Post-Income Demanders",
+      "page": 416
+     },
+     {
+      "title": "7. The Myth of the Importance of the Producers\u2019 Loan Market",
+      "page": 420
+     },
+     {
+      "title": "8. The Joint-Stock Company",
+      "page": 426
+     },
+     {
+      "title": "9. Joint-Stock Companies and the Producers\u2019 Loan Market",
+      "page": 435
+     },
+     {
+      "title": "10. Forces Affecting Time Preferences",
+      "page": 443
+     },
+     {
+      "title": "11. The Time Structure of Interest Rates",
+      "page": 445
+     },
+     {
+      "title": "Appendix: Schumpeter and the Zero Rate of Interest",
+      "page": 450
+     }
+    ]
+   },
+   {
+    "key": "mes7",
+    "num": 7,
+    "part": "Man, Economy, and State",
+    "title": "Production: General Pricing of the Factors",
+    "start": 453,
+    "sections": [
+     {
+      "title": "1. Imputation of the Discounted Marginal Value Product",
+      "page": 453
+     },
+     {
+      "title": "2. Determination of the Discounted Marginal Value Product",
+      "page": 465
+     },
+     {
+      "title": "A. Discounting",
+      "page": 465
+     },
+     {
+      "title": "B. The Marginal Physical Product",
+      "page": 466
+     },
+     {
+      "title": "C. Marginal Value Product",
+      "page": 475
+     },
+     {
+      "title": "3. The Source of Factor Incomes",
+      "page": 478
+     },
+     {
+      "title": "4. Land and Capital Goods",
+      "page": 479
+     },
+     {
+      "title": "5. Capitalization and Rent",
+      "page": 488
+     },
+     {
+      "title": "6. The Depletion of Natural Resources",
+      "page": 496
+     },
+     {
+      "title": "Appendix A: Marginal Physical and Marginal Value Product",
+      "page": 500
+     },
+     {
+      "title": "Appendix B: Professor Rolph and the Discounted Marginal Productivity Theory",
+      "page": 504
+     }
+    ]
+   },
+   {
+    "key": "mes8",
+    "num": 8,
+    "part": "Man, Economy, and State",
+    "title": "Production: Entrepreneurship and Change",
+    "start": 509,
+    "sections": [
+     {
+      "title": "1. Entrepreneurial Profit and Loss",
+      "page": 509
+     },
+     {
+      "title": "2. The Effect of Net Investment",
+      "page": 517
+     },
+     {
+      "title": "3. Capital Values and Aggregate Profits in a Changing Economy",
+      "page": 527
+     },
+     {
+      "title": "4. Capital Accumulation and the Length of the Structure of Production",
+      "page": 537
+     },
+     {
+      "title": "5. The Adoption of a New Technique",
+      "page": 544
+     },
+     {
+      "title": "6. The Beneficiaries of Saving-Investment",
+      "page": 547
+     },
+     {
+      "title": "7. The Progressing Economy and the Pure Rate of Interest",
+      "page": 549
+     },
+     {
+      "title": "8. The Entrepreneurial Component in the Market Interest Rate",
+      "page": 550
+     },
+     {
+      "title": "9. Risk, Uncertainty, and Insurance",
+      "page": 552
+     }
+    ]
+   },
+   {
+    "key": "mes9",
+    "num": 9,
+    "part": "Man, Economy, and State",
+    "title": "Production: Particular Factor Prices and Productive Incomes",
+    "start": 557,
+    "sections": [
+     {
+      "title": "1. Introduction",
+      "page": 557
+     },
+     {
+      "title": "2. Land, Labor, and Rent",
+      "page": 557
+     },
+     {
+      "title": "A. Rent",
+      "page": 557
+     },
+     {
+      "title": "B. The Nature of Labor",
+      "page": 564
+     },
+     {
+      "title": "C. Supply of Land",
+      "page": 566
+     },
+     {
+      "title": "D. Supply of Labor",
+      "page": 572
+     },
+     {
+      "title": "E. Productivity and Marginal Productivity",
+      "page": 578
+     },
+     {
+      "title": "F. A Note on Overt and Total Wage Rates",
+      "page": 580
+     },
+     {
+      "title": "G. The \u201cProblem\u201d of Unemployment",
+      "page": 581
+     },
+     {
+      "title": "3. Entrepreneurship and Income",
+      "page": 588
+     },
+     {
+      "title": "A. Costs to the Firm",
+      "page": 588
+     },
+     {
+      "title": "B. Business Income",
+      "page": 601
+     },
+     {
+      "title": "C. Personal Consumer Service",
+      "page": 605
+     },
+     {
+      "title": "D. Market Calculation and Implicit Earnings",
+      "page": 606
+     },
+     {
+      "title": "E. Vertical Integration and the Size of the Firm",
+      "page": 609
+     },
+     {
+      "title": "4. The Economics of Location and Spatial Relations",
+      "page": 617
+     },
+     {
+      "title": "5. A Note on the Fallacy of \u201cDistribution\u201d",
+      "page": 622
+     },
+     {
+      "title": "6. A Summary of the Market",
+      "page": 624
+     }
+    ]
+   },
+   {
+    "key": "mes10",
+    "num": 10,
+    "part": "Man, Economy, and State",
+    "title": "Monopoly and Competition",
+    "start": 629,
+    "sections": [
+     {
+      "title": "1. The Concept of Consumers\u2019 Sovereignty",
+      "page": 629
+     },
+     {
+      "title": "A. Consumers\u2019 Sovereignty versus Individual Sovereignty",
+      "page": 629
+     },
+     {
+      "title": "B. Professor Hutt and Consumers\u2019 Sovereignty",
+      "page": 631
+     },
+     {
+      "title": "2. Cartels and Their Consequences",
+      "page": 636
+     },
+     {
+      "title": "A. Cartels and \u201cMonopoly Price\u201d",
+      "page": 636
+     },
+     {
+      "title": "B. Cartels, Mergers, and Corporations",
+      "page": 643
+     },
+     {
+      "title": "C. Economics, Technology, and the Size of the Firm",
+      "page": 645
+     },
+     {
+      "title": "D. The Instability of the Cartel",
+      "page": 651
+     },
+     {
+      "title": "E. Free Competition and Cartels",
+      "page": 653
+     },
+     {
+      "title": "F. The Problem of One Big Cartel",
+      "page": 659
+     },
+     {
+      "title": "3. The Illusion of Monopoly Price",
+      "page": 661
+     },
+     {
+      "title": "A. Definitions of Monopoly",
+      "page": 661
+     },
+     {
+      "title": "B. The Neoclassical Theory of Monopoly Price",
+      "page": 672
+     },
+     {
+      "title": "C. Consequences of Monopoly-Price Theory",
+      "page": 675
+     },
+     {
+      "title": "D. The Illusion of Monopoly Price on the Unhampered Market",
+      "page": 687
+     },
+     {
+      "title": "E. Some Problems in the Theory of the Illusion of Monopoly Price",
+      "page": 698
+     },
+     {
+      "title": "4. Labor Unions",
+      "page": 704
+     },
+     {
+      "title": "A. Restrictionist Pricing of Labor",
+      "page": 704
+     },
+     {
+      "title": "B. Some Arguments for Unions: A Critique",
+      "page": 716
+     },
+     {
+      "title": "5. The Theory of Monopolistic or Imperfect Competition",
+      "page": 720
+     },
+     {
+      "title": "A. Monopolistic Competitive Price",
+      "page": 720
+     },
+     {
+      "title": "B. The Paradox of Excess Capacity",
+      "page": 726
+     },
+     {
+      "title": "C. Chamberlin and Selling Cost",
+      "page": 736
+     },
+     {
+      "title": "6. Multiform Prices and Monopoly",
+      "page": 739
+     },
+     {
+      "title": "7. Patents and Copyrights",
+      "page": 745
+     }
+    ]
+   },
+   {
+    "key": "mes11",
+    "num": 11,
+    "part": "Man, Economy, and State",
+    "title": "Money and Its Purchasing Power",
+    "start": 755,
+    "sections": [
+     {
+      "title": "1. Introduction",
+      "page": 755
+     },
+     {
+      "title": "2. The Money Relation: The Demand for and the Supply of Money",
+      "page": 756
+     },
+     {
+      "title": "3. Changes in the Money Relation",
+      "page": 762
+     },
+     {
+      "title": "4. Utility of the Stock of Money",
+      "page": 764
+     },
+     {
+      "title": "A. Money in the ERE and in the Market",
+      "page": 767
+     },
+     {
+      "title": "B. Speculative Demand",
+      "page": 768
+     },
+     {
+      "title": "C. Secular Influences on the Demand for Money",
+      "page": 771
+     },
+     {
+      "title": "D. Demand for Money Unlimited?",
+      "page": 772
+     },
+     {
+      "title": "E. T he PPM and the Rate of Interest",
+      "page": 773
+     },
+     {
+      "title": "F. Hoarding and the Keynesian System",
+      "page": 776
+     },
+     {
+      "title": "G. The Purchasing-Power and Terms-of-Trade Components in the Rate of Interest",
+      "page": 792
+     },
+     {
+      "title": "6. The Supply of Money",
+      "page": 798
+     },
+     {
+      "title": "A. The Stock of the Money Commodity",
+      "page": 798
+     },
+     {
+      "title": "B. Claims to Money: The Money Warehouse",
+      "page": 800
+     },
+     {
+      "title": "C. Money-Substitutes and the Supply of Money",
+      "page": 805
+     },
+     {
+      "title": "D. A Note on Some Criticisms of 100-Percent Reserve",
+      "page": 810
+     },
+     {
+      "title": "7. Gains and Losses During a Change in the Money Relation",
+      "page": 811
+     },
+     {
+      "title": "8. The Determination of Prices: The Goods Side and the Money Side",
+      "page": 815
+     },
+     {
+      "title": "9. Interlocal Exchange",
+      "page": 818
+     },
+     {
+      "title": "A. Uniformity of the Geographic Purchasing Power of Money",
+      "page": 818
+     },
+     {
+      "title": "B. Clearing in Interlocal Exchange",
+      "page": 821
+     },
+     {
+      "title": "10. Balances of Payments",
+      "page": 822
+     },
+     {
+      "title": "11. Monetary Attributes of Goods",
+      "page": 826
+     },
+     {
+      "title": "A. Quasi Money",
+      "page": 826
+     },
+     {
+      "title": "B. Bills of Exchange",
+      "page": 827
+     },
+     {
+      "title": "12. Exchange Rates of Coexisting Moneys",
+      "page": 828
+     },
+     {
+      "title": "13. The Fallacy of the Equation of Exchange",
+      "page": 831
+     },
+     {
+      "title": "14. The Fallacy of Measuring and Stabilizing the PPM",
+      "page": 843
+     },
+     {
+      "title": "A. Measurement",
+      "page": 843
+     },
+     {
+      "title": "B. Stabilization",
+      "page": 847
+     },
+     {
+      "title": "15. Business Fluctuations",
+      "page": 851
+     },
+     {
+      "title": "16. Schumpeter\u2019s Theory of Business Cycles",
+      "page": 854
+     },
+     {
+      "title": "17. Further Fallacies of the Keynesian System",
+      "page": 859
+     },
+     {
+      "title": "A. Interest and Investment",
+      "page": 859
+     },
+     {
+      "title": "B. The \u201cConsumption Function\u201d",
+      "page": 860
+     },
+     {
+      "title": "C. The Multiplier",
+      "page": 866
+     },
+     {
+      "title": "18. The Fallacy of the Acceleration Principle",
+      "page": 868
+     }
+    ]
+   },
+   {
+    "key": "mes12",
+    "num": 12,
+    "part": "Man, Economy, and State",
+    "title": "The Economics of Violent Intervention in the Market",
+    "start": 875,
+    "sections": [
+     {
+      "title": "1. Introduction",
+      "page": 875
+     },
+     {
+      "title": "2. A Typology of Intervention",
+      "page": 877
+     },
+     {
+      "title": "3. Direct Effects of Intervention on Utility",
+      "page": 878
+     },
+     {
+      "title": "4. Utility Ex Post: Free Market and Government",
+      "page": 885
+     },
+     {
+      "title": "5. Triangular Intervention: Price Control",
+      "page": 892
+     },
+     {
+      "title": "6. Triangular Intervention: Product Control",
+      "page": 900
+     },
+     {
+      "title": "7. Binary Intervention: The Government Budget",
+      "page": 907
+     },
+     {
+      "title": "8. Binary Intervention: Taxation",
+      "page": 914
+     },
+     {
+      "title": "A. Income Taxation",
+      "page": 914
+     },
+     {
+      "title": "B. Attempts at Neutral Taxation",
+      "page": 919
+     },
+     {
+      "title": "C. Shifting and Incidence: A Tax on an Industry",
+      "page": 927
+     },
+     {
+      "title": "D. Shifting and Incidence: A General Sales Tax",
+      "page": 930
+     },
+     {
+      "title": "E. A Tax on Land Values",
+      "page": 934
+     },
+     {
+      "title": "F. Taxing \u201cExcess Purchasing Power\u201d",
+      "page": 937
+     },
+     {
+      "title": "9. Binary Intervention: Government Expenditures",
+      "page": 938
+     },
+     {
+      "title": "A. The \u201cProductive Contribution\u201d of Government Spending",
+      "page": 938
+     },
+     {
+      "title": "B. Subsidies and Transfer Payments",
+      "page": 942
+     },
+     {
+      "title": "C. Resource-Using Activities",
+      "page": 944
+     },
+     {
+      "title": "D. The Fallacy of Government on a \u201cBusiness Basis\u201d",
+      "page": 946
+     },
+     {
+      "title": "E. Centers of Calculational Chaos",
+      "page": 952
+     },
+     {
+      "title": "F. Conflict and the Command Posts",
+      "page": 953
+     },
+     {
+      "title": "G. The Fallacies of \u201cPublic\u201d Ownership",
+      "page": 955
+     },
+     {
+      "title": "H. Social Security",
+      "page": 957
+     },
+     {
+      "title": "I. Socialism and Central Planning",
+      "page": 958
+     },
+     {
+      "title": "A. The Problem of Growth",
+      "page": 962
+     },
+     {
+      "title": "B. Professor Galbraith and the Sin of Affluence",
+      "page": 973
+     },
+     {
+      "title": "11. Binary Intervention: Inflation and Business Cycles",
+      "page": 989
+     },
+     {
+      "title": "A. Inflation and Credit Expansion",
+      "page": 989
+     },
+     {
+      "title": "B. Credit Expansion and the Business Cycle",
+      "page": 994
+     },
+     {
+      "title": "C. Secondary Developments of the Business Cycle",
+      "page": 1004
+     },
+     {
+      "title": "D. The Limits of Credit Expansion",
+      "page": 1008
+     },
+     {
+      "title": "E. The Government as Promoter of Credit Expansion",
+      "page": 1014
+     },
+     {
+      "title": "F. The Ultimate Limit: The Runaway Boom",
+      "page": 1018
+     },
+     {
+      "title": "G. Inflation and Compensatory Fiscal Policy",
+      "page": 1021
+     },
+     {
+      "title": "12. Conclusion: The Free Market and Coercion",
+      "page": 1024
+     },
+     {
+      "title": "Appendix A: Government Borrowing",
+      "page": 1025
+     },
+     {
+      "title": "Appendix B: \u201cCollective Goods\u201d and \u201cExternal Benefits\u201d: Two Arguments for Government Activity",
+      "page": 1029
+     }
+    ]
+   },
+   {
+    "key": "pm1",
+    "num": 1,
+    "part": "Power and Market",
+    "title": "Defense Services on the Free Market",
+    "start": 1047,
+    "sections": []
+   },
+   {
+    "key": "pm2",
+    "num": 2,
+    "part": "Power and Market",
+    "title": "Fundamentals of Intervention",
+    "start": 1057,
+    "sections": [
+     {
+      "title": "1. Types of Intervention",
+      "page": 1057
+     },
+     {
+      "title": "2. Direct Effects of Intervention on Utility",
+      "page": 1061
+     },
+     {
+      "title": "A. Intervention and Conflict",
+      "page": 1061
+     },
+     {
+      "title": "B. Democracy and the Voluntary",
+      "page": 1065
+     },
+     {
+      "title": "C. Utility and Resistance to Invasion",
+      "page": 1067
+     },
+     {
+      "title": "D. The Argument from Envy",
+      "page": 1068
+     },
+     {
+      "title": "E. Utility Ex Post",
+      "page": 1069
+     }
+    ]
+   },
+   {
+    "key": "pm3",
+    "num": 3,
+    "part": "Power and Market",
+    "title": "Triangular Intervention",
+    "start": 1075,
+    "sections": [
+     {
+      "title": "1. Price Control",
+      "page": 1075
+     },
+     {
+      "title": "2. Product Control: Prohibition",
+      "page": 1086
+     },
+     {
+      "title": "3. Product Control: Grant of Monopolistic Privilege",
+      "page": 1089
+     },
+     {
+      "title": "A. Compulsory Cartels",
+      "page": 1094
+     },
+     {
+      "title": "B. Licenses",
+      "page": 1094
+     },
+     {
+      "title": "C. Standards of Quality and Safety",
+      "page": 1096
+     },
+     {
+      "title": "D. Tariffs",
+      "page": 1101
+     },
+     {
+      "title": "E. Immigration Restrictions",
+      "page": 1107
+     },
+     {
+      "title": "F. Child Labor Laws",
+      "page": 1111
+     },
+     {
+      "title": "G. Conscription",
+      "page": 1113
+     },
+     {
+      "title": "H. Minimum Wage Laws and Compulsory Unionism",
+      "page": 1114
+     },
+     {
+      "title": "I. Subsidies to Unemployment",
+      "page": 1115
+     },
+     {
+      "title": "J. Penalties on Market Forms",
+      "page": 1115
+     },
+     {
+      "title": "K. Antitrust Laws . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .1117 L. Outlawing Basing-Point Pricing",
+      "page": 1121
+     },
+     {
+      "title": "M. Conservation Laws",
+      "page": 1122
+     },
+     {
+      "title": "N. Patents",
+      "page": 1133
+     },
+     {
+      "title": "O. Franchises and \u201cPublic Utilities\u201d",
+      "page": 1138
+     },
+     {
+      "title": "P. The Right of Eminent Domain",
+      "page": 1139
+     },
+     {
+      "title": "Q. Bribery of Government Officials",
+      "page": 1141
+     },
+     {
+      "title": "R. Policy Toward Monopoly",
+      "page": 1143
+     },
+     {
+      "title": "Appendix A: On Private Coinage",
+      "page": 1144
+     },
+     {
+      "title": "Appendix B: Coercion and Lebensraum",
+      "page": 1146
+     }
+    ]
+   },
+   {
+    "key": "pm4",
+    "num": 4,
+    "part": "Power and Market",
+    "title": "Binary Intervention: Taxation",
+    "start": 1149,
+    "sections": [
+     {
+      "title": "1. Introduction: Government Revenues and Expenditures",
+      "page": 1149
+     },
+     {
+      "title": "2. The Burdens and Benefits of Taxation and Expenditures",
+      "page": 1151
+     },
+     {
+      "title": "3. The Incidence and Effects of Taxation",
+      "page": 1156
+     },
+     {
+      "title": "A. The General Sales Tax and the Laws of Incidence",
+      "page": 1156
+     },
+     {
+      "title": "B. Partial Excise Taxes; Other Production Taxes",
+      "page": 1162
+     },
+     {
+      "title": "C. General Effects of Income Taxation",
+      "page": 1164
+     },
+     {
+      "title": "D. Particular Forms of Income Taxation",
+      "page": 1171
+     },
+     {
+      "title": "4. The Incidence and Effects of Taxation",
+      "page": 1183
+     },
+     {
+      "title": "A. Taxatuin on Gratuitous Transfers: Bequests and Gifts",
+      "page": 1185
+     },
+     {
+      "title": "B. Property Taxation",
+      "page": 1185
+     },
+     {
+      "title": "C. A Tax on Individual Wealth . . . . . . . . . . . . . . . . . . .1190 5. The Incidence and Effects of Taxation",
+      "page": 1191
+     },
+     {
+      "title": "6. The Incidence and Effects of Taxation",
+      "page": 1196
+     },
+     {
+      "title": "7. Canons of \u201cJustice\u201d in Taxation",
+      "page": 1214
+     },
+     {
+      "title": "A. The Just Tax and the Just Price",
+      "page": 1214
+     },
+     {
+      "title": "B. Costs of Collection, Convenience, and Certainty",
+      "page": 1216
+     },
+     {
+      "title": "C. Distribution of the Tax Burden",
+      "page": 1218
+     },
+     {
+      "title": "D. Voluntary Contributions to Government",
+      "page": 1245
+     }
+    ]
+   },
+   {
+    "key": "pm5",
+    "num": 5,
+    "part": "Power and Market",
+    "title": "Binary Intervention: Government Expenditures",
+    "start": 1253,
+    "sections": [
+     {
+      "title": "1. Government Subsidies: Transfer Payments",
+      "page": 1254
+     },
+     {
+      "title": "2. Resource-Using Activities: Government Ownership versus Private Ownership",
+      "page": 1259
+     },
+     {
+      "title": "3. Resource-Using Activities: Socialism",
+      "page": 1272
+     },
+     {
+      "title": "4. The Myth of \u201cPublic\u201d Ownership",
+      "page": 1276
+     },
+     {
+      "title": "5. Democracy",
+      "page": 1279
+     },
+     {
+      "title": "Appendix: The Role of Government Expenditures in National Product Statistics",
+      "page": 1292
+     }
+    ]
+   },
+   {
+    "key": "pm6",
+    "num": 6,
+    "part": "Power and Market",
+    "title": "Antimarket Ethics: A Praxeological Critique",
+    "start": 1297,
+    "sections": [
+     {
+      "title": "1. Introduction: Praxeological Criticism of Ethics",
+      "page": 1297
+     },
+     {
+      "title": "2. Knowledge of Self-Interest: An Alleged Critical Assumption",
+      "page": 1300
+     },
+     {
+      "title": "3. The Problem of Immoral Choices",
+      "page": 1303
+     },
+     {
+      "title": "4. The Morality of Human Nature",
+      "page": 1306
+     },
+     {
+      "title": "5. The Impossibility of Equality",
+      "page": 1308
+     },
+     {
+      "title": "6. The Problem of Security",
+      "page": 1313
+     },
+     {
+      "title": "7. Alleged Joys of the Society of Status",
+      "page": 1315
+     },
+     {
+      "title": "8. Charity and Poverty",
+      "page": 1318
+     },
+     {
+      "title": "9. The Charge of \u201cSelfish Materialism\u201d",
+      "page": 1321
+     },
+     {
+      "title": "10. Back to the Jungle?",
+      "page": 1324
+     },
+     {
+      "title": "11. Power and Coercion",
+      "page": 1326
+     },
+     {
+      "title": "A. \u201cOther Forms of Coercion\u201d: Economic Power",
+      "page": 1326
+     },
+     {
+      "title": "B. Power Over Nature and Power Over Man",
+      "page": 1329
+     },
+     {
+      "title": "12. The Problem of Luck",
+      "page": 1333
+     },
+     {
+      "title": "13. The Traffic-Manager Analogy",
+      "page": 1334
+     },
+     {
+      "title": "14. Over- and Underdevelopment",
+      "page": 1334
+     },
+     {
+      "title": "15. The State and the Nature of Man",
+      "page": 1335
+     },
+     {
+      "title": "16. Human Rights and Property Rights",
+      "page": 1337
+     },
+     {
+      "title": "Appendix: Professor Oliver on Socioeconomic Goals",
+      "page": 1340
+     },
+     {
+      "title": "A. The Attack on Natural Liberty",
+      "page": 1341
+     },
+     {
+      "title": "B. The Attack on Freedom of Contract",
+      "page": 1344
+     },
+     {
+      "title": "C. The Attack on Income According to Earnings",
+      "page": 1347
+     }
+    ]
+   },
+   {
+    "key": "pm7",
+    "num": 7,
+    "part": "Power and Market",
+    "title": "Conclusion: Economics and Public Policy",
+    "start": 1357,
+    "sections": [
+     {
+      "title": "1. Economics: Its Nature and Its Uses",
+      "page": 1357
+     },
+     {
+      "title": "2. Implicit Moralizing: The Failures of Welfare Economics",
+      "page": 1360
+     },
+     {
+      "title": "3. Economics and Social Ethics",
+      "page": 1363
+     },
+     {
+      "title": "4. The Market Principle and the Hegemonic Principle",
+      "page": 1365
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "het",
+  "file": "Austrian_Perspective_on_the_History_of_Economic_Thought_1_Economic_Thought_Before_Adam_Smith.pdf",
+  "title": "Economic Thought Before Adam Smith (An Austrian Perspective on the History of Economic Thought, Vol. I)",
+  "short": "HET-I",
+  "author": "Murray N. Rothbard",
+  "offset": 17,
+  "end": 504,
+  "runningHeads": [
+   "Economic thought before Adam Smith",
+   "The first philosopher-eco",
+   "The Christian Middle Ages",
+   "From Middle Ages to Renai",
+   "The late Spanish scholast",
+   "Protestants and Catholics",
+   "Absolutist thought in Ita",
+   "Mercantilism: serving the",
+   "French mercantilist thoug",
+   "The liberal reaction agai",
+   "Mercantilism and freedom ",
+   "Mercantilism and freedom ",
+   "The founding father of mo",
+   "Physiocracy in mid-eighte",
+   "The brilliance of Turgot",
+   "The Scottish Enlightenmen",
+   "The celebrated Adam Smith",
+   "The spread of the Smithia"
+  ],
+  "chapters": [
+   {
+    "key": "ch1",
+    "num": 1,
+    "part": "",
+    "title": "The first philosopher-economists: the Greeks",
+    "start": 1,
+    "sections": [
+     {
+      "title": "1.1 The natural law",
+      "page": 3
+     },
+     {
+      "title": "1.2 The politics of the polis",
+      "page": 6
+     },
+     {
+      "title": "1.3 The first 'economist': Hesiod and the problem of scarcity",
+      "page": 8
+     },
+     {
+      "title": "1.4 The pre-Socratics",
+      "page": 9
+     },
+     {
+      "title": "1.5 Plato's right-wing collectivist utopia",
+      "page": 10
+     },
+     {
+      "title": "1.6 Xenophon on household management",
+      "page": 12
+     },
+     {
+      "title": "1.7 Aristotle: private property and money",
+      "page": 13
+     },
+     {
+      "title": "1.8 Aristotle: exchange and value",
+      "page": 15
+     },
+     {
+      "title": "1.9 The collapse after Aristotle",
+      "page": 18
+     },
+     {
+      "title": "1.10 Taoism in ancient China",
+      "page": 23
+     },
+     {
+      "title": "1.11 Note",
+      "page": 27
+     }
+    ]
+   },
+   {
+    "key": "ch2",
+    "num": 2,
+    "part": "",
+    "title": "The Christian Middle Ages",
+    "start": 29,
+    "sections": [
+     {
+      "title": "2.1 The Roman law: property rights and laissez-faire",
+      "page": 31
+     },
+     {
+      "title": "2.2 Early Christian attitudes towards merchants",
+      "page": 32
+     },
+     {
+      "title": "2.3 The Carolingians and canon law",
+      "page": 36
+     },
+     {
+      "title": "2.4 Canonists and Romanists at the University of Bologna",
+      "page": 37
+     },
+     {
+      "title": "2.5 The canonist prohibition of usury",
+      "page": 42
+     },
+     {
+      "title": "2.6 Theologians at the University of Paris",
+      "page": 47
+     },
+     {
+      "title": "2.7 The philosopher-theologian: St Thomas Aquinas",
+      "page": 51
+     },
+     {
+      "title": "2.8 Late thirteenth century scholastics: Franciscans and utility theory",
+      "page": 59
+     },
+     {
+      "title": "2.9 Notes",
+      "page": 64
+     }
+    ]
+   },
+   {
+    "key": "ch3",
+    "num": 3,
+    "part": "",
+    "title": "From Middle Ages to Renaissance",
+    "start": 65,
+    "sections": [
+     {
+      "title": "3.1 The great depression of the fourteenth century",
+      "page": 67
+     },
+     {
+      "title": "3.2 Absolutism and nominalism: the break-up of Thomism",
+      "page": 71
+     },
+     {
+      "title": "3.3 Utility and money: Buridan and Oresme",
+      "page": 72
+     },
+     {
+      "title": "3.4 The odd man out: Heinrich von Langenstein",
+      "page": 77
+     },
+     {
+      "title": "3.5 Usury and foreign exchange in the fourteenth century",
+      "page": 79
+     },
+     {
+      "title": "3.6 The worldly ascetic: San Bernardino of Siena",
+      "page": 81
+     },
+     {
+      "title": "3.7 The disciple: Sant'Antonino of Florence",
+      "page": 85
+     },
+     {
+      "title": "3.8 The Swabian liberals and the assault on the prohibition of usury",
+      "page": 88
+     },
+     {
+      "title": "3.9 Nominalists and active natural rights",
+      "page": 93
+     },
+     {
+      "title": "3.10 Notes",
+      "page": 94
+     }
+    ]
+   },
+   {
+    "key": "ch4",
+    "num": 4,
+    "part": "",
+    "title": "The late Spanish scholastics",
+    "start": 97,
+    "sections": [
+     {
+      "title": "4.1 The commercial expansion of the sixteenth century",
+      "page": 99
+     },
+     {
+      "title": "4.2 Cardinal Cajetan: liberal Thomist",
+      "page": 99
+     },
+     {
+      "title": "4.3 The School of Salamanca: the first generation",
+      "page": 101
+     },
+     {
+      "title": "4.4 The School of Salamanca: Azpi1cueta and Medina",
+      "page": 105
+     },
+     {
+      "title": "4.5 The School of Salamanca: the middle years",
+      "page": 109
+     },
+     {
+      "title": "4.6 The late Salamancans",
+      "page": 112
+     },
+     {
+      "title": "4.7 The learned extremist: Juan de Mariana",
+      "page": 117
+     },
+     {
+      "title": "4.8 The last Salamancans: Lessius and de Lugo",
+      "page": 122
+     },
+     {
+      "title": "4.9 The decline of scholasticism",
+      "page": 127
+     },
+     {
+      "title": "4.10 Parting shots: the storm over the Jesuits",
+      "page": 131
+     },
+     {
+      "title": "4.11 Notes",
+      "page": 133
+     }
+    ]
+   },
+   {
+    "key": "ch5",
+    "num": 5,
+    "part": "",
+    "title": "Protestants and Catholics",
+    "start": 135,
+    "sections": [
+     {
+      "title": "5.1 Luther, Calvin, and state absolutism",
+      "page": 137
+     },
+     {
+      "title": "5.2 Luther's economics",
+      "page": 139
+     },
+     {
+      "title": "5.3 The economics of Calvin and Calvinism",
+      "page": 140
+     },
+     {
+      "title": "5.4 Calvinists on usury",
+      "page": 143
+     },
+     {
+      "title": "5.5 Communist zealots: the Anabaptists",
+      "page": 146
+     },
+     {
+      "title": "5.6 Totalitarian communism in Munster",
+      "page": 150
+     },
+     {
+      "title": "5.7 The roots of messianic communism",
+      "page": 159
+     },
+     {
+      "title": "5.8 Non-scholastic Catholics",
+      "page": 164
+     },
+     {
+      "title": "5.9 Radical Huguenots",
+      "page": 167
+     },
+     {
+      "title": "5.10 George Buchanan: radical Calvinist",
+      "page": 171
+     },
+     {
+      "title": "5.11 Leaguers and politiques",
+      "page": 173
+     },
+     {
+      "title": "5.12 Notes",
+      "page": 174
+     }
+    ]
+   },
+   {
+    "key": "ch6",
+    "num": 6,
+    "part": "",
+    "title": "Absolutist thought in Italy and France",
+    "start": 177,
+    "sections": [
+     {
+      "title": "6.2 Italian humanism: the republicans",
+      "page": 181
+     },
+     {
+      "title": "6.3 Italian humanism: the monarchists",
+      "page": 184
+     },
+     {
+      "title": "6.4 'Old Nick': preacher of evil or first value-free political scientist?",
+      "page": 188
+     },
+     {
+      "title": "6.5 The spread of humanism in Europe",
+      "page": 194
+     },
+     {
+      "title": "6.6 Botero and the spread of Machiavellianism",
+      "page": 196
+     },
+     {
+      "title": "6.7 Humanism and absolutism in France",
+      "page": 199
+     },
+     {
+      "title": "6.8 The sceptic as absolutist: Michel de Montaigne",
+      "page": 201
+     },
+     {
+      "title": "6.9 Jean Bodin: apex of absolutist thought in France",
+      "page": 204
+     },
+     {
+      "title": "6.10 After Bodin",
+      "page": 207
+     },
+     {
+      "title": "6.11 Notes",
+      "page": 209
+     }
+    ]
+   },
+   {
+    "key": "ch7",
+    "num": 7,
+    "part": "",
+    "title": "Mercantilism: serving the absolute state",
+    "start": 211,
+    "sections": [
+     {
+      "title": "7.1 Mercantilism as the economic aspect of absolutism",
+      "page": 213
+     },
+     {
+      "title": "7.2 Mercantilism in Spain",
+      "page": 214
+     },
+     {
+      "title": "7.3 Mercantilism and Colbertism in France",
+      "page": 216
+     },
+     {
+      "title": "7.4 Mercantilism in England: textiles and monopolies",
+      "page": 221
+     },
+     {
+      "title": "7.5 Enserfdom in eastern Europe",
+      "page": 226
+     },
+     {
+      "title": "7.6 Mercantilism and inflation",
+      "page": 227
+     },
+     {
+      "title": "7.7 Notes",
+      "page": 230
+     }
+    ]
+   },
+   {
+    "key": "ch8",
+    "num": 8,
+    "part": "",
+    "title": "French mercantilist thought in the seventeenth century",
+    "start": 233,
+    "sections": [
+     {
+      "title": "8.1 Building the ruling elite",
+      "page": 235
+     },
+     {
+      "title": "8.2 The first major French mercantilist: Barthelemy de Laffemas",
+      "page": 236
+     },
+     {
+      "title": "8.3 The first 'Colbert': the duc de Sully",
+      "page": 239
+     },
+     {
+      "title": "8.4 The eccentric poet: Antoine de Montchretien",
+      "page": 240
+     },
+     {
+      "title": "8.5 The grandiose failure of Fran~ois du Noyer",
+      "page": 241
+     },
+     {
+      "title": "8.6 Under the rule of the cardinals, 1624-61",
+      "page": 243
+     },
+     {
+      "title": "8.7 Colbert and Louis XIV",
+      "page": 246
+     },
+     {
+      "title": "8.8 Louis XIV: apogee of absolutism (1638-1714)",
+      "page": 249
+     },
+     {
+      "title": "8.9 Notes",
+      "page": 251
+     }
+    ]
+   },
+   {
+    "key": "ch9",
+    "num": 9,
+    "part": "",
+    "title": "The liberal reaction against mercantilism in seventeenth century France",
+    "start": 253,
+    "sections": [
+     {
+      "title": "9.1 The croquants' rebellion",
+      "page": 255
+     },
+     {
+      "title": "9.2 Claude Joly and thefronde",
+      "page": 257
+     },
+     {
+      "title": "9.3 A single tax",
+      "page": 257
+     },
+     {
+      "title": "9.4 Rising opposition to collectivism by merchants and nobles",
+      "page": 259
+     },
+     {
+      "title": "9.5 The merchants and the council of commerce",
+      "page": 262
+     },
+     {
+      "title": "9.6 Marshal Vauban: royal engineer and single taxer",
+      "page": 262
+     },
+     {
+      "title": "9.7 Fleury, Fenelon, and the Burgundy circle",
+      "page": 263
+     },
+     {
+      "title": "9.8 The laissez-faire utilitarian: the Seigneur de Belesbat",
+      "page": 267
+     },
+     {
+      "title": "9.9 Boisguilbert and laissez-faire",
+      "page": 269
+     },
+     {
+      "title": "9.10 Optimistic handbook at the turn of the century",
+      "page": 273
+     },
+     {
+      "title": "9.11 Notes",
+      "page": 274
+     }
+    ]
+   },
+   {
+    "key": "ch10",
+    "num": 10,
+    "part": "",
+    "title": "Mercantilism and freedom in England from the Tudors to the Civil War",
+    "start": 275,
+    "sections": [
+     {
+      "title": "10.1 Tudor and Stuart absolutism",
+      "page": 277
+     },
+     {
+      "title": "10.2 Sir Thomas Smith: mercantilist for sound money",
+      "page": 280
+     },
+     {
+      "title": "10.3 The 'economic liberalism' of Sir Edward Coke",
+      "page": 283
+     },
+     {
+      "title": "10.5 The East India apologists strike back",
+      "page": 288
+     },
+     {
+      "title": "10.6 Prophet of 'empiricism': Sir Francis Bacon",
+      "page": 292
+     },
+     {
+      "title": "10.7 The Baconians: Sir William Petty and 'political arithmetic'",
+      "page": 296
+     },
+     {
+      "title": "10.8 Notes",
+      "page": 304
+     }
+    ]
+   },
+   {
+    "key": "ch11",
+    "num": 11,
+    "part": "",
+    "title": "Mercantilism and freedom in England from the Civil War to 1750",
+    "start": 307,
+    "sections": [
+     {
+      "title": "11.1 The Pettyites: Davenant, King, and 'the law of demand'",
+      "page": 309
+     },
+     {
+      "title": "11.2 Liberty and property: the Levellers and Locke",
+      "page": 312
+     },
+     {
+      "title": "11.3 Child, Locke, the rate of interest, and the coinage",
+      "page": 317
+     },
+     {
+      "title": "11.5 The inflationists",
+      "page": 327
+     },
+     {
+      "title": "11.6 The hard-money response",
+      "page": 332
+     },
+     {
+      "title": "11.7 Laissez-faire by mid-century: Tucker and Townshend",
+      "page": 335
+     },
+     {
+      "title": "11.8 Notes",
+      "page": 338
+     }
+    ]
+   },
+   {
+    "key": "ch12",
+    "num": 12,
+    "part": "",
+    "title": "The founding father of modern economics: Richard Cantillon",
+    "start": 343,
+    "sections": [
+     {
+      "title": "12.1 Cantillon the man",
+      "page": 345
+     },
+     {
+      "title": "12.2 Methodology",
+      "page": 347
+     },
+     {
+      "title": "12.3 Value and price",
+      "page": 349
+     },
+     {
+      "title": "12.4 Uncertainty and the entrepreneur",
+      "page": 351
+     },
+     {
+      "title": "12.5 Population theory",
+      "page": 352
+     },
+     {
+      "title": "12.6 Spatial economics",
+      "page": 354
+     },
+     {
+      "title": "12.7 Money and process analysis",
+      "page": 354
+     },
+     {
+      "title": "12.8 International monetary relations",
+      "page": 358
+     },
+     {
+      "title": "12.9 The self-regulation of the market",
+      "page": 359
+     },
+     {
+      "title": "12.10 Influence",
+      "page": 360
+     },
+     {
+      "title": "12.11 Notes",
+      "page": 361
+     }
+    ]
+   },
+   {
+    "key": "ch13",
+    "num": 13,
+    "part": "",
+    "title": "Physiocracy in mid-eighteenth century France",
+    "start": 363,
+    "sections": [
+     {
+      "title": "13.1 The sect",
+      "page": 365
+     },
+     {
+      "title": "13.2 Laissez-faire and free trade",
+      "page": 367
+     },
+     {
+      "title": "13.3 Laissez-faire forerunner: the marquis d' Argenson",
+      "page": 368
+     },
+     {
+      "title": "13.4 Natural law and property rights",
+      "page": 369
+     },
+     {
+      "title": "13.5 The single tax on land",
+      "page": 371
+     },
+     {
+      "title": "13.6 'Objective' value and cost of production",
+      "page": 374
+     },
+     {
+      "title": "13.7 The Tableau economique",
+      "page": 375
+     },
+     {
+      "title": "13.8 Strategy and influence",
+      "page": 377
+     },
+     {
+      "title": "13.9 Daniel Bernoulli and the founding of mathematical economics",
+      "page": 379
+     },
+     {
+      "title": "13.10 Notes",
+      "page": 382
+     }
+    ]
+   },
+   {
+    "key": "ch14",
+    "num": 14,
+    "part": "",
+    "title": "The brilliance of Turgot",
+    "start": 383,
+    "sections": [
+     {
+      "title": "14.1 The man",
+      "page": 385
+     },
+     {
+      "title": "14.2 Laissez-faire and free trade",
+      "page": 386
+     },
+     {
+      "title": "14.3 Value, exchange and price",
+      "page": 390
+     },
+     {
+      "title": "14.4 The theory of production and distribution",
+      "page": 393
+     },
+     {
+      "title": "14.5 The theory of capital~ entrepreneurship, savings and interest",
+      "page": 395
+     },
+     {
+      "title": "14.6 Theory of money",
+      "page": 401
+     },
+     {
+      "title": "14.7 Influence",
+      "page": 402
+     },
+     {
+      "title": "14.9 Notes",
+      "page": 412
+     }
+    ]
+   },
+   {
+    "key": "ch15",
+    "num": 15,
+    "part": "",
+    "title": "The Scottish Enlightenment",
+    "start": 415,
+    "sections": [
+     {
+      "title": "15.1 The founder: Gershom Carmichael",
+      "page": 417
+     },
+     {
+      "title": "15.2 Francis Hutcheson: teacher of Adam Smith",
+      "page": 420
+     },
+     {
+      "title": "15.3 The Scottish Enlightenment and Presbyterianism",
+      "page": 423
+     },
+     {
+      "title": "15.4 David Hume and the theory of money",
+      "page": 425
+     },
+     {
+      "title": "15.5 Notes",
+      "page": 430
+     }
+    ]
+   },
+   {
+    "key": "ch16",
+    "num": 16,
+    "part": "",
+    "title": "The celebrated Adam Smith",
+    "start": 433,
+    "sections": [
+     {
+      "title": "16.1 The mystery of Adam Smith",
+      "page": 435
+     },
+     {
+      "title": "16.2 The life of Smith",
+      "page": 438
+     },
+     {
+      "title": "16.3 The di vision of labour",
+      "page": 441
+     },
+     {
+      "title": "16.4 Productive vs unproductive labour",
+      "page": 444
+     },
+     {
+      "title": "16.5 The theory of value",
+      "page": 448
+     },
+     {
+      "title": "16.6 The theory of distribution",
+      "page": 458
+     },
+     {
+      "title": "16.7 The theory of money",
+      "page": 460
+     },
+     {
+      "title": "16.8 The myth of laissez-faire",
+      "page": 463
+     },
+     {
+      "title": "16.9 On taxation",
+      "page": 469
+     },
+     {
+      "title": "16.10 Notes",
+      "page": 471
+     }
+    ]
+   },
+   {
+    "key": "ch17",
+    "num": 17,
+    "part": "",
+    "title": "The spread of the Smithian movement",
+    "start": 475,
+    "sections": [
+     {
+      "title": "17.1 The Wealth of Nations and Jeremy Bentham",
+      "page": 477
+     },
+     {
+      "title": "17.2 The Influence of Dugald Stewart",
+      "page": 478
+     },
+     {
+      "title": "17.3 Malthus and the assault on population",
+      "page": 481
+     },
+     {
+      "title": "17.4 Resistance and triumph in Germany",
+      "page": 492
+     },
+     {
+      "title": "17.5 Smithianism in Russia",
+      "page": 498
+     },
+     {
+      "title": "17.6 The Smithian conquest of economic thought",
+      "page": 500
+     },
+     {
+      "title": "17.7 Notes",
+      "page": 502
+     }
+    ]
+   }
+  ]
+ }
+]
