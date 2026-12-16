@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sensiblue Claims Stress Test</title>
+<style>
+  @page { size: A4; margin: 15mm 14mm 16mm 14mm; }
+  :root { --ink:#1d2733; --muted:#5a6675; --blue:#1f6fb2; --blue-soft:#e6f0fa; --green:#2e8b57; --green-soft:#e7f5ec;
+          --amber:#b7791f; --amber-soft:#fdf3e1; --red:#b83232; --red-soft:#fbe9e9; --grey-soft:#f0f2f5; --line:#d5dde6; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans","Liberation Sans",sans-serif; color: var(--ink); font-size: 9.8pt; line-height: 1.45; margin: 0; background:#fff; }
+  h1 { font-size: 22pt; margin: 0 0 4px; color: var(--blue); }
+  h2 { font-size: 14pt; margin: 20px 0 8px; color: var(--blue); border-bottom: 2px solid var(--blue-soft); padding-bottom: 3px; break-after: avoid; }
+  h3 { font-size: 11pt; margin: 12px 0 4px; break-after: avoid; }
+  p { margin: 0 0 7px; }
+  ul, ol { margin: 4px 0 8px; padding-left: 20px; }
+  li { margin-bottom: 3px; }
+  .sub { color: var(--muted); font-size: 9pt; margin-bottom: 12px; }
+  .lead { background: var(--blue-soft); border-left: 5px solid var(--blue); padding: 10px 14px; border-radius: 6px; margin: 8px 0 12px; font-size: 10.4pt; }
+  .box { border: 1px solid var(--line); border-radius: 8px; padding: 9px 13px; margin: 9px 0; break-inside: avoid; }
+  .red { background: var(--red-soft); border-color: #efc1c1; } .amber { background: var(--amber-soft); border-color: #f0d6a6; }
+  .green { background: var(--green-soft); border-color: #b9e0c8; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 8.7pt; }
+  th, td { border: 1px solid var(--line); padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: var(--blue-soft); }
+  tr { break-inside: avoid; }
+  thead { display: table-header-group; }
+  h3 + table, h2 + table { break-before: avoid; }
+  .s { display: inline-block; font-size: 7.8pt; font-weight: bold; padding: 1px 6px; border-radius: 8px; white-space: nowrap; }
+  .ref { background: var(--red); color: #fff; } .con { background: #d9822b; color: #fff; }
+  .unf { background: #6b4fa0; color: #fff; } .unt { background: #8a96a5; color: #fff; } .ok { background: var(--green); color: #fff; }
+  .small { font-size: 8.4pt; color: var(--muted); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid2 .box { margin: 0; }
+  .pb { break-before: page; }
+  .keep { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<h1>Stress-testing the Sensiblue claims</h1>
+<div class="sub">Popper's falsification and Kahneman &amp; Tversky's heuristics and biases, applied to the three source documents and to our own two documents · December 2026 · Companion to <i>Clean Water for Our Building</i></div>
+
+<div class="lead"><b>Verdict.</b> The core idea holds up: filter first, then add a small, steady chlorine dose. That matches standard multi-barrier practice. But the <b>sizing, economics and performance claims</b> do not survive testing. Several are refuted by the documents' own numbers, several contradict each other, and the payback claim can't be tested at all because no price is given. Most of the errors lean the same way, towards the purchase, which is the signature of bias rather than chance. Nothing here says "don't do it". It says the pilot must be a <b>test that is allowed to fail</b>, not a demonstration built to succeed.</div>
+
+<h2>How the two lenses were used</h2>
+<div class="grid2">
+  <div class="box"><h3 style="margin-top:0">Karl Popper: try to prove it wrong</h3>
+  <ul>
+    <li>A claim counts only if we can say in advance <b>what result would prove it false</b>.</li>
+    <li>Agreeing examples prove little: a thousand white swans don't prove all swans are white. One black swan disproves it.</li>
+    <li>Watch for <b>escape clauses</b> that let a claim survive any result. Popper called these immunising stratagems.</li>
+    <li>Prefer bold, precise claims, then run the <b>severest test</b> we can afford.</li>
+  </ul></div>
+  <div class="box"><h3 style="margin-top:0">Kahneman &amp; Tversky: where judgement bends</h3>
+  <ul>
+    <li>Fast intuition uses shortcuts (heuristics) that fail in predictable ways.</li>
+    <li>The main ones here: <b>anchoring, framing, availability, representativeness, the law of small numbers, regression to the mean, base-rate neglect, the planning fallacy</b>, and "what you see is all there is" (WYSIATI).</li>
+    <li>Fixes: take the outside view (reference class), use base rates, run a premortem, and decide the test criteria before seeing results.</li>
+  </ul></div>
+</div>
+
+<p class="small">Status key: <span class="s ref">Refuted</span> the sources' own numbers or a basic fact contradicts it · <span class="s con">Contradicted</span> another source or section says otherwise · <span class="s unf">Unfalsifiable</span> as stated, no result could disprove it · <span class="s unt">Untested</span> testable but no evidence given · <span class="s ok">Survives</span> checks out so far.</p>
+
+<h2>1. Claim-by-claim falsification</h2>
+
+<h3>A. Sizing and hydraulics (Technical Assessment)</h3>
+<table>
+<thead><tr><th style="width:23%">Claim</th><th style="width:11%">Status</th><th style="width:36%">Why</th><th>Test that could refute it</th></tr></thead>
+<tr><td>Building uses 300,000 L/day (833 L per flat)</td><td><span class="s ok">Survives</span> arithmetic</td><td>360 × 833 = 299,880. That gives 104–167 L per person per day, plausible for Mumbai. But it is one unmetered estimate, and every later number is anchored on it.</td><td>Add up 30 days of tanker receipts and municipal meter readings. Refuted if the actual figure differs by more than about 20%.</td></tr>
+<tr><td>20% of water (60,000 L/day) is drinking and cooking</td><td><span class="s con">Contradicted</span></td><td>No data is given ("an analysis indicates"). Indian design norms (CPHEEO) allow about 10 L per person per day for drinking plus cooking. For 1,800–2,880 residents that is 18,000–28,800 L, or 6–10%. It reaches 20% only if washing dishes is included.</td><td>Fit a meter on one tower's kitchen riser for 2 weeks. Refuted if under 40,000 L/day scaled to both towers. This matters: it decides 6 units versus 2–3.</td></tr>
+<tr><td>30 units give "complete treatment" at 10,000 L/day each</td><td><span class="s ref">Refuted</span> on peak flow</td><td>Water isn't used evenly over 24 h. Average flow is 208 L/min. With the standard peak factor of 3 (CPHEEO), the busiest hour needs about <b>625 L/min</b>. 30 units at their 16 L/min maximum give only <b>480 L/min</b>. The 23,000 L/day "maximum" is just 16 L/min × 1,440 minutes, which assumes perfectly flat demand.</td><td>Log outlet flow every minute for 7 days. Refuted if peak flow is more than 480 L/min. Size on peak L/min, never on L/day.</td></tr>
+<tr><td>15 units can process 345,000 L/day</td><td><span class="s ref">Refuted</span></td><td>This needs every unit at full flow 24 hours a day, which real demand never does. Real capacity is set by the busiest hour, where 15 units give only 240 L/min.</td><td>Same flow log as above.</td></tr>
+<tr><td>Dose stays at 0.2–0.45 mg/L</td><td><span class="s unt">Untested</span> outside 4–16 L/min</td><td>The white paper specifies the dose only between 4 and 16 L/min per unit. All 30 units in parallel need at least 120 L/min combined to stay in range. Night flow will often be lower, and the dose there is not specified.</td><td>Measure free chlorine at 3 a.m. and in the morning peak. Refuted if outside 0.2–0.45 mg/L.</td></tr>
+<tr><td>Units work with ≥ 0.4 bar inlet pressure</td><td><span class="s con">Contradicted</span></td><td>The white paper gives a pressure <b>loss of about 1 bar at 16 L/min</b> per unit. A manifold at the roof tank outlet has almost no pressure. At ground level the pump side is around 9–10 bar, above the 6 bar limit. The assessment never says where the manifold goes, and neither location works as described.</td><td>Hydraulic calculation for the chosen location, then measure inlet and outlet pressure at design flow in the pilot.</td></tr>
+<tr><td>Salt: 2.4 kg treats 120,000 L; refill every 12 days</td><td><span class="s ok">Survives</span> arithmetic</td><td>This is correct at 20 g per 1,000 L. But the stated range (10–30 g) gives 80,000–240,000 L. The point estimate hides a 3× range. Total load is about 6 kg/day, 2.2 tonnes a year, or about 2.5 refills <b>every day</b> across 30 units.</td><td>Weigh the salt used during the pilot against metered litres.</td></tr>
+<tr><td>Salt costs ₹15–30 per 2.4 kg fill</td><td><span class="s unt">Untested</span></td><td>This implies ₹6–12.5 per kg for &gt;99.5% softener pellets, which looks low for retail.</td><td>Get three local quotes.</td></tr>
+</table>
+
+<h3>B. Disinfection and health</h3>
+<table>
+<thead><tr><th style="width:23%">Claim</th><th style="width:11%">Status</th><th style="width:36%">Why</th><th>Test that could refute it</th></tr></thead>
+<tr><td>Kills E. coli, coliforms, Legionella, Pseudomonas</td><td><span class="s con">Contradicted</span> for our water</td><td>WHO's benchmark for <i>effective disinfection</i> is ≥ 0.5 mg/L free chlorine after ≥ 30 minutes of contact at pH &lt; 8. The unit gives 0.2–0.45 mg/L, and the nearest flats get water within seconds to minutes. That is a <b>residual-maintenance dose</b>, suitable for keeping clean water clean, not primary disinfection of a sewage-contaminated source. IS 10500 also expects 0.5 mg/L where viral protection is needed.</td><td>Take samples at the flat closest to the manifold, the least contact time. Refuted if any sample has E. coli in 100 mL.</td></tr>
+<tr><td>Also controls Mycobacterium avium</td><td><span class="s unt">Untested</span>, bold</td><td><i>M. avium</i> is known to be far more chlorine-resistant than E. coli. The claim is cited only to a trade-magazine article and the product manual.</td><td>Ask for independent lab data on M. avium at 0.2–0.45 mg/L.</td></tr>
+<tr><td>Low chlorine "eliminates biofilm without accelerating corrosion" in GI pipes</td><td><span class="s unf">Unfalsifiable</span> as used</td><td>It is stated as the <i>conclusion</i> of Phase 3, which is supposed to be the evaluation. The answer is written before the test. The evidence says biofilm "stopped growing", not "eliminated". The KWR pilot used <b>PE pipe, not GI</b>, is ongoing, and reports interim results at 23 °C only.</td><td>Fit corrosion coupons and a biofilm coupon in a GI loop on the pilot, and measure at 3 and 6 months against an untreated loop.</td></tr>
+<tr><td>Demonstrates "elimination of discoloured water" (Phase 1)</td><td><span class="s ref">Refuted</span> by its own text</td><td>The same document says electrolysis "does not remove suspended solids, turbidity or dissolved organic carbon". Chlorine can also oxidise dissolved iron into <b>brown particles</b>. Any clearing would come from the filters, but the credit would go to the chlorinator.</td><td>Run a filter-only line beside a filter-plus-chlorinator line. Compare colour and iron.</td></tr>
+<tr><td>Blackish water is from concrete decay plus biofilm</td><td><span class="s unt">Untested</span>; one hypothesis among several</td><td>Rival explanations: manganese (black), iron sulphide from sewage (black, rotten-egg smell), tank sediment. Each needs a different fix.</td><td>Test manganese, iron, sulphide and H₂S smell at the tank outlet and in the sludge.</td></tr>
+<tr><td>Treating only the drinking line (Option B) is a valid choice</td><td><span class="s con">Contradicted</span> by the white paper</td><td>The white paper says Legionella infects people <b>through shower spray</b>. The assessment calls showers "gray water", and Options B and C leave them untreated or treated by a different system. Bathing water is not gray water: gray water is used water.</td><td>Not an experiment: a definition error. Reclassify bathing water as potable.</td></tr>
+</table>
+
+<h3>C. Durability, warranty, economics</h3>
+<table>
+<thead><tr><th style="width:23%">Claim</th><th style="width:11%">Status</th><th style="width:36%">Why</th><th>Test that could refute it</th></tr></thead>
+<tr><td>Warranty "7 years or 700,000 litres"</td><td><span class="s ref">Misleading frame</span></td><td>At 10,000 L/day a unit reaches 700,000 L in <b>70 days</b>, or 35 days in the 15-unit option. The turbine's 1,000,000 L warranty lasts about 100 days. "7 years" is the headline the reader anchors on.</td><td>Get written confirmation of which limit applies to a 30-storey building.</td></tr>
+<tr><td>Turbines last over 4,000,000 L in field testing</td><td><span class="s unt">Untested</span>; possible survivorship</td><td>No sample size or failure distribution is given. The maker warrants only a quarter of the claimed life. A warranty is what a seller will stake money on, so it shows their real confidence.</td><td>Ask for the number of units in the field, their failures and median life.</td></tr>
+<tr><td>Electrodes "rated for over 10,000 hours"</td><td><span class="s unt">Untested</span></td><td>With flow all day, that is about 417 days. The replacement cost is not stated anywhere.</td><td>Get a written price and expected life at our duty cycle.</td></tr>
+<tr><td>Ending household RO cuts intake from 300,000 to 200,000 L/day</td><td><span class="s ref">Refuted</span></td><td>That means 278 L per flat per day of RO <i>reject</i>, so about 185 L/day of RO water per flat at 40% recovery. Household ROs make roughly 10–20 L/day. "Up to 60%" is the worst case framed as typical. It also assumes residents will give up RO, but chlorinated water doesn't lower TDS or taste like RO water.</td><td>Survey: how many flats have RO, and their litres per day. Refuted if total reject is below 100,000 L/day, which is near-certain.</td></tr>
+<tr><td>Payback in 2–3 years from gas savings</td><td><span class="s unf">Unfalsifiable</span></td><td>No equipment, installation, filter or upkeep price is given anywhere, so the payback can't be computed. Savings go to households while costs fall on the society, which makes the incentives a mismatch. The €45–50k figure is the <i>solar</i> budget, not the water system's cost.</td><td>Get a priced quote, then compute payback from surveyed gas and RO use.</td></tr>
+<tr><td>Electrodes contain "rare-earth materials (platinum and iridium)"</td><td><span class="s ref">Refuted</span></td><td>Platinum and iridium are platinum-group metals, not rare earths. The white paper names a <b>ruthenium-iridium</b> coating, with no platinum. It is minor, but it shows the level of checking the document received.</td><td>—</td></tr>
+<tr><td>Status LED shows the system is OK</td><td><span class="s con">Contradicted</span></td><td>The LED reports salt level, not chlorine at the tap. The assessment itself says high TDS makes the LED "default to green". The indicator can say OK when the system is not working.</td><td>Weekly DPD chlorine tests at the farthest tap, never the LED alone.</td></tr>
+</table>
+
+<h3>D. Evidence offered (white paper and email)</h3>
+<table>
+<thead><tr><th style="width:23%">Claim</th><th style="width:11%">Status</th><th style="width:36%">Why</th><th>Test that could refute it</th></tr></thead>
+<tr><td>56-week pipe study: biofilm stopped growing from week 19 at 0.1 mg/L</td><td><span class="s unt">Citation mismatch</span></td><td>This is cited as reference [3], which is the CDC's general Legionnaires' disease page, not a pipe study. It may belong to [8] (Chen et al., Water Research 2025), but as printed it can't be verified.</td><td>Ask for the correct reference and read the study's conditions (pipe material, temperature).</td></tr>
+<tr><td>KWR pilot: Legionella growth stopped</td><td><span class="s unt">Preliminary</span></td><td>"Ongoing", "intermediary results", one contaminated tube and one clean tube, 23 °C only. The 37 °C run ends in Q1 2027.</td><td>Wait for the final 37 °C report.</td></tr>
+<tr><td>Ahmedabad school and Uganda (54 schools) results prove effectiveness</td><td><span class="s unt">Untested</span> for us</td><td>Hand-picked successes, shared by the seller. Before/after comparisons with no control are open to <b>regression to the mean</b>: projects start when water is at its worst, so "after" tends to look better anyway. Schools on rain or well water differ from 30-storey towers with sewage-contaminated sources.</td><td>Ask for all sites, failures included, with raw lab data and sample dates.</td></tr>
+<tr><td>EU-approved biocide; Chlorinsitu-V name; KWR; ProMinent</td><td><span class="s unt">Authority, not evidence</span></td><td>The white paper says the active substance is approved but <b>EU product approval is still pending</b>. Its Indian regulatory status is not stated.</td><td>Ask for the certificates that apply in India.</td></tr>
+</table>
+
+<h2>2. Bias map: where judgement bent, and the fix</h2>
+<table>
+<thead><tr><th style="width:19%">Bias (K&amp;T)</th><th style="width:47%">Where it shows</th><th>Correction</th></tr></thead>
+<tr><td><b>Anchoring</b></td><td>Every option derives from two unmetered anchors: 300,000 L/day and 10,000 L/unit/day. The 20% drinking share is a round number with no data. The "7 years" warranty headline anchors over the 700,000 L limit.</td><td>Meter first. Size on measured peak L/min. Read warranties in our litres.</td></tr>
+<tr><td><b>Framing</b></td><td>"Up to 60%" RO waste (the worst case shown as typical). "No chemicals to handle" (salt is a chemical; chlorine is still made). "2–3 year payback" with no cost.</td><td>Restate each claim in the reverse frame: "the warranty lapses after 70 days"; "RO wastes as little as 20%".</td></tr>
+<tr><td><b>Availability &amp; affect</b></td><td>EU Legionella deaths ("1 in 10 dies") and our own brown-water photos are vivid. They make action feel urgent but say nothing about whether <i>this</i> fix works here.</td><td>Use the local base rate. Test our shower water for Legionella before claiming a Legionella benefit.</td></tr>
+<tr><td><b>Representativeness</b></td><td>Schools in Gujarat and Uganda, Dutch homes and a single 3rd-floor flat are treated as like a 30-storey tower with sewage ingress. They differ in pressure, flow, contamination and scale.</td><td>Pilot at the real point of use: the tower manifold or a full riser, not a flat.</td></tr>
+<tr><td><b>Law of small numbers</b> (Tversky &amp; Kahneman, 1971)</td><td>One pilot unit, "pre- and post-treatment samples", one KWR tube. A single clean sample is weak evidence. Contamination is intermittent: monsoon, pump cycles, stagnation.</td><td>At least 8–12 sampling rounds over a monsoon period, at several points.</td></tr>
+<tr><td><b>Regression to the mean</b></td><td>Before/after reports (Ahmedabad "Before/After Sensiblue Installation"). Ours would repeat it: we started because the water looked worst.</td><td>Run a concurrent control line, not just before and after.</td></tr>
+<tr><td><b>Base-rate neglect</b></td><td>No failure rates, field return rates or Legionella prevalence for Mumbai. Only success cases are given.</td><td>Ask for the full installed base and its failures.</td></tr>
+<tr><td><b>Confirmation bias / motivated reasoning</b></td><td>Phase 3 states its conclusion ("without accelerating corrosion") before testing. The pilot is described as a "demonstration rig" to show residents, which is persuasion, not a test.</td><td>Pre-register pass/fail criteria (section 4). An independent lab picks the sample points.</td></tr>
+<tr><td><b>Conflict of interest → inside view</b></td><td>The assessment's advisors are discussing an MOU with the supplier (per the email). This is no criticism of intent; it is exactly the setting where honest people are most optimistic.</td><td>An independent engineer reviews the sizing. The committee sees the pass/fail criteria before the pilot.</td></tr>
+<tr><td><b>WYSIATI</b> (what you see is all there is)</td><td>Missing from the documents: price, installation location, peak flow, contact time, a fix for the sewage source (called "unaddressed" and then left out of all phases), who refills 2.5 units a day, and the electrode replacement cost.</td><td>List the unknowns explicitly and give each an owner.</td></tr>
+<tr><td><b>Planning fallacy</b></td><td>Phases have no durations, budgets or failure branches.</td><td>Outside view: ask how long comparable building retrofits took, and add a "what if Phase 2 fails" branch.</td></tr>
+<tr><td><b>Conjunction fallacy</b></td><td>Success needs <i>all</i> of these: source fixed, tanks fixed, peak flow met, pressure OK, dose in range, upkeep sustained. Each looks likely alone. Illustration: six links at 85% each give only <b>38%</b> together.</td><td>Find the weakest link and test it first: peak flow and pressure.</td></tr>
+<tr><td><b>Escape clauses</b> (Popper's immunising stratagem)</td><td>The operating-limits table (turbidity, iron, TOC, hardness, TDS) lets any failure be blamed on "inlet water out of spec". Then the product can never be proven not to work.</td><td>Log inlet water quality <i>during</i> the pilot, so a failure with in-spec water counts as a failure.</td></tr>
+<tr><td><b>Halo effect</b></td><td>The names VDH, ProMinent, KWR, the EU Directive and WHO lend credibility to claims they did not test.</td><td>Credit only results measured on this product under stated conditions.</td></tr>
+<tr><td><b>Status quo bias &amp; loss aversion</b> (committee side)</td><td>Solar's savings show up on a bill; water-safety gains are invisible losses avoided. The committee will under-weight them.</td><td>Frame water as risk avoided and money saved for each household (gas, RO), with real survey numbers.</td></tr>
+</table>
+
+<h2>3. Turning the lens on our own documents</h2>
+<p>Falsification must apply to us too. These statements in our concept note and the committee PDF don't survive the same tests, and should be corrected:</p>
+<table>
+<thead><tr><th style="width:34%">What we wrote</th><th style="width:33%">Problem</th><th>Correction</th></tr></thead>
+<tr><td>Concept note: "0.2–0.45 mg/L … within WHO guidelines"</td><td>True only against WHO's 5 mg/L <i>maximum</i>. It is below WHO's 0.5 mg/L after 30 minutes benchmark for effective disinfection. A framing error.</td><td>"A low residual dose to keep treated water safe in the pipes. It is not a substitute for fixing a contaminated source."</td></tr>
+<tr><td>Committee PDF: "That is enough to kill germs"</td><td>Overclaim, for the same reason.</td><td>"Enough to keep clean water clean."</td></tr>
+<tr><td>Committee PDF: the 56-week pipe study</td><td>Repeated a citation we haven't verified.</td><td>Mark it as "supplier-cited; source to be confirmed".</td></tr>
+<tr><td>Committee PDF: "pays for itself in 2–3 years"</td><td>Repeated a claim that can't be tested.</td><td>"Payback unknown until we have a priced quote."</td></tr>
+<tr><td>Committee PDF: Option C recommended</td><td>Made with no cost data and on the unverified 20% figure. My own anchoring.</td><td>"Recommendation after metering the kitchen line and getting quotes."</td></tr>
+<tr><td>Committee PDF, Step 4: pilot "done when one salt fill used"</td><td>A demonstration criterion, not a test. A single flat isn't representative.</td><td>Replace with the severe-test protocol below.</td></tr>
+<tr><td>Committee PDF, Step 6: 6 / 15 / 30 units</td><td>Sized on L/day.</td><td>Size on measured peak L/min.</td></tr>
+</table>
+
+<h2>4. A severe test: pilot protocol with failure criteria set in advance</h2>
+<div class="box green keep">
+<p><b>Principle:</b> write down now, and get the committee to sign off, the results that would make us <b>reject</b> or <b>resize</b> the system. Then run the pilot. The thresholds below are proposals for the committee to adjust before the pilot starts, not after.</p>
+<ol>
+<li><b>Location:</b> one full riser (or one tower's manifold section) at real pressure and flow, not a single flat.</li>
+<li><b>Control:</b> a filter-only line next to the filter-plus-Sensiblue line, to separate the effect of the filters from the chlorinator.</li>
+<li><b>Sample points:</b> inlet, after the filters, after the unit, the nearest flat (shortest contact time), the farthest flat, and a first draw after overnight standing.</li>
+<li><b>Frequency:</b> weekly for at least 12 weeks, including monsoon weeks. An NABL lab with coded (blind) sample IDs, sampling points chosen by the lab.</li>
+<li><b>Measure:</b> E. coli, total coliforms, heterotrophic plate count, free chlorine (DPD), turbidity, iron, manganese, TOC, pH, pressure before and after the unit, and flow logged every minute. Salt use is weighed. Inlet quality is logged so "out of spec" can't be claimed afterwards.</li>
+</ol>
+<p><b>Reject or resize if any of these happen:</b></p>
+<ul>
+<li>Any E. coli in 100 mL at any treated tap while inlet water is within spec.</li>
+<li>Free chlorine below 0.2 mg/L at the farthest tap in more than 1 sample in 10.</li>
+<li>No difference in colour or iron between the control line and the treated line. If so, any clearing is the filters' doing, not Sensiblue's.</li>
+<li>Pressure loss of more than 0.5 bar across the unit at the measured peak flow, or the top flat's pressure falling below what residents accept.</li>
+<li>Measured peak flow more than the installed units' combined 16 L/min capacity.</li>
+<li>Salt use more than 30 g per 1,000 L, or a missed refill in the logbook.</li>
+</ul>
+</div>
+
+<h2>5. Premortem: it's 2028 and the project failed. Why?</h2>
+<p class="small">Gary Klein's technique, which Kahneman recommends: imagine the failure, then list the causes. These need attention now.</p>
+<div class="grid2">
+<div class="box red"><ul>
+<li>Top-floor residents complained of low pressure, and staff bypassed the units.</li>
+<li>Refills slipped (2.5 a day, every day). Red LEDs were ignored, or green LEDs lied.</li>
+<li>Water stayed brown: chlorine turned dissolved iron into rust particles, and the tanks were never fully fixed.</li>
+<li>A lab found E. coli: the sewage source was never fixed and the low dose couldn't cope.</li>
+</ul></div>
+<div class="box red"><ul>
+<li>Warranties lapsed after about 70 days. Turbine and electrode replacements weren't budgeted.</li>
+<li>Residents kept their ROs, so the promised savings never came.</li>
+<li>Units were stolen or tampered with in shared areas.</li>
+<li>The committee funded solar. The pilot "succeeded" but proved nothing that scaled.</li>
+</ul></div>
+</div>
+
+<h2>6. What survives</h2>
+<div class="box green keep"><ul>
+<li><b>Order of treatment:</b> sieve, then carbon, then chlorinator last. This agrees with multi-barrier practice and survives every test here.</li>
+<li><b>A continuous low residual</b> to limit biofilm regrowth in <i>already-clean</i> water is well supported in principle.</li>
+<li><b>Flow-powered, salt-based dosing</b> removes the need for liquid chlorine handling and mains power. That is a real operational advantage, if the pressure and flow numbers work out.</li>
+<li><b>Basic arithmetic</b> on demand, salt per refill and building pressure checks out.</li>
+</ul>
+<p style="margin:0"><b>Bottom line:</b> fix the source and the tanks, meter peak flow, get a priced quote, then run the pilot above. If it passes, the claims will have survived a real attempt to refute them, and that is worth far more than any brochure.</p></div>
+
+<h2>Sources examined</h2>
+<ul class="small">
+<li>Technical Assessment and Unit Sizing for Sensiblue In-Line Water Chlorination Systems in High-Rise Residential Infrastructure.</li>
+<li>Sensiblue, "Legionella control at 45 °C with in-line salt electrolysis", white paper, November 2026.</li>
+<li>Email, P. van Rangelrooij (Sensiblue) to H. Mishra, 30 September 2026.</li>
+<li>Our own: <i>How the Water Pre-filtration and Chlorination Unit Works</i> (concept note) and <i>Clean Water for Our Building</i> (committee PDF).</li>
+<li>Reference points used for the tests: WHO Guidelines for Drinking-water Quality (free chlorine ≥ 0.5 mg/L after ≥ 30 min at pH &lt; 8 for effective disinfection); BIS IS 10500:2012 (residual free chlorine minimum 0.2 mg/L, 0.5 mg/L where viral protection is needed); CPHEEO Manual on Water Supply (about 10 L per person per day for drinking and cooking; peak factor of about 3). These are given from the standards as commonly cited; verify against the current editions before formal use.</li>
+<li>K. Popper, <i>The Logic of Scientific Discovery</i> and <i>Conjectures and Refutations</i>. A. Tversky &amp; D. Kahneman, "Belief in the law of small numbers" (1971), "Judgment under uncertainty: heuristics and biases" (1974), "The framing of decisions" (1981). D. Kahneman, <i>Thinking, Fast and Slow</i> (2011). G. Klein, "Performing a project premortem" (2007).</li>
+</ul>
+
+</body>
+</html>
