@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Water Self-Reliance Strategies</title>
+<style>
+  @page { size: A4; margin: 15mm 14mm 16mm 14mm; }
+  :root { --ink:#1d2733; --muted:#5a6675; --blue:#1f6fb2; --blue-soft:#e6f0fa; --green:#2e8b57; --green-soft:#e7f5ec;
+          --amber-soft:#fdf3e1; --red-soft:#fbe9e9; --line:#d5dde6; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans","Liberation Sans",sans-serif; color: var(--ink); font-size: 9.8pt; line-height: 1.45; margin: 0; background:#fff; }
+  h1 { font-size: 21pt; margin: 0 0 4px; color: var(--blue); }
+  h2 { font-size: 13.5pt; margin: 18px 0 7px; color: var(--blue); border-bottom: 2px solid var(--blue-soft); padding-bottom: 3px; break-after: avoid; }
+  h3 { font-size: 11pt; margin: 10px 0 4px; break-after: avoid; }
+  p { margin: 0 0 7px; }
+  ul, ol { margin: 4px 0 8px; padding-left: 20px; }
+  li { margin-bottom: 3px; }
+  .sub { color: var(--muted); font-size: 9pt; margin-bottom: 10px; }
+  .lead { background: var(--blue-soft); border-left: 5px solid var(--blue); padding: 10px 14px; border-radius: 6px; margin: 8px 0 12px; font-size: 10.2pt; }
+  .box { border: 1px solid var(--line); border-radius: 8px; padding: 9px 13px; margin: 9px 0; break-inside: avoid; }
+  .green { background: var(--green-soft); border-color: #b9e0c8; } .amber { background: var(--amber-soft); border-color: #f0d6a6; }
+  .red { background: var(--red-soft); border-color: #efc1c1; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 8.6pt; }
+  thead { display: table-header-group; }
+  th, td { border: 1px solid var(--line); padding: 5px 6px; text-align: left; vertical-align: top; }
+  th { background: var(--blue-soft); }
+  tr { break-inside: avoid; }
+  td.n { text-align: right; white-space: nowrap; } th.n { text-align: right; }
+  figure { margin: 8px 0 12px; break-inside: avoid; }
+  figure img { max-width: 100%; max-height: 82mm; display: block; margin: 0 auto; }
+  figcaption { font-size: 8.5pt; color: var(--muted); margin-top: 3px; }
+  .small { font-size: 8.3pt; color: var(--muted); }
+  .keep { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<h1>Water self-reliance: strategies and a Monte Carlo test</h1>
+<div class="sub">Two towers, 360 flats, about 3 lakh litres a day, of which 30,000 L comes by tanker today · 20,000 simulated years per strategy and scenario · December 2026 · Sensiblue is treated as disinfection only, with zero water saving</div>
+
+<div class="lead"><b>Verdict.</b> Tanker water is the last 10% of supply, so modest savings remove it first. In today's conditions, <b>fixing overflows, fitting low-flow taps and reusing RO reject water</b> (Portfolio A) removes the tankers in about <b>75% of simulated years</b>. Adding dual-flush cisterns and per-flat metering (B) raises that to 99%. In a moderate drought, with municipal supply cut 10–15%, B still keeps tanker need under 15,000 L/day in 82% of years. Only greywater recycling (D) holds up in a severe drought, and it is feasible in only about half the cases. The society can't become self-sufficient: rain and recycled water together cover at most about <b>9%</b> of use. <b>Cutting waste is the main lever; own sources are the backup.</b></div>
+
+<h2>1. The strategies</h2>
+<table>
+<thead><tr><th style="width:20%">Strategy</th><th style="width:32%">How it saves or supplies water</th><th style="width:22%">Range assumed in the model</th><th style="width:11%">Cost / effort</th><th>Notes</th></tr></thead>
+<tr><td><b>1. Fix tank overflows and leaks</b></td><td>Repair float valves, overflow alarms, leaking joints and cisterns</td><td>Loss today 2–8% of supply; 60–90% of it stopped</td><td>Low</td><td>Part of the tank repair already planned. Check by watching overflow pipes during pumping.</td></tr>
+<tr><td><b>2. Low-flow taps and showers</b></td><td>Aerators and flow restrictors on bath and kitchen taps and showers</td><td>15–30% less water on bathing and utensils; 50–90% of flats fit them</td><td>Low</td><td>Bulk purchase by the society; cheap per flat.</td></tr>
+<tr><td><b>3. Dual-flush cisterns</b></td><td>Smaller flush for liquids, or cistern displacement</td><td>20–40% less flushing water; 30–70% of flats fit them</td><td>Medium</td><td>Cistern replacement costs more than an aerator.</td></tr>
+<tr><td><b>4. Reuse RO reject water</b></td><td>Collect the purifier's waste stream for mopping and flushing</td><td>30–80% of flats have RO; 10–20 L/day output; 25–40% recovery; 30–70% of reject reused</td><td>Very low</td><td>A bucket or small tank; awareness drive.</td></tr>
+<tr><td><b>5. Per-flat meters and billing</b></td><td>People use less when they pay for what they use</td><td>3–12% less use; 70% chance the committee adopts and enforces it</td><td>Medium–high</td><td>Needs a general-body decision. Also finds leaks.</td></tr>
+<tr><td><b>6. Rainwater into the sump</b></td><td>Roof and paved runoff, filtered and disinfected, fed into the underground tank</td><td>Rain 1,500–3,200 mm/yr; roofs 1,500–2,500 m²; paved 1,000–3,000 m²; 50–85% captured; 80% chance the sewage ingress is sealed and water passes tests</td><td>Medium</td><td>Only after the recharge wells are separated from sewage. Supplies water only in Jun–Oct.</td></tr>
+<tr><td><b>7. Greywater recycling for flushing</b></td><td>Bath and laundry water treated in a small plant and piped to the separate toilet inlet lines</td><td>Plant 40–80 kL/day; 75–95% uptime; 50–80% of greywater collectable; <b>50% chance it is feasible</b></td><td>High</td><td>Drains are currently combined, so separate collection is a major retrofit. Needs a feasibility study.</td></tr>
+</table>
+<p>The strategies are grouped into four portfolios, each building on the last: <b>A. Quick wins</b> (1, 2, 4) · <b>B. A + fittings and metering</b> (+3, 5) · <b>C. B + rainwater harvesting</b> (+6) · <b>D. C + greywater recycling</b> (+7).</p>
+
+<h2>2. How the simulation works</h2>
+<ul>
+<li><b>20,000 simulated years</b> for each portfolio and scenario. Each run draws every uncertain input from its range (section 8). The same draws are shared across portfolios, so differences come from the strategy, not from luck.</li>
+<li><b>Monthly water balance:</b> tanker need = demand after savings − greywater − rainwater − municipal supply, and never below zero. Rain follows Mumbai's monsoon pattern: 94% falls in June–September.</li>
+<li><b>Scenarios:</b> municipal supply cut by <b>0%</b> (today), <b>10–15%</b> (moderate scarcity) or <b>20–30%</b> (severe scarcity), in every month except August–September, when the lakes have refilled. A <b>mixed future</b> combines 50% years like today, 35% moderate and 15% severe.</li>
+<li><b>Sensiblue saves no water in the model</b>, as instructed. Its role is described in section 6.</li>
+</ul>
+
+<h2>3. What each strategy is worth on its own</h2>
+<figure><img src="simulation/charts/levers.png" alt="Litres per day saved or supplied by each strategy">
+<figcaption>Today's conditions, each strategy alone. Low-flow fittings give the surest saving. Metering and greywater are bets: large if they happen, zero if they don't. Rainwater averages about 11,000 L/day over the year, but all of it arrives in the monsoon, when supply is least tight.</figcaption></figure>
+
+<h2>4. Tanker need by portfolio and scenario</h2>
+<figure><img src="simulation/charts/portfolios.png" alt="Tanker water needed by portfolio in three scenarios">
+<figcaption>Annual average tanker need. Dot = median, line = 10th–90th percentile of 20,000 runs. Dashed line = today's 30,000 L/day.</figcaption></figure>
+
+<table>
+<thead><tr><th>Portfolio</th><th class="n">Today: chance of no tankers all year</th><th class="n">Moderate: median tanker L/day</th><th class="n">Moderate: chance under 15k</th><th class="n">Severe: median tanker L/day</th><th class="n">Severe: chance of no tankers</th><th class="n">Mixed future: chance of no tankers</th></tr></thead>
+<tr><td>Baseline (do nothing)</td><td class="n">0%</td><td class="n">58,100</td><td class="n">0%</td><td class="n">86,300</td><td class="n">0%</td><td class="n">0%</td></tr>
+<tr><td>A. Quick wins</td><td class="n">75%</td><td class="n">22,900</td><td class="n">17%</td><td class="n">51,100</td><td class="n">0%</td><td class="n">38%</td></tr>
+<tr><td>B. A + fittings and metering</td><td class="n">99%</td><td class="n">3,400</td><td class="n">82%</td><td class="n">31,700</td><td class="n">0%</td><td class="n">64%</td></tr>
+<tr><td>C. B + rainwater harvesting</td><td class="n">99%</td><td class="n">2,300</td><td class="n">89%</td><td class="n">26,400</td><td class="n">0%</td><td class="n">64%</td></tr>
+<tr><td>D. C + greywater recycling</td><td class="n">99%</td><td class="n">0</td><td class="n">94%</td><td class="n">10,400</td><td class="n">36%</td><td class="n">80%</td></tr>
+</table>
+
+<figure><img src="simulation/charts/monthly.png" alt="Average monthly tanker need under moderate scarcity">
+<figcaption>Moderate scarcity, average across runs. Rainwater (C) helps only from May to October, so the dry-season tanker need between C and B is the same. Greywater (D) works all year, which is why it is the only strategy that keeps helping in severe droughts.</figcaption></figure>
+
+<h2>5. What drives the outcome</h2>
+<figure><img src="simulation/charts/sensitivity.png" alt="Sensitivity of portfolio B tanker need to each input">
+<figcaption>Portfolio B under moderate scarcity: how strongly each uncertain input moves tanker need. The biggest single swing is whether metering is adopted, followed by how large demand really is. Measuring demand and winning the metering vote are therefore worth more than refining any other estimate.</figcaption></figure>
+
+<div class="box">
+<h3 style="margin-top:0">Self-reliance in plain numbers</h3>
+<ul>
+<li><b>Water bought or piped in</b> falls by a median of 12% (A), 20% (B), 23% (C) and 30% (D).</li>
+<li><b>Own sources</b> (rain plus recycled water) supply a median of 5% of use with C and 9% with D. Even the full programme leaves the society about 90% dependent on municipal water. "Self-reliance" here means not needing tankers, not independence from the BMC.</li>
+<li><b>Money</b> (assuming tanker water costs ₹1,500–4,000 per 10,000 L, to be replaced with actual invoices): today's tankers cost a median of about <b>₹29 lakh a year</b>. In a moderate-scarcity year, Portfolio B avoids a median of about <b>₹50 lakh</b> (10th–90th percentile ₹31–74 lakh) compared with doing nothing.</li>
+</ul>
+</div>
+
+<h2>6. Where Sensiblue fits: disinfection only</h2>
+<div class="box amber">
+<p>Sensiblue saves no water and is not counted in any result above. It is an <b>optional disinfection step</b> wherever the society brings in water of uncertain quality:</p>
+<ul>
+<li><b>Rainwater fed into the sump (strategy 6):</b> after filtration, before mixing with the main supply. This is its strongest use case.</li>
+<li><b>Tanker water</b> of unknown source, before it enters the underground tank.</li>
+<li><b>The drinking-water line</b>, if the pilot passes the pre-registered tests in <i>Stress-testing the Sensiblue claims</i>.</li>
+</ul>
+<p style="margin:0">Any other chlorination method (a dosing pump, tablets) does the same job. The choice should rest on the pilot results and cost, not on water-saving claims. If residents do switch off their RO purifiers once they trust the tap water, there would be a small extra saving (strategy 4 already captures most of it). That is a bonus to measure, not to plan on.</p>
+</div>
+
+<h2>7. Recommended roadmap, with tests that could stop each phase</h2>
+<table>
+<thead><tr><th style="width:17%">Phase</th><th style="width:40%">Actions</th><th>Go / stop test</th></tr></thead>
+<tr><td><b>0. Measure</b></td><td>30 days of tanker receipts and BMC meter readings; check the overflow pipes during pumping; RO survey (how many flats, litres a day)</td><td>Replaces the model's assumed ranges with real numbers. If losses or demand differ a lot from the assumptions, rerun the model before spending.</td></tr>
+<tr><td><b>1. Quick wins (A)</b></td><td>Repair float valves and leaks with the tank repair; bulk-buy aerators and showerheads; RO-reject reuse drive</td><td>Within 3 months, tanker purchases should fall by more than normal month-to-month variation. If not, the savings aren't real; find out why before Phase 2.</td></tr>
+<tr><td><b>2. Fittings and metering (B)</b></td><td>Dual-flush programme; general-body vote on per-flat meters and billing</td><td>Metering is the biggest swing factor. If the vote fails, plan around Portfolio A and push harder on fittings.</td></tr>
+<tr><td><b>3. Rainwater (C)</b></td><td>Seal sewage from the recharge wells; filter, disinfect and test, then route roof runoff to the sump</td><td>Only after lab tests of harvested water show no E. coli. Optional Sensiblue or other chlorination here.</td></tr>
+<tr><td><b>4. Greywater (D)</b></td><td>Feasibility study: separate drains, plant space, cost; connect to the separate toilet inlet lines</td><td>Go only if the study confirms separate collection is possible at an acceptable cost. It is the only drought-proof option.</td></tr>
+</table>
+
+<h2>8. Limits of the model</h2>
+<div class="box red">
+<ul>
+<li><b>The inputs are assumptions, not measurements.</b> The ranges are typical values, and the society's real figures may differ. Phase 0 exists to replace them.</li>
+<li><b>Tankers are assumed to be the marginal source.</b> If BMC supply comes only in fixed hours and storage is short, savings may not cut tankers one-for-one. Check against the tank-filling records.</li>
+<li><b>Inputs are drawn independently.</b> In reality, flats that fit aerators may also be the ones that reuse RO water, so the true spread may be wider.</li>
+<li><b>Rebound and decay:</b> fittings get removed and habits slip. The model assumes savings persist.</li>
+<li><b>No capital costs are modelled.</b> Get quotes before comparing payback.</li>
+<li><b>Not modelled:</b> borewell or aquifer use (contaminated until remediated and tested), extra storage to bank BMC supply, and tanker water quality.</li>
+</ul>
+</div>
+
+<p class="small">Code and full results: <code>water-plan/simulation/water_mc.py</code>, <code>charts.py</code> and <code>results.json</code> (fixed random seed, so they can be reproduced). Use shares follow the IS 1172 breakdown of 135 L per person per day (bathing 55, clothes 20, flushing 30, utensils 10, cleaning 10, cooking 5, drinking 5). The monsoon pattern is approximate for Mumbai.</p>
+
+</body>
+</html>
