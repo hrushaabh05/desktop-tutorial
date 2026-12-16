@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clean Water Plan</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 18mm 15mm; }
+  :root {
+    --ink: #1d2733; --muted: #5a6675; --blue: #1f6fb2; --blue-soft: #e6f0fa;
+    --green: #2e8b57; --green-soft: #e7f5ec; --amber: #b7791f; --amber-soft: #fdf3e1;
+    --red: #b83232; --red-soft: #fbe9e9; --line: #d5dde6;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; color: var(--ink);
+         font-size: 10.6pt; line-height: 1.5; margin: 0; background: #fff; }
+  h1 { font-size: 25pt; line-height: 1.15; margin: 0 0 6px; color: var(--blue); }
+  h2 { font-size: 15pt; margin: 22px 0 8px; color: var(--blue); border-bottom: 2px solid var(--blue-soft); padding-bottom: 4px; }
+  h2, h3 { break-after: avoid; }
+  .keep { break-inside: avoid; }
+  h3 { font-size: 12pt; margin: 0 0 4px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 4px 0 8px; padding-left: 20px; }
+  li { margin-bottom: 3px; }
+  .sub { color: var(--muted); font-size: 10pt; margin-bottom: 14px; }
+  .lead { font-size: 12pt; background: var(--blue-soft); border-left: 5px solid var(--blue);
+          padding: 10px 14px; border-radius: 6px; margin: 10px 0 14px; }
+  .box { border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 10px 0; break-inside: avoid; }
+  .green { background: var(--green-soft); border-color: #b9e0c8; }
+  .amber { background: var(--amber-soft); border-color: #f0d6a6; }
+  .red { background: var(--red-soft); border-color: #efc1c1; }
+  .tag { display: inline-block; font-size: 8.5pt; font-weight: bold; padding: 1px 8px; border-radius: 10px;
+         background: var(--blue); color: #fff; margin-right: 6px; vertical-align: 2px; }
+  .step { display: flex; gap: 12px; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+          margin: 10px 0; break-inside: avoid; }
+  .num { flex: 0 0 38px; height: 38px; border-radius: 50%; background: var(--blue); color: #fff;
+         font-size: 17pt; font-weight: bold; display: flex; align-items: center; justify-content: center; }
+  .step .body { flex: 1; }
+  .done { background: var(--green-soft); border-radius: 6px; padding: 5px 10px; margin-top: 6px; font-size: 9.8pt; }
+  .done b { color: var(--green); }
+  .why { color: var(--muted); font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 10px; font-size: 9.6pt; break-inside: avoid; }
+  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: var(--blue-soft); }
+  .pick { background: var(--green-soft); }
+  .small { font-size: 8.8pt; color: var(--muted); }
+  .page-break { break-before: page; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid2 .box { margin: 0; }
+  svg text { font-family: "DejaVu Sans", sans-serif; }
+  .sources li { font-size: 9pt; }
+</style>
+</head>
+<body>
+
+<h1>Clean Water for Our Building</h1>
+<div class="sub">A step-by-step plan explained simply · From your water treatment contractor · December 2026<br>
+Based on: the Technical Assessment and Unit Sizing for Sensiblue in our towers, the Sensiblue white paper on Legionella and biofilm (Nov 2026), and the follow-up email from Sensiblue after IFAT India (30 Sep 2026).</div>
+
+<div class="lead"><b>The short version:</b> Our water is brown and dirty because germs, slime and rust are getting in at three places: the underground water, the overhead tanks and the old iron pipes. A small machine called <b>Sensiblue</b> can kill the germs using only salt and moving water. But it only works well <b>after we stop the dirt getting in</b>. So we clean and fix first, test one machine, prove it in a lab, and only then buy the big set.</div>
+
+<h2>1. What is wrong with our water?</h2>
+<p>Think of our building's water like a long slide. Water starts at the top and slides down to every flat. If any part of the slide is dirty, everyone at the bottom gets dirty water.</p>
+
+<div class="grid2">
+  <div class="box red"><h3>Problem 1: Dirty water underground</h3>
+  <p>By mistake, toilet water mixed with the rainwater we were putting back into the ground. Now the underground water has germs from poo in it (E. coli and coliforms). This is the most serious problem.</p></div>
+  <div class="box red"><h3>Problem 2: Old, broken overhead tanks</h3>
+  <p>The concrete tanks on the roof are crumbling inside, and slime grows on the walls. That is why the water in our toilets comes out brown or blackish.</p></div>
+  <div class="box amber"><h3>Problem 3: Old iron pipes</h3>
+  <p>The pipes are galvanised iron (GI). Old iron pipes rust, and the rust colours the water and gives slime a place to stick.</p></div>
+  <div class="box amber"><h3>Problem 4: Everyone fixes it alone</h3>
+  <p>Many families boil water or use an RO purifier. Boiling costs gas. RO machines throw away a lot of water down the drain.</p></div>
+</div>
+
+<h2>2. How do we clean water? (The three helpers)</h2>
+<p>Water must pass three helpers, always in this order. If the order is wrong, the cleaning fails.</p>
+
+<svg viewBox="0 0 720 150" width="100%" role="img" aria-label="Water path: overhead tank, then sieve filter, then sponge filter, then Sensiblue germ killer, then flats">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb2"/></marker></defs>
+  <g font-size="12">
+    <rect x="5" y="30" width="110" height="70" rx="10" fill="#fbe9e9" stroke="#b83232"/>
+    <text x="60" y="58" text-anchor="middle" font-weight="bold">Overhead</text><text x="60" y="75" text-anchor="middle" font-weight="bold">tank</text>
+    <text x="60" y="92" text-anchor="middle" font-size="10" fill="#5a6675">fix it first!</text>
+    <line x1="115" y1="65" x2="148" y2="65" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#a)"/>
+    <rect x="150" y="30" width="120" height="70" rx="10" fill="#e6f0fa" stroke="#1f6fb2"/>
+    <text x="210" y="55" text-anchor="middle" font-weight="bold">1. Sieve</text>
+    <text x="210" y="72" text-anchor="middle" font-size="10">sediment filter</text><text x="210" y="87" text-anchor="middle" font-size="10">catches sand, rust</text>
+    <line x1="270" y1="65" x2="303" y2="65" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#a)"/>
+    <rect x="305" y="30" width="120" height="70" rx="10" fill="#e6f0fa" stroke="#1f6fb2"/>
+    <text x="365" y="55" text-anchor="middle" font-weight="bold">2. Sponge</text>
+    <text x="365" y="72" text-anchor="middle" font-size="10">carbon filter</text><text x="365" y="87" text-anchor="middle" font-size="10">grabs smell, colour</text>
+    <line x1="425" y1="65" x2="458" y2="65" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#a)"/>
+    <rect x="460" y="30" width="130" height="70" rx="10" fill="#e7f5ec" stroke="#2e8b57"/>
+    <text x="525" y="55" text-anchor="middle" font-weight="bold">3. Germ killer</text>
+    <text x="525" y="72" text-anchor="middle" font-size="10">Sensiblue S4</text><text x="525" y="87" text-anchor="middle" font-size="10">salt makes chlorine</text>
+    <line x1="590" y1="65" x2="623" y2="65" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#a)"/>
+    <rect x="625" y="30" width="90" height="70" rx="10" fill="#fff" stroke="#5a6675"/>
+    <text x="670" y="62" text-anchor="middle" font-weight="bold">Our</text><text x="670" y="79" text-anchor="middle" font-weight="bold">flats</text>
+    <text x="360" y="130" text-anchor="middle" font-size="11" fill="#5a6675">The germ killer always goes LAST, so its chlorine keeps protecting the water all the way to the tap.</text>
+  </g>
+</svg>
+
+<div class="box">
+<p><b>1. The sieve (sediment filter).</b> Like a very fine tea strainer. A coarse one (100 micron) catches sand and rust; a fine one (1 micron, a thousand times thinner than a millimetre) even catches tiny germ eggs that chlorine can't kill well.</p>
+<p><b>2. The sponge (activated carbon filter).</b> Carbon is full of tiny holes. Dirt, smell and colour stick to it like dust to a magnet. Our water needs it because sewage got into it.</p>
+<p><b>3. The germ killer (Sensiblue S4).</b> Inside is a tiny water wheel. When water flows, the wheel spins and makes a little electricity, with no plug and no battery. That electricity turns ordinary salt into a small amount of chlorine, the same germ-fighter used in swimming pools, but much weaker: 0.2 to 0.45 mg in every litre. That is enough to kill germs but too little to taste much.</p>
+</div>
+
+<div class="box green">
+<h3>Why a small dose every day beats a big dose sometimes</h3>
+<p>Germs build slimy homes on pipe walls, called <b>biofilm</b>. It is like plaque on teeth. The worst germ, <b>Legionella</b>, hides inside tiny creatures that live in that slime, like soldiers hiding in a fort. A big blast of chlorine once in a while misses them. A small dose all the time is like brushing your teeth every day: the slime never gets a chance to grow back. In a 56-week test, slime stopped growing in pipes from week 19 with just 0.1 mg/L of chlorine. Without chlorine it kept growing.</p>
+<p class="small">Bonus: Legionella likes warm water (20–50 °C), so our geysers are a risk too. Steady chlorine also protects hot water and shower hoses.</p>
+</div>
+
+<h2 class="page-break">3. The step-by-step plan</h2>
+<p>Each step has a <b>"done when"</b> check. We don't move on until the check is passed. That way we never spend big money before we know it will work.</p>
+
+<div class="step"><div class="num">1</div><div class="body">
+<h3>Find out exactly what is in our water</h3>
+<p>Before a doctor gives medicine, they do a blood test. We do the same for water. Take samples from: the underground tank, the recharge wells, the overhead tank outlet, a kitchen tap and a toilet flush tap.</p>
+<ul>
+<li>Test for germs (E. coli, coliforms), cloudiness (turbidity), iron, organic dirt (TOC), hardness, salt (TDS) and pH.</li>
+<li>Use Palintest microbiological test kits for quick checks, and an accredited lab for the full report.</li>
+<li>Send the reports to Sensiblue (Paul van Rangelrooij and Wirijn Tholen) so they can say which filters we need.</li>
+</ul>
+<div class="done"><b>Done when:</b> we have one lab report for each of the five sample points, and Sensiblue has reviewed it.</div>
+</div></div>
+
+<div class="step"><div class="num">2</div><div class="body">
+<h3>Stop sewage from getting into the water</h3>
+<p>If your bucket has a hole, you fix the hole before you mop the floor. Here the "hole" is toilet water reaching the rainwater recharge wells.</p>
+<ul>
+<li>Find and seal every place where sewage or toilet water can reach the recharge wells.</li>
+<li>Stop pumping the contaminated underground water to the flats until tests show it is safe.</li>
+<li>Clean and disinfect the underground tank.</li>
+</ul>
+<p class="why">Why first: a gentle chlorine dose is made to keep clean water clean, not to fix sewage-polluted water. The machine is a guard, not a hospital.</p>
+<div class="done"><b>Done when:</b> no new sewage can reach the wells, and the underground tank tests show no E. coli.</div>
+</div></div>
+
+<div class="step"><div class="num">3</div><div class="body">
+<h3>Fix the overhead tanks and the worst pipes</h3>
+<p>The brown water in our toilets comes from here. Filters would clog within days if we skipped this.</p>
+<ul>
+<li>Drain, remove the mud, scrape off loose concrete and rust, seal cracks, and coat the inside with a food-safe lining.</li>
+<li>Replace rusty ladders, valves and pipes inside the tanks; fit tight, lockable lids and mesh on the vents.</li>
+<li>Flush the pipes and replace the worst rusted GI sections, starting with the flushing lines.</li>
+</ul>
+<div class="done"><b>Done when:</b> water from the tank outlet has iron below 0.2 mg/L and cloudiness at or below 0.5 NTU. These are the limits the Sensiblue unit needs.</div>
+</div></div>
+
+<div class="step"><div class="num">4</div><div class="body">
+<h3>Try one machine first (pilot)</h3>
+<p>Before buying shoes for the whole team, one player tries a pair. Install <b>one</b> Sensiblue S4 unit, with its filters, in a third-floor flat as a live demonstration.</p>
+<ul>
+<li>Residents can see it, see how easy the salt top-up is, and see the water change.</li>
+<li>Sensiblue offered to demonstrate the unit; they also shared results from a school project in Ahmedabad and 54 schools in Uganda.</li>
+<li>Agree a short MOU and SOP (who does what, how) with Sensiblue before the pilot starts.</li>
+</ul>
+<div class="done"><b>Done when:</b> the pilot has run long enough to use at least one full salt fill, with a weekly logbook of readings.</div>
+</div></div>
+
+<div class="step"><div class="num">5</div><div class="body">
+<h3>Prove it in a lab</h3>
+<p>Take water samples before and after the pilot unit and send them to a lab, with help from Dr. Bhupendra Pushkar (Mumbai University). Handle samples carefully so they don't get dirty on the way.</p>
+<div class="done"><b>Done when:</b> treated water shows <b>zero E. coli and zero coliforms in 100 mL</b>, meeting India's drinking water standard IS 10500:2012.</div>
+</div></div>
+
+<div class="step"><div class="num">6</div><div class="body">
+<h3>Choose how big to go</h3>
+<p>Our two towers use about <b>3 lakh litres a day</b> (300,000 L). Only about 1 in 5 litres (60,000 L) is for drinking and cooking. The rest is for bathing and flushing. One S4 unit is happiest treating about 10,000 L a day. So the choice is mostly: do we treat <i>all</i> the water, or only the drinking water?</p>
+<table>
+<tr><th>Option</th><th>What it treats</th><th>Machines</th><th>Good</th><th>Not so good</th></tr>
+<tr><td><b>A. Everything</b></td><td>All 3 lakh L</td><td>30 S4</td><td>Every tap protected; each unit works at a comfortable speed</td><td>Most machines to buy and refill</td></tr>
+<tr><td><b>B. Drinking only</b></td><td>60,000 L</td><td>6 S4</td><td>Fewest machines</td><td>Needs separate drinking-water pipes; toilets and showers not protected</td></tr>
+<tr class="pick"><td><b>C. Mixed</b></td><td>60,000 L drinking + 2.4 lakh L other</td><td>6 S4 + 1 large VDH system</td><td>Gentle dose for drinking, strong dose for flushing lines</td><td>Needs separate pipes, two kinds of equipment</td></tr>
+<tr><td><b>D. Half-size</b></td><td>Up to 3 lakh L</td><td>15 S4</td><td>Cheaper to start</td><td>Each unit runs over its comfortable speed: more refills, parts wear out sooner</td></tr>
+</table>
+<p class="small">My suggestion as contractor: Option C if the pipes can be separated, otherwise Option A. Option D is only a stepping stone.</p>
+<div class="done"><b>Done when:</b> the Managing Committee votes on one option, after seeing the lab results from Step 5.</div>
+</div></div>
+
+<div class="step"><div class="num">7</div><div class="body">
+<h3>Install the full system safely</h3>
+<ul>
+<li><b>Filters first:</b> 100-micron sieve → 1-micron sieve → carbon sponge → Sensiblue units side by side.</li>
+<li><b>Pressure control:</b> each unit needs at least 0.4 bar to spin its wheel and no more than 6 bar. Lower floors have 9–10 bar, so fit pressure-reducing valves there. Top floors have only about 0.5 bar, so they may need a booster pump.</li>
+<li><b>Lock it up:</b> the electrodes contain precious metals, so keep the units in a locked, airy cabinet.</li>
+</ul>
+<div class="done"><b>Done when:</b> the farthest tap in each tower shows about 0.2 mg/L chlorine or more on the test kit.</div>
+</div></div>
+
+<div class="step"><div class="num">8</div><div class="body">
+<h3>Look after it every week</h3>
+<table>
+<tr><th>Job</th><th>How often</th><th>What to do</th></tr>
+<tr><td>Salt top-up</td><td>About every 12 days per unit (Option A)</td><td>Add water-softener salt pellets (not table salt). Takes under 2 minutes.</td></tr>
+<tr><td>Light check</td><td>Every visit</td><td>Green light = fine. Red light = add salt.</td></tr>
+<tr><td>Chlorine test</td><td>Weekly</td><td>Test at the farthest tap; aim for 0.2 mg/L or more.</td></tr>
+<tr><td>Filter cartridges</td><td>When dirty or flow drops</td><td>Replace; more often in the monsoon.</td></tr>
+<tr><td>Water wheel (turbine)</td><td>About every 1–2 years</td><td>10-minute swap; part costs about €35.</td></tr>
+<tr><td>Lab test</td><td>Every 6–12 months</td><td>Full IS 10500 test.</td></tr>
+<tr><td>Rarely used taps</td><td>Weekly</td><td>Run them for a minute so water doesn't sit still.</td></tr>
+</table>
+<div class="done"><b>Done when:</b> it never is! One logbook, kept on the notice board, with every date and reading.</div>
+</div></div>
+
+<h2 class="page-break">4. Will it save money?</h2>
+<ul>
+<li><b>Gas:</b> a family spends about €10 a month of gas just boiling drinking water. The papers estimate the system pays for itself in <b>2 to 3 years</b> from savings like this.</li>
+<li><b>Water:</b> RO purifiers throw away up to 60% of the water they take in. Fewer RO machines means buying less tanker water.</li>
+<li><b>Salt:</b> very cheap. One 2.4 kg fill treats about 1.2 lakh litres.</li>
+<li><b>Solar vs water:</b> the committee may prefer spending its reserve (€45,000–50,000) on rooftop solar. A one-unit pilot costs very little and doesn't compete with the solar plan.</li>
+</ul>
+
+<h2>5. Questions I, as your contractor, will ask Sensiblue before we sign</h2>
+<p>A good contractor checks the small print. These points in the papers don't add up yet, and need clear written answers:</p>
+<div class="box amber">
+<ol>
+<li><b>Warranty in litres.</b> The warranty is "7 years or 700,000 litres". At 10,000 L a day, one unit reaches 700,000 L in about <b>70 days</b>. The water wheel's 1,000,000 L warranty would last about 100 days. Which applies to us?</li>
+<li><b>Pressure loss.</b> The white paper says each unit loses about 1 bar of pressure at full flow (16 L/min). Our top floors have only about 0.5 bar. Will the top flats get enough water? How big a booster pump is needed?</li>
+<li><b>Busy-hour flow.</b> Units are sized on litres per day, but everyone showers in the same morning hours. 30 units at 16 L/min handle about 480 L per minute. Is that enough for our busiest hour?</li>
+<li><b>RO savings maths.</b> The report says stopping RO cuts our intake from 3 lakh to 2 lakh litres a day, but drinking water is only 60,000 L. Please show the calculation.</li>
+<li><b>Electrode life.</b> Electrodes are rated for about 10,000 hours of use, around 14 months if water flows all day. What does a replacement cost?</li>
+<li><b>Salt cost.</b> The report gives ₹15–30 per 2.4 kg fill. Let's check the real price of softener salt in Mumbai.</li>
+<li><b>Approvals.</b> EU product approval is still pending. What certificates does it have for use in India?</li>
+</ol>
+</div>
+
+<div class="keep"><h2>6. Words to know</h2>
+<table>
+<tr><th>Word</th><th>Simple meaning</th></tr>
+<tr><td>Biofilm</td><td>Slime that germs build on pipe and tank walls, like plaque on teeth</td></tr>
+<tr><td>Chlorine (free chlorine, HOCl)</td><td>The germ-fighter made from salt. Works best when the water's pH is 7–8</td></tr>
+<tr><td>E. coli / coliforms</td><td>Germs from poo. Finding them means sewage got in</td></tr>
+<tr><td>Legionella</td><td>A germ that grows in warm water and makes people sick when they breathe in shower mist</td></tr>
+<tr><td>Micron</td><td>One thousandth of a millimetre</td></tr>
+<tr><td>NTU (turbidity)</td><td>How cloudy the water is. Lower is clearer</td></tr>
+<tr><td>bar</td><td>How hard the water pushes. 1 bar is about the push of a 10-metre-tall water column</td></tr>
+<tr><td>mg/L</td><td>Milligrams in one litre. 1 mg/L is like one pinch in a big bucket</td></tr>
+<tr><td>GI pipe</td><td>Galvanised iron pipe: iron with a zinc coat. Rusts as it gets old</td></tr>
+</table></div>
+
+<h2>Sources</h2>
+<ul class="sources">
+<li>Technical Assessment and Unit Sizing for Sensiblue In-Line Water Chlorination Systems in High-Rise Residential Infrastructure (Sannishtha Foundation, with Prashaant Mishra and Hrushaabh Mishra).</li>
+<li>Sensiblue, "Legionella control at 45 °C with in-line salt electrolysis", white paper for installers, November 2026, and the studies it cites (WHO, ECDC, CDC, KWR Water Research).</li>
+<li>Email from Paul van Rangelrooij (Sensiblue) to Hrushaabh Mishra, "It was a pleasure meeting you at IFAT India…", 30 September 2026: action items on test results, test kits, water reports, MOU/SOP and a pilot.</li>
+</ul>
+<p class="small">The figures here come from the supplier's documents and are typical values. Final sizing, doses and maintenance intervals must be confirmed by a site survey, the lab results and written answers from the supplier.</p>
+
+</body>
+</html>
