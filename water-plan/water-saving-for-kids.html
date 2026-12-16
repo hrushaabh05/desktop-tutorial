@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Saving Our Water</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 18mm 15mm; }
+  :root {
+    --ink: #1d2733; --muted: #5a6675; --blue: #1f6fb2; --blue-soft: #e6f0fa;
+    --green: #2e8b57; --green-soft: #e7f5ec; --amber: #b7791f; --amber-soft: #fdf3e1;
+    --red: #b83232; --red-soft: #fbe9e9; --line: #d5dde6;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; color: var(--ink);
+         font-size: 10.6pt; line-height: 1.5; margin: 0; background: #fff; }
+  h1 { font-size: 25pt; line-height: 1.15; margin: 0 0 6px; color: var(--blue); }
+  h2 { font-size: 15pt; margin: 22px 0 8px; color: var(--blue); border-bottom: 2px solid var(--blue-soft); padding-bottom: 4px; }
+  h2, h3 { break-after: avoid; }
+  .keep { break-inside: avoid; }
+  h3 { font-size: 12pt; margin: 0 0 4px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 4px 0 8px; padding-left: 20px; }
+  li { margin-bottom: 3px; }
+  .sub { color: var(--muted); font-size: 10pt; margin-bottom: 14px; }
+  .lead { font-size: 12pt; background: var(--blue-soft); border-left: 5px solid var(--blue);
+          padding: 10px 14px; border-radius: 6px; margin: 10px 0 14px; }
+  .box { border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 10px 0; break-inside: avoid; }
+  .green { background: var(--green-soft); border-color: #b9e0c8; }
+  .amber { background: var(--amber-soft); border-color: #f0d6a6; }
+  .red { background: var(--red-soft); border-color: #efc1c1; }
+  .tag { display: inline-block; font-size: 8.5pt; font-weight: bold; padding: 1px 8px; border-radius: 10px;
+         background: var(--blue); color: #fff; margin-right: 6px; vertical-align: 2px; }
+  .step { display: flex; gap: 12px; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+          margin: 10px 0; break-inside: avoid; }
+  .num { flex: 0 0 38px; height: 38px; border-radius: 50%; background: var(--blue); color: #fff;
+         font-size: 17pt; font-weight: bold; display: flex; align-items: center; justify-content: center; }
+  .step .body { flex: 1; }
+  .done { background: var(--green-soft); border-radius: 6px; padding: 5px 10px; margin-top: 6px; font-size: 9.8pt; }
+  .done b { color: var(--green); }
+  .why { color: var(--muted); font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 10px; font-size: 9.6pt; break-inside: avoid; }
+  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: var(--blue-soft); }
+  .pick { background: var(--green-soft); }
+  .small { font-size: 8.8pt; color: var(--muted); }
+  .page-break { break-before: page; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid2 .box { margin: 0; }
+  svg text { font-family: "DejaVu Sans", sans-serif; }
+  .sources li { font-size: 9pt; }
+
+  .big { font-size: 20pt; font-weight: bold; color: var(--blue); }
+  .stat { text-align:center; }
+  .grid3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; }
+  .grid3 .box { margin:0; }
+  td.n { text-align:right; }
+</style>
+</head>
+<body>
+
+<h1>Saving Our Water: How We Stop Buying Tankers</h1>
+<div class="sub">The water-saving report explained simply · For the Managing Committee · December 2026<br>
+Based on the full report <i>Water self-reliance: strategies and a Monte Carlo test</i> and its computer simulation.</div>
+
+<div class="lead"><b>The short version:</b> Every day, our building buys <b>3 tanker trucks</b> of water because the BMC (the city water department) doesn't give us enough. We don't need a giant new water source to stop that. We just need to <b>stop wasting water</b>: fix the leaks, put water-saving caps on taps, reuse the water that RO purifiers throw away, and give every flat its own water meter. The computer says that would stop the tankers in almost every year like this one. Making our <b>own</b> water (from rain or by recycling) helps less than you'd think, but it is our backup for very dry years.</div>
+
+<h2>1. How much water do we use?</h2>
+<div class="grid3">
+  <div class="box stat"><div class="big">3,00,000 L</div>used every day by our 360 flats. That is about <b>2,000 bathtubs</b>, every single day.</div>
+  <div class="box stat"><div class="big">2,70,000 L</div>comes from the BMC pipe. That's 9 out of every 10 buckets.</div>
+  <div class="box stat red"><div class="big">30,000 L</div>comes by tanker: <b>3 trucks a day</b>, about ₹29 lakh a year (our guess at the price).</div>
+</div>
+<p style="margin-top:10px">Here's the important trick. The tankers are only the <b>last 1 bucket out of 10</b>. So if we save just one bucket in ten, we don't need the tankers at all. It's like your pocket money: if you are always ₹10 short, you don't need a new job. You just stop buying one snack.</p>
+
+<h2>2. Seven ways to save or make water</h2>
+<div class="step"><div class="num">1</div><div class="body"><h3>Fix the leaks and overflowing tanks</h3>Water spills from the roof tanks when the pump fills them too much, and pipes drip. Fixing them is like plugging holes in a bucket. <span class="why">Cheap. We are already repairing the tanks.</span></div></div>
+<div class="step"><div class="num">2</div><div class="body"><h3>Water-saving caps on taps and showers</h3>A small cap called an "aerator" mixes air into the water. It feels the same but uses up to a third less. <span class="why">Cheap. The single surest saving.</span></div></div>
+<div class="step"><div class="num">3</div><div class="body"><h3>Two-button toilet flush</h3>A small flush for pee, a big flush for poo, instead of a big flush every time. <span class="why">Medium cost: new cisterns.</span></div></div>
+<div class="step"><div class="num">4</div><div class="body"><h3>Reuse the RO purifier's waste water</h3>Kitchen RO purifiers throw away 2–3 glasses of water for every glass they clean. Catch it in a bucket and use it to mop or flush. <span class="why">Almost free. Just a habit.</span></div></div>
+<div class="step"><div class="num">5</div><div class="body"><h3>A water meter for every flat</h3>Like an electricity meter: each family pays for what it uses. People are more careful when they can see the number. <span class="why">Medium–high cost. The whole society must vote for it.</span></div></div>
+<div class="step"><div class="num">6</div><div class="body"><h3>Catch rainwater</h3>Rain from the roof is cleaned and poured into our underground tank. <span class="why">But first we must stop toilet water leaking into the rainwater pits, or we'd be storing germs.</span></div></div>
+<div class="step"><div class="num">7</div><div class="body"><h3>Recycle bath and washing water for toilets</h3>Water from showers and washing machines is cleaned in a small plant and used again to flush toilets. <span class="why">Expensive, and our drain pipes are all mixed together, so we're not yet sure it can be built here.</span></div></div>
+
+<p>We put these ideas into four <b>teams</b>, and each team adds more to the one before:</p>
+<table>
+<tr><th>Team</th><th>What's in it</th><th>Cost</th></tr>
+<tr><td><b>Team A</b></td><td>1 Fix leaks + 2 Tap caps + 4 RO water</td><td>Low</td></tr>
+<tr><td><b>Team B</b></td><td>Team A + 3 Two-button flush + 5 Meters</td><td>Medium</td></tr>
+<tr><td><b>Team C</b></td><td>Team B + 6 Rainwater</td><td>Medium</td></tr>
+<tr><td><b>Team D</b></td><td>Team C + 7 Recycling bath water</td><td>High</td></tr>
+</table>
+
+<h2>3. How did the computer test them?</h2>
+<div class="box">
+<p>Nobody knows the future exactly. Will it rain a lot or a little? Will most families fit the tap caps, or only half? How much water do we really use?</p>
+<p>So we did what a board-game player does: <b>roll the dice many times and see what usually happens</b>. The computer played out <b>20,000 pretend years</b>. Each time it "rolled" a different amount of rain, a different number of helpful families, and so on. Then we counted how often each team won. This is called a <b>Monte Carlo simulation</b>, named after a famous casino.</p>
+<p style="margin:0">We tested three kinds of future: <b>a normal year</b> like today, <b>a dry year</b> (the BMC gives 10–15% less) and <b>a very dry year</b> (the BMC gives 20–30% less).</p>
+</div>
+
+<h2>4. What did the computer find?</h2>
+<h3>In a normal year like today</h3>
+<table>
+<tr><th>Team</th><th class="n">Chance we need no tankers all year</th></tr>
+<tr><td>Do nothing</td><td class="n">0 out of 100 years</td></tr>
+<tr><td>Team A</td><td class="n">75 out of 100 years</td></tr>
+<tr><td>Team B, C or D</td><td class="n">99 out of 100 years</td></tr>
+</table>
+
+<h3>In dry and very dry years</h3>
+<div class="keep"><svg viewBox="0 0 640 340" width="100%" role="img" aria-label="Tanker trucks needed per day in a dry year and a very dry year, for each team">
+<rect x="150" y="6" width="12" height="12" rx="2" fill="#257de0"/><text x="168" y="16" font-size="11" fill="#191919">Dry year (BMC gives 10–15% less)</text>
+<rect x="390" y="6" width="12" height="12" rx="2" fill="#f47230"/><text x="408" y="16" font-size="11" fill="#191919">Very dry year (BMC gives 20–30% less)</text>
+<line x1="150" y1="30" x2="150" y2="290" stroke="#e6e6e6"/>
+<text x="150" y="302" font-size="10" fill="#666" text-anchor="middle">0</text>
+<line x1="198" y1="30" x2="198" y2="290" stroke="#e6e6e6"/>
+<text x="198" y="302" font-size="10" fill="#666" text-anchor="middle">1</text>
+<line x1="246" y1="30" x2="246" y2="290" stroke="#e6e6e6"/>
+<text x="246" y="302" font-size="10" fill="#666" text-anchor="middle">2</text>
+<line x1="294" y1="30" x2="294" y2="290" stroke="#e6e6e6"/>
+<text x="294" y="302" font-size="10" fill="#666" text-anchor="middle">3</text>
+<line x1="342" y1="30" x2="342" y2="290" stroke="#e6e6e6"/>
+<text x="342" y="302" font-size="10" fill="#666" text-anchor="middle">4</text>
+<line x1="390" y1="30" x2="390" y2="290" stroke="#e6e6e6"/>
+<text x="390" y="302" font-size="10" fill="#666" text-anchor="middle">5</text>
+<line x1="438" y1="30" x2="438" y2="290" stroke="#e6e6e6"/>
+<text x="438" y="302" font-size="10" fill="#666" text-anchor="middle">6</text>
+<line x1="486" y1="30" x2="486" y2="290" stroke="#e6e6e6"/>
+<text x="486" y="302" font-size="10" fill="#666" text-anchor="middle">7</text>
+<line x1="534" y1="30" x2="534" y2="290" stroke="#e6e6e6"/>
+<text x="534" y="302" font-size="10" fill="#666" text-anchor="middle">8</text>
+<line x1="582" y1="30" x2="582" y2="290" stroke="#e6e6e6"/>
+<text x="582" y="302" font-size="10" fill="#666" text-anchor="middle">9</text>
+<text x="140" y="56" font-size="12" fill="#191919" text-anchor="end">Do nothing</text>
+<rect x="150" y="40" width="278" height="13" rx="3" fill="#257de0"/>
+<text x="433" y="51" font-size="10.5" fill="#191919">5.8</text>
+<rect x="150" y="57" width="413" height="13" rx="3" fill="#f47230"/>
+<text x="568" y="68" font-size="10.5" fill="#191919">8.6</text>
+<text x="140" y="108" font-size="12" fill="#191919" text-anchor="end">Team A</text>
+<rect x="150" y="92" width="110" height="13" rx="3" fill="#257de0"/>
+<text x="265" y="103" font-size="10.5" fill="#191919">2.3</text>
+<rect x="150" y="109" width="245" height="13" rx="3" fill="#f47230"/>
+<text x="400" y="120" font-size="10.5" fill="#191919">5.1</text>
+<text x="140" y="160" font-size="12" fill="#191919" text-anchor="end">Team B</text>
+<rect x="150" y="144" width="14" height="13" rx="3" fill="#257de0"/>
+<text x="169" y="155" font-size="10.5" fill="#191919">0.3</text>
+<rect x="150" y="161" width="154" height="13" rx="3" fill="#f47230"/>
+<text x="309" y="172" font-size="10.5" fill="#191919">3.2</text>
+<text x="140" y="212" font-size="12" fill="#191919" text-anchor="end">Team C</text>
+<rect x="150" y="196" width="10" height="13" rx="3" fill="#257de0"/>
+<text x="165" y="207" font-size="10.5" fill="#191919">0.2</text>
+<rect x="150" y="213" width="125" height="13" rx="3" fill="#f47230"/>
+<text x="280" y="224" font-size="10.5" fill="#191919">2.6</text>
+<text x="140" y="264" font-size="12" fill="#191919" text-anchor="end">Team D</text>
+<text x="155" y="259" font-size="10.5" fill="#191919">0</text>
+<rect x="150" y="265" width="48" height="13" rx="3" fill="#f47230"/>
+<text x="203" y="276" font-size="10.5" fill="#191919">1</text>
+<text x="366.0" y="322" font-size="11" fill="#666" text-anchor="middle">Tanker trucks needed per day (1 truck = 10,000 litres) · typical result</text>
+</svg></div>
+<ul>
+<li><b>Team B is the star.</b> In a dry year it cuts 6 trucks a day to <b>less than half a truck</b>. That saves about <b>₹50 lakh</b> in a dry year.</li>
+<li><b>Rain helps less than you'd think.</b> All our rain falls in June to September, when the BMC is already giving us enough. In April and May, when we're thirsty, the rainwater tank is empty. (Team C is barely better than Team B.)</li>
+<li><b>Only recycling (Team D) helps in a very dry year,</b> because bath water is there every day of the year. But there's only a 50–50 chance it can be built here.</li>
+<li><b>We can never make all our own water.</b> Rain and recycling together give at most <b>1 bucket in 10</b>. We'll always need the BMC. Our goal is <b>no tankers</b>, not no BMC.</li>
+</ul>
+
+<div class="box green">
+<h3>What matters most?</h3>
+<p style="margin:0">The computer checked which "dice roll" changed the answer the most. The winner: <b>whether the society actually agrees to water meters</b>. Next: how much water we <i>really</i> use, which nobody has measured yet. So the two most useful things the committee can do are <b>win the meter vote</b> and <b>measure our water</b>.</p>
+</div>
+
+<h2>5. And Sensiblue?</h2>
+<div class="box amber">
+<p><b>Sensiblue does not save any water.</b> It is a <b>germ-killer</b>, not a water-saver, so the computer gave it zero.</p>
+<p style="margin:0">Where it <i>could</i> be useful: killing germs in the <b>rainwater</b> before it goes into our tank, in <b>tanker water</b> that comes from who-knows-where, and in our drinking water, but only if the test machine passes its lab tests first. Any other germ-killer (like a chlorine dosing pump) could do the same job, so we choose on test results and price.</p>
+</div>
+
+<h2>6. Our plan, step by step</h2>
+<div class="step"><div class="num">0</div><div class="body"><h3>Measure first (1 month)</h3>Write down every tanker receipt and BMC meter reading. Watch the roof overflow pipes while the pump runs. Count how many flats have RO purifiers.
+<div class="done"><b>Done when:</b> we have real numbers to replace the computer's guesses, and we've run the computer again with them.</div></div></div>
+<div class="step"><div class="num">1</div><div class="body"><h3>Team A: the quick wins</h3>Fix the float valves and leaks during the tank repair. Buy tap caps in bulk for every flat. Start the "save your RO water" campaign.
+<div class="done"><b>Done when:</b> within 3 months, we're buying clearly fewer tanker trucks. If we aren't, we find out why before spending more.</div></div></div>
+<div class="step"><div class="num">2</div><div class="body"><h3>Team B: flushes and meters</h3>Offer two-button flushes. Hold the society vote on water meters.
+<div class="done"><b>Done when:</b> the meters are fitted and billing has started. If the vote fails, we push harder on tap caps instead.</div></div></div>
+<div class="step"><div class="num">3</div><div class="body"><h3>Team C: rainwater</h3>Only after toilet water is sealed away from the rainwater pits. Clean and germ-kill the rainwater (Sensiblue could help here).
+<div class="done"><b>Done when:</b> a lab test of the rainwater shows no poo germs (E. coli).</div></div></div>
+<div class="step"><div class="num">4</div><div class="body"><h3>Team D: study bath-water recycling</h3>Ask an engineer: can we separate the bath drains from the toilet drains, and what will it cost?
+<div class="done"><b>Done when:</b> the study says yes at a fair price. Otherwise we stop here.</div></div></div>
+
+<h2>7. Be honest: what we don't know</h2>
+<div class="box red">
+<ul style="margin:0">
+<li>The computer used <b>sensible guesses</b>, not our building's real numbers. That's why Step 0 is "measure first".</li>
+<li>Saving water only cuts tankers if our tanks can hold the BMC water when it comes. We need to check this.</li>
+<li>People sometimes take the tap caps off, and good habits fade. The computer assumed they stick.</li>
+<li>We haven't added up the cost of building each idea yet. We need quotes before deciding.</li>
+</ul>
+</div>
+
+<div class="box green">
+<h3>Three things to remember</h3>
+<ol style="margin:0">
+<li>Tankers are only the last bucket in ten. <b>Saving water beats making water.</b></li>
+<li><b>Tap caps + fixing leaks + meters</b> (Team B) stop the tankers in almost every normal year.</li>
+<li><b>Sensiblue kills germs, but it doesn't save water.</b> Treat it as an extra, not a money-saver.</li>
+</ol>
+</div>
+
+<p class="small">Numbers are typical results from 20,000 simulated years. Tanker price assumed at ₹1,500–4,000 per 10,000 litres; replace it with real invoices. Full details, ranges and code: <i>Water-Self-Reliance-Strategies.pdf</i> and <code>water-plan/simulation/</code>.</p>
+</body>
+</html>
