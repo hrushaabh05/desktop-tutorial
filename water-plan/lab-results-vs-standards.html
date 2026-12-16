@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lab Results vs Standards</title>
+<style>
+  @page { size: A4; margin: 15mm 14mm 16mm 14mm; }
+  :root { --ink:#1d2733; --muted:#5a6675; --blue:#1f6fb2; --blue-soft:#e6f0fa; --green:#2e8b57; --green-soft:#e7f5ec;
+          --amber:#b7791f; --amber-soft:#fdf3e1; --red:#b83232; --red-soft:#fbe9e9; --line:#d5dde6; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans","Liberation Sans",sans-serif; color: var(--ink); font-size: 9.8pt; line-height: 1.45; margin: 0; background:#fff; }
+  h1 { font-size: 21pt; margin: 0 0 4px; color: var(--blue); }
+  h2 { font-size: 13.5pt; margin: 18px 0 7px; color: var(--blue); border-bottom: 2px solid var(--blue-soft); padding-bottom: 3px; break-after: avoid; }
+  h3 { font-size: 11pt; margin: 10px 0 4px; break-after: avoid; }
+  p { margin: 0 0 7px; }
+  ul, ol { margin: 4px 0 8px; padding-left: 20px; }
+  li { margin-bottom: 3px; }
+  a { color: var(--blue); }
+  .sub { color: var(--muted); font-size: 9pt; margin-bottom: 10px; }
+  .lead { background: var(--blue-soft); border-left: 5px solid var(--blue); padding: 10px 14px; border-radius: 6px; margin: 8px 0 12px; font-size: 10.2pt; }
+  .box { border: 1px solid var(--line); border-radius: 8px; padding: 9px 13px; margin: 9px 0; break-inside: avoid; }
+  .red { background: var(--red-soft); border-color: #efc1c1; } .amber { background: var(--amber-soft); border-color: #f0d6a6; }
+  .green { background: var(--green-soft); border-color: #b9e0c8; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 8.6pt; }
+  thead { display: table-header-group; }
+  th, td { border: 1px solid var(--line); padding: 5px 6px; text-align: left; vertical-align: top; }
+  th { background: var(--blue-soft); }
+  tr { break-inside: avoid; }
+  td.n { text-align: right; white-space: nowrap; }
+  .s { display: inline-block; font-size: 7.8pt; font-weight: bold; padding: 1px 6px; border-radius: 8px; white-space: nowrap; color:#fff; }
+  .pass { background: var(--green); } .fail { background: var(--red); } .warn { background: #d9822b; } .na { background: #8a96a5; }
+  .small { font-size: 8.3pt; color: var(--muted); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid2 .box { margin: 0; }
+  .sources li { font-size: 8.3pt; }
+</style>
+</head>
+<body>
+
+<h1>Sanand lab results vs WHO, IS 10500 and CPHEEO</h1>
+<div class="sub">GEMI State Water Laboratory, Gandhinagar · "Before" sample 2 July 2026, "After" sample 7 July 2026 · Sampling location: Sanand · Client: Mission Sustainability · Companion to <i>Stress-testing the Sensiblue claims</i> · December 2026</div>
+
+<div class="lead"><b>Verdict.</b> The "before" water was heavily contaminated with faecal bacteria, with <b>755 E. coli per 100 mL</b>, where the standard allows none. The "after" water had <b>no detectable coliforms, E. coli or faecal streptococci</b>. On those indicators it meets IS 10500 and WHO, which is an encouraging result. But it is <b>not proof</b> that the device works:
+<ul style="margin:6px 0 0">
+<li>The lab's chlorine test can't detect anything below <b>2 mg/L</b>. The standard's minimum is 0.2, and the device makes 0.2–0.45, so the chlorine itself was never measured.</li>
+<li>Total bacteria (standard plate count) <b>rose more than 12-fold</b>, to over 1,000,000 per mL. At that level, other bacteria can hide coliforms from the test.</li>
+<li>Turbidity stayed above the IS 10500 acceptable limit and the supplier's own inlet limit.</li>
+<li>It is one sample each, taken 5 days apart, by the client, with no control.</li>
+</ul></div>
+
+<h2>1. The standards used</h2>
+<table>
+<thead><tr><th style="width:22%">Parameter</th><th style="width:30%">IS 10500:2012 (acceptable / permissible*)</th><th style="width:28%">WHO</th><th>CPHEEO / other</th></tr></thead>
+<tr><td>pH</td><td>6.5–8.5 / no relaxation</td><td>pH &lt; 8 for effective chlorination</td><td>Sensiblue inlet: 6–9.5, best 7–8</td></tr>
+<tr><td>Turbidity</td><td>1 NTU / 5 NTU</td><td>&lt; 5 NTU for effective disinfection; ideally median &lt; 1 NTU</td><td>Sensiblue inlet: ≤ 0.5 NTU</td></tr>
+<tr><td>Total dissolved solids</td><td>500 / 2,000 mg/L</td><td>—</td><td>Sensiblue inlet: &lt; 500 mg/L</td></tr>
+<tr><td>Chloride</td><td>250 / 1,000 mg/L</td><td>—</td><td>—</td></tr>
+<tr><td>Free residual chlorine</td><td>min 0.2 mg/L at the consumer end (permissible 1 mg/L); min 0.5 mg/L where protection against viral infection is required</td><td>≥ 0.5 mg/L after 30 min contact at pH &lt; 8; health-based guideline value 5 mg/L</td><td>CPHEEO: 0.2 mg/L at the consumer end; 0.5 where viral protection is needed</td></tr>
+<tr><td>E. coli / thermotolerant coliforms</td><td>Shall not be detectable in any 100 mL</td><td>Not detectable in any 100 mL</td><td>—</td></tr>
+<tr><td>Total coliforms</td><td>Shall not be detectable in any 100 mL</td><td>—</td><td>—</td></tr>
+<tr><td>Heterotrophic / standard plate count</td><td>No limit</td><td>No health-based value; used as an operational indicator</td><td>US EPA: ≤ 500 CFU/mL treated as equivalent to a detectable residual; above 500 can suppress coliform detection. Health Canada: rises above baseline are undesirable</td></tr>
+<tr><td>Conductivity, salinity</td><td>No limit</td><td>—</td><td>—</td></tr>
+</table>
+<p class="small">* "Permissible limit in the absence of an alternate source". CPHEEO design figures used elsewhere in our documents: 135 L per person per day for cities with sewerage, of which drinking 5 and cooking 5 (IS 1172 breakdown); distribution peak factor 2.5–3.0. Source quality is noted in section 6.</p>
+
+<h2>2. Results compared with the standards</h2>
+<table>
+<thead><tr><th style="width:20%">Parameter</th><th style="width:12%">Before (2 Jul)</th><th style="width:12%">After (7 Jul)</th><th style="width:13%">Change</th><th style="width:14%">Against standard</th><th>What it means</th></tr></thead>
+<tr><td>pH</td><td class="n">7.73</td><td class="n">8.04</td><td class="n">+0.31</td><td><span class="s pass">Meets IS</span></td><td>Both within 6.5–8.5. After is just above WHO's pH &lt; 8 for effective chlorination. Electrolysis tends to raise pH, which shifts chlorine towards its weaker form.</td></tr>
+<tr><td>Turbidity (NTU)</td><td class="n">4.56</td><td class="n">2.40</td><td class="n">−47%</td><td><span class="s fail">Above IS acceptable</span></td><td>Both above IS 10500's 1 NTU, within the 5 NTU permissible limit. Both are well above Sensiblue's own 0.5 NTU inlet limit and WHO's ideal of 1 NTU. Chlorination doesn't remove turbidity, so the drop means filtration or different water.</td></tr>
+<tr><td>TDS (mg/L)</td><td class="n">160</td><td class="n">202</td><td class="n">+42</td><td><span class="s pass">Meets IS</span></td><td>Well under 500. The rise fits salt from the unit passing into the water.</td></tr>
+<tr><td>Chloride (mg/L)</td><td class="n">15.65</td><td class="n">23.97</td><td class="n">+8.3</td><td><span class="s pass">Meets IS</span></td><td>Well under 250. At the stated salt use of 20 g per 1,000 L, salt adds about 12 mg/L of chloride, so +8.3 is consistent with the unit using salt. Harmless at this level.</td></tr>
+<tr><td>Conductivity (µS/cm)</td><td class="n">296.4</td><td class="n">314.7</td><td class="n">+18</td><td><span class="s na">No limit</span></td><td>Same signal as TDS.</td></tr>
+<tr><td>Salinity (PSU)</td><td class="n">0.14</td><td class="n">0.15</td><td class="n">+0.01</td><td><span class="s na">No limit</span></td><td>Negligible.</td></tr>
+<tr><td>Free residual chlorine (mg/L)</td><td class="n">&lt; 2</td><td class="n">&lt; 2</td><td class="n">unknown</td><td><span class="s warn">Not assessable</span></td><td><b>The test's quantification limit is 2 mg/L</b>: 10 times the IS minimum and above the device's maximum output of 0.45. The lab could not have detected the chlorine the device is meant to make. This is the single biggest gap in the reports.</td></tr>
+<tr><td>Total coliforms (CFU/100 mL)</td><td class="n">27,255</td><td class="n">&lt; 1</td><td class="n">gone</td><td><span class="s fail">Before fails</span> <span class="s pass">After meets</span></td><td>Before: gross contamination. After: not detected. See the plate-count caveat below.</td></tr>
+<tr><td>Total coliforms (MPN/100 mL)</td><td class="n">1,600</td><td class="n">&lt; 2</td><td class="n">gone</td><td><span class="s fail">Before fails</span> <span class="s pass">After meets</span></td><td>1,600 is usually the top of the MPN table, meaning "1,600 or more": the test was saturated.</td></tr>
+<tr><td>E. coli (CFU/100 mL)</td><td class="n">755</td><td class="n">&lt; 1</td><td class="n">gone</td><td><span class="s fail">Before fails</span> <span class="s pass">After meets</span></td><td>The key faecal indicator. Before, the water was unsafe to drink. After, not detected.</td></tr>
+<tr><td>E. coli (MPN/100 mL)</td><td class="n">14</td><td class="n">&lt; 2</td><td class="n">gone</td><td><span class="s fail">Before fails</span> <span class="s pass">After meets</span></td><td>The same sample gave 755 by one method and 14 by the other, a 50-fold gap. Single results are uncertain.</td></tr>
+<tr><td>Faecal coliforms (MPN/100 mL)</td><td class="n">14</td><td class="n">&lt; 2</td><td class="n">gone</td><td><span class="s fail">Before fails</span> <span class="s pass">After meets</span></td><td>Same as the E. coli result.</td></tr>
+<tr><td>Faecal streptococci (CFU/100 mL)</td><td class="n">140</td><td class="n">&lt; 1</td><td class="n">gone</td><td><span class="s na">No IS limit</span></td><td>Another faecal indicator. It is consistent with the coliform results.</td></tr>
+<tr><td>Standard plate count (CFU/mL)</td><td class="n">78,636</td><td class="n">&gt; 1,000,000</td><td class="n"><b>&gt; 12×</b></td><td><span class="s fail">Red flag</span></td><td>No IS limit, but both results are far above the US EPA's 500 operational marker, and the count went <b>up</b> after treatment. Above 500 per mL, other bacteria can suppress coliform detection, so the "after" non-detects may be <b>false negatives</b>.</td></tr>
+<tr><td>Bactericidal activity vs E. coli</td><td class="n">Not found</td><td class="n">Not found</td><td class="n">none</td><td><span class="s na">No limit</span></td><td>The treated water showed no measurable germ-killing effect in this assay. That fits "no measurable residual", or simply an insensitive test.</td></tr>
+</table>
+
+<h2>3. What the results do and don't show</h2>
+<div class="grid2">
+<div class="box green"><h3 style="margin-top:0">Supports the claim</h3>
+<ul>
+<li>All four faecal indicators fell from clearly unsafe to below detection within 5 days.</li>
+<li>The rise in chloride and TDS is a fingerprint of salt passing through, so the unit was probably running.</li>
+<li>pH, TDS and chloride stayed within IS 10500.</li>
+</ul></div>
+<div class="box red"><h3 style="margin-top:0">Undermines or limits it</h3>
+<ul>
+<li>The chlorine residual was never measured at a meaningful level (limit 2 mg/L).</li>
+<li>Total bacteria rose more than 12-fold. Possible causes: biofilm shedding after start-up, a newly installed filter growing bacteria, slow transport, or different water. Any of these could also hide coliforms.</li>
+<li>Turbidity stayed above the IS acceptable limit and the supplier's inlet limit.</li>
+<li>The two methods disagree 50-fold on the "before" E. coli.</li>
+</ul></div>
+</div>
+
+<div class="box amber">
+<h3 style="margin-top:0">Why one before/after pair is weak evidence (Popper, Kahneman &amp; Tversky)</h3>
+<ul>
+<li><b>No control and n = 1:</b> one sample on each date, and no untreated tap sampled on 7 July. July is monsoon, when contamination swings from day to day.</li>
+<li><b>Regression to the mean:</b> projects begin when water is at its worst, so a later sample tends to look better anyway.</li>
+<li><b>Sample handling is unknown:</b> the client drew both samples (the lab's terms say samples are not drawn by GEMI). Neither the sampling time nor the tap is stated. If chlorine was present and the bottles had no sodium thiosulphate, chlorine kept killing bacteria in the bottle on the way to the lab. That would flatter the "after" result. APHA 9060 requires a dechlorinating agent for chlorinated samples.</li>
+<li><b>Paperwork error:</b> report 1189 (sample MB2607JL01, drawn 7 July, the "after" sample) is labelled Customer ID "MS Before". It should be corrected before anyone cites it.</li>
+<li><b>Not representative of our building:</b> a Sanand site with a 160 mg/L TDS supply, versus a 30-storey Mumbai tower with sewage ingress and rusting tanks.</li>
+<li><b>Partial test:</b> only 6 physical and 4 microbial parameters. The reports can't be described as "meets IS 10500", which covers many more parameters (iron, hardness, nitrate, metals and others).</li>
+</ul>
+</div>
+
+<h2>4. Against our stress-test claims</h2>
+<table>
+<thead><tr><th style="width:32%">Claim</th><th style="width:16%">This evidence</th><th>Comment</th></tr></thead>
+<tr><td>Kills E. coli and coliforms</td><td><span class="s pass">Survived one test</span></td><td>Not yet a severe test: no control, no dechlorination recorded, and plate-count interference is possible.</td></tr>
+<tr><td>Dose 0.2–0.45 mg/L meets the IS minimum of 0.2 at the tap</td><td><span class="s na">Untested</span></td><td>The method couldn't detect below 2 mg/L.</td></tr>
+<tr><td>Controls biofilm and general bacteria</td><td><span class="s fail">Contradicted, for now</span></td><td>Plate count rose more than 12-fold. It may be a start-up effect, but that has to be shown, not assumed.</td></tr>
+<tr><td>"Eliminates discoloured water"</td><td><span class="s warn">Unclear</span></td><td>Turbidity halved, but chlorination can't do that. It points to filtration or different water.</td></tr>
+<tr><td>Salt use about 20 g per 1,000 L</td><td><span class="s pass">Consistent</span></td><td>The chloride rise of 8.3 mg/L is in the expected range.</td></tr>
+</table>
+
+<h2>5. What to ask for before using these results</h2>
+<ol>
+<li><b>Chlorine:</b> retest with a DPD method that can quantify down to 0.05–0.1 mg/L (field DPD kit or a lab method), at the unit outlet and at the farthest tap.</li>
+<li><b>Bottles:</b> pre-dosed with sodium thiosulphate. The sampling time, tap and transport time should be written on the chain-of-custody form.</li>
+<li><b>Plate count at every stage:</b> inlet, after the filter, after the Sensiblue unit, and at the tap. This shows where the 12-fold rise comes from.</li>
+<li><b>A control tap</b> sampled on the same day, every time.</li>
+<li><b>Repeat sampling:</b> weekly for at least 8–12 weeks, with the lab drawing the samples where possible.</li>
+<li><b>Full IS 10500 panel</b>, at least once, including iron, manganese, hardness, nitrate and turbidity.</li>
+<li><b>Records:</b> ask GEMI to correct the "MS Before" label on report 1189, and ask Mission Sustainability what treatment (filters, unit model) was installed between 2 and 7 July.</li>
+</ol>
+
+<h2>6. Sources and how sure we are</h2>
+<p class="small">The official BIS, WHO and CPHEEO PDFs could not be opened from this workspace (network-restricted). The figures below were confirmed through web search, mostly from government reproductions and secondary summaries. Check them against the current official texts (including the 2018 amendment to IS 10500) before formal use.</p>
+<ul class="sources">
+<li><b>Lab reports:</b> GEMI Lab Results 1174, 1175, 1182, 1183, 1184 (before) and 1178, 1179, 1187, 1188, 1189 (after), July 2026.</li>
+<li><b>IS 10500:2012</b> (official text, not read): <a href="https://consumerhelpline.gov.in/public/assets/docs/bis/IS10500-2012.pdf">consumerhelpline.gov.in</a>, <a href="https://www.bis.gov.in/other/DrinWatIS10500.pdf">bis.gov.in</a>. Values confirmed via the <a href="https://phewater.assam.gov.in/sites/default/files/swf_utility_folder/departments/water_medhassu_in_oid_5/menu/document/Water%20Quality%20Standards.pdf">Assam PHED water quality standards</a> (turbidity 1/5 NTU, TDS 500/2,000, residual chlorine 0.2, 0.5 for viral protection, E. coli not detectable), <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1843385">PIB release</a> (pH 6.5–8.5, chloride 250/1,000) and a <a href="https://eparlib.nic.in/bitstream/123456789/629496/1/129983.pdf">Lok Sabha answer</a>.</li>
+<li><b>WHO:</b> <a href="https://iris.who.int/server/api/core/bitstreams/74a59934-fe26-440b-b2ec-2ca98dd3f7af/content">WHO guide to strengthening chlorination practices</a> (0.5 mg/L after 30 min at pH &lt; 8); <a href="https://www.fao.org/3/Y4263E/y4263e0g.htm">FAO reproduction of WHO guidelines text</a> (turbidity &lt; 5 NTU, ideally median &lt; 1 NTU); 5 mg/L guideline value per the <a href="https://worldchlorine.org/wp-content/themes/brickthemewp/pdfs/WCC_Policy_Paper_Water_Chlorination.pdf">World Chlorine Council paper</a> and other secondary sources (WHO text not seen directly).</li>
+<li><b>CPHEEO / IS 1172:</b> <a href="https://www.ncrpb.nic.in/NCRBP%20ADB-TA%207055/repository/pdf/clause/clause2.2.8.pdf">NCRPB clause citing CPHEEO</a> (135 / 150 / 70 lpcd); <a href="https://www.scribd.com/doc/274781585/Modification-CEEPHO">CPHEEO modifications note</a> and <a href="https://infralens.in/cpheeo/cpheeo-ws-01">Infralens summary</a> (peak factor 2.5–3.0); <a href="https://townplanningstory.blogspot.com/2025/09/water-supply-standards-india-cpheeo-and.html">secondary summary</a> (0.2 / 0.5 mg/L); <a href="https://law.resource.org/pub/in/bis/S03/is.1172.1993.pdf">IS 1172:1993</a> and a <a href="https://www.slideshare.net/slideshow/l-3-and-l4-water-demand/27278017">teaching summary</a> (drinking 5, cooking 5 lpcd within 135; breakdown not confirmed in the official text).</li>
+<li><b>Plate count:</b> <a href="https://www.epa.gov/system/files/documents/2023-08/DS%20Toolbox%20Fact%20Sheets_HPC_508ed.pdf">US EPA HPC fact sheet</a> (&gt; 500 CFU/mL interferes with coliform detection); <a href="https://www.canada.ca/en/health-canada/services/publications/healthy-living/guidance-use-heterotrophic-plate-counts-canadian-drinking-water-supplies.html">Health Canada HPC guidance</a>.</li>
+<li><b>Sampling:</b> <a href="https://www.scribd.com/document/690027487/smww-9060-2023">APHA Standard Methods 9060</a> (sodium thiosulphate for chlorinated samples); <a href="https://www.esr.cri.nz/media/uxlec5hn/esr-water-sampling-instructions-for-bacteriological-tests.pdf">ESR sampling instructions</a>.</li>
+</ul>
+
+</body>
+</html>
