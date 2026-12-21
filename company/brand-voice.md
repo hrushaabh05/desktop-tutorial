@@ -37,8 +37,8 @@ procurement teams, quality heads and academics, so write like a senior engineer 
   Reply UNSUBSCRIBE to stop." (Add a proper unsubscribe link if the email tool provides one.)
 
 ## Social media
-- **LinkedIn (primary channel):** 100–200 words. Lead with an engineering insight (e.g. why PD
-  is the earliest warning of insulation failure), add one proof point (a standard or reference project),
+- **LinkedIn (primary channel):** 100–200 words. Lead with an engineering insight (e.g. why a completed FMEA
+  isn't always an effective one, or how live-line tools avoid outages), add one proof point (a standard such as AIAG–VDA, IEC or ASTM),
   then one CTA. 3–5 hashtags per product line, e.g.
   FMEA: #FMEA #QualityManagement #RiskManagement #APQP #AIAGVDA ·
   hot-line tools: #LiveLineWorking #LineMaintenance #ElectricalSafety #PowerDistribution ·
