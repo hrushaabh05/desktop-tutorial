@@ -19,6 +19,16 @@ For each campaign, create `approvals/email-campaigns/<id>.md` with the header (t
 - `## Send recommendation`: day and time, and a test plan (A/B on subject line)
 - `## Approver notes` (empty)
 
+## Audience segments (opted-in contacts only)
+1. **Utilities & PSUs** (transmission, generation, distribution): condition monitoring, PD, transformer
+   and cable diagnostic vans, SF6, ERS, OITCM.
+2. **EPCs & OEMs** (Siemens, GE, L&T-type project teams): T&M installation and commissioning, EHV cable
+   jointing up to 400 kV, turnkey substations. Use `company/projects.md` as proof.
+3. **Line maintenance teams**: OHE hot-line tools catalogue → Request a Quote.
+4. **Manufacturing quality heads**: FMEA Executive, the free FMEA Maturity & Hidden-Risk Assessment,
+   the 60-minute Hidden-Risk Review.
+5. **Colleges & polytechnics**: the free IEC 61850 simulator, the AI Training Simulator, the Power System Training Simulator.
+
 ## Rules
 - Use facts only from the profile; mark anything else `[[CONFIRM: …]]`.
 - Audience = opted-in contacts only. Never scrape addresses or import purchased lists.

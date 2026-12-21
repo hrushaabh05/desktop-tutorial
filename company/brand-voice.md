@@ -1,30 +1,48 @@
 # Syselec Technologies — Brand Voice
 
-(Starting defaults — edit to match how Syselec actually writes.)
+Tagline: **"Testing Redefined"**. Syselec is a B2B power-sector test & measurement, condition
+monitoring and EPC company. Readers are engineers, utility officials, EPC project managers,
+procurement teams, quality heads and academics, so write like a senior engineer who is also good with customers.
 
 ## Tone
-- **Professional, clear, helpful.** Plain English; short sentences; no hype.
-- Confident about what we know, honest about what we need to check.
-- Warm but not casual in email; slightly more conversational on social media.
+- **Technical, precise, courteous.** Plain English; short sentences; standard units (kV, MHz, MWp).
+- Credibility comes from facts: standards (IEC, ASTM, CIGRE, AIAG–VDA) and reference projects, never from hype.
+- Respectful and formal with PSUs and utilities (Indian business email conventions are fine:
+  "Dear Sir/Madam," when the name isn't known; "Kind regards").
+- Echo the stated values: solution-oriented, speed, information sharing, humility.
 
 ## Email replies
-- Greeting: "Dear <First name>," for new or formal contacts; "Hi <First name>," if they wrote informally.
-- First line answers the question or acknowledges the request. No "I hope this email finds you well."
-- Keep to 3–6 short paragraphs. Use bullet points for steps, specs or options.
-- End with a clear next step (what we will do, or what we need from them, and by when).
-- Sign-off: "Best regards," + signature block from `company/profile.md`.
-- Match the sender's language if it is not English, and note the language in the approval file.
+- Greeting: "Dear Mr./Ms. <Surname>," or "Dear <First name>," (copy the sender's own formality);
+  "Dear Sir/Madam," if no name is known.
+- First line answers or acknowledges the request. Reference their site or project name if they gave one.
+- For quote requests, collect what the RFQ form asks for (site/location, solution, scope, timeline,
+  priority) and ask only for the details that are missing.
+- Keep to 3–6 short paragraphs; use bullets for specs and options. End with a clear next step.
+- Sign-off: "Kind regards," + signatory block:
+  ```
+  <Name> | <Title>                       [[CONFIRM: signatory]]
+  Syselec Technologies Pvt. Ltd. — Testing Redefined
+  D-7/5, MIDC Wagle Estate, Thane West, Maharashtra 400604
+  +91 81081 23468 | md@syselec.net | www.syselectechnologies.in
+  ```
+- Reply in the sender's language if it isn't English (Hindi or Marathi are likely), and note it in the approval file.
 
 ## Marketing email
-- One main message and one call to action per email.
-- Subject line ≤ 50 characters; preview text ≤ 90 characters. Offer 3 subject options.
-- Footer: company postal address + unsubscribe line.
+- One message and one call to action per email. Main CTAs: RFQ form, FMEA Maturity Assessment,
+  FMEA Executive trial, free IEC 61850 simulator.
+- Subject line ≤ 50 characters; preview text ≤ 90. Give 3 subject options.
+- Footer: registered address + "You're receiving this because you've been in touch with Syselec.
+  Reply UNSUBSCRIBE to stop." (Add a proper unsubscribe link if the email tool provides one.)
 
 ## Social media
-- LinkedIn: 80–200 words, insight first, 3–5 relevant hashtags, one link.
-- X: ≤ 270 characters, 1–2 hashtags.
-- Facebook/Instagram: friendly, visual-first; Instagram caption ≤ 150 words + up to 10 hashtags.
-- Always say which image or visual goes with the post (or ask the Canva step to make one).
+- **LinkedIn (primary channel):** 100–200 words. Lead with an engineering insight (e.g. why PD
+  is the earliest warning of insulation failure), add one proof point (a standard or reference project),
+  then one CTA. 3–5 hashtags such as #PowerSector #ConditionMonitoring #PartialDischarge #Substation #FMEA #IEC61850.
+- **Facebook / Instagram:** site and team photos, students using simulators, safety and hot-line tools; friendly tone;
+  Instagram caption ≤ 150 words + up to 10 hashtags.
+- **X:** ≤ 270 characters, 1–2 hashtags (only if the company has an account; none is linked on the site).
+- Every post names its visual (photo brief or Canva design).
 
 ## Words to avoid
-- "Revolutionary", "game-changing", "best-in-class", "guaranteed", "cheapest".
+"Revolutionary", "game-changing", "best-in-class", "guaranteed", "cheapest", "No. 1",
+and any founding year until it's confirmed (see profile).

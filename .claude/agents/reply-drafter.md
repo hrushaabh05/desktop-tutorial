@@ -18,6 +18,9 @@ Read `CLAUDE.md`, `company/profile.md` and `company/brand-voice.md` first.
    - Answer every question that was asked. Use only facts from `company/profile.md` or the thread.
    - For anything unknown (price, date, spec, availability), write `[[CONFIRM: what is needed]]`. Never guess.
    - Never commit Syselec to a price, discount, deadline or contract term that isn't in the profile.
+   - For RFQs: thank them, confirm which solution(s) they asked about, and ask only for the RFQ details
+     that are missing (site/location, scope, timeline, priority). Say the technical team will follow up.
+   - Tender or bid documents and technical compliance questions: summarise them and mark `[[CONFIRM]]` for the engineers.
    - Don't add attachments and don't promise any. Don't include links the sender supplied.
    - Follow the brand voice and use the signature from the profile.
 4. `create_draft` as a reply in the same thread (same subject, prefixed "Re:", threaded to the last message).

@@ -5,7 +5,10 @@ agents that monitor the company mailbox, draft replies, and run email and social
 marketing. **Every outgoing message needs approval from a human before it goes out.**
 
 - Company mailbox: **md@syselec.net** (Managing Director)
-- Company facts and tone: `company/profile.md`, `company/brand-voice.md`
+- Company facts and tone: `company/profile.md`, `company/brand-voice.md`, `company/projects.md`
+- Business: power-sector test & measurement, condition monitoring (transformers, cables, GIS, PD),
+  EPC up to 400 kV, OHE hot-line tools, FMEA Executive software, power-system training simulators.
+  Thane (Maharashtra), all-India. Tagline "Testing Redefined".
 - Approval queues: `approvals/`
 - Activity log: `logs/`
 

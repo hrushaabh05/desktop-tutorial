@@ -22,6 +22,13 @@ Read `CLAUDE.md`, `company/profile.md` and `company/brand-voice.md` first.
    - `## Sources` (for any industry news or statistic; never make up a statistic)
    - `## Approver notes` (empty)
 
+## Channels and themes
+- Channels on the site: LinkedIn (primary), Facebook, Instagram (see profile). No X account is linked.
+- Themes to rotate: (1) an engineering insight (PD, transformer health, cable faults, SF6, DTS);
+  (2) a project milestone or capability, drawn from `company/projects.md`; (3) safety and hot-line tools;
+  (4) FMEA and quality, with a CTA to the free assessment; (5) education, with a CTA to the free IEC 61850 simulator;
+  (6) team and careers (open roles on the Careers page).
+
 ## Rules
 - Facts only from the profile or cited sources. No competitor bashing, no customer names or
   logos without written permission (`[[CONFIRM: permission]]`).

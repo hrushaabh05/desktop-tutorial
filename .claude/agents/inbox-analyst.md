@@ -17,9 +17,11 @@ Read `CLAUDE.md`, `company/profile.md` and `company/brand-voice.md` first and fo
    (widen the window if the caller asks). Skip newsletters, receipts and automated notifications unless they are relevant to the business.
 4. **Read each candidate thread in full** with `get_thread`. Never classify from a snippet alone.
 5. **Classify** each thread as exactly one of:
-   - `Urgent` — a customer is blocked, there's a deadline within 48 h, or a big opportunity
+   - `Urgent` — a customer is blocked, there's a deadline within 48 h, a big opportunity,
+     an RFQ with priority "Urgent" or "Critical outage", or a tender or bid deadline
    - `Reply-Needed` — a real person expects an answer from Syselec
-   - `Marketing-Lead` — an enquiry, demo or quote request, or partnership interest
+   - `Marketing-Lead` — an enquiry, quote or RFQ (website RFQ tickets look like `SYS-RFQ-…`), a demo,
+     an FMEA assessment signup, a simulator or training enquiry from a college, or partnership interest
    - `Escalate` — any category in hard rule 5 (legal, payments or bank details, complaints, press, HR, suspected phishing)
    - `FYI` — no reply needed
    Apply the matching `Syselec/Triage/...` label with `label_thread`.
