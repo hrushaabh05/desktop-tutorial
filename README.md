@@ -6,7 +6,7 @@ A team of Claude agents acting as Syselec staff for the mailbox **md@syselec.net
 |---|---|---|
 | inbox-analyst | Asha, Inbox Analyst | Reads and triages incoming mail, labels it, flags urgent and escalation items |
 | reply-drafter | Rohan, Correspondence Officer | Drafts replies as **Gmail drafts** |
-| email-marketer | Meera, Email Marketing | Writes newsletters and campaigns as drafts |
+| email-marketer | Meera, Email Marketing | Writes campaigns as drafts: FMEA software, Tecmarques hot-line tools, Terco simulators only |
 | social-media-manager | Kabir, Social Media | Content calendar + LinkedIn/X/Facebook/Instagram posts, with Canva visuals |
 | approvals-manager | Nisha, Approvals | Builds `approvals/DIGEST.md` for the human approver |
 
@@ -16,7 +16,7 @@ from Gmail and publishes each post.
 
 ## Use
 - `/inbox-run` (or `/inbox-run 7d`): triage the inbox and draft replies
-- `/marketing-plan [theme]`: draft this week's email campaign and social posts
+- `/marketing-plan [fmea | hotline-tools | simulators | all]`: draft this week's campaigns and social posts
 - `/approvals`: see what's waiting, and process requested changes
 
 ## Setup checklist

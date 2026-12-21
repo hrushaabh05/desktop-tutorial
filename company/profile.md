@@ -5,6 +5,23 @@
 > Agents may state only facts written here or in the email thread. Items marked
 > **TODO/CONFIRM** must become `[[CONFIRM: …]]` in drafts.
 
+## Marketing focus (set by management, 2026-12-21)
+Marketing promotes **only**:
+1. **FMEA Executive** software and related FMEA services (Syselec's own product)
+2. **OHE maintenance hot-line tools** from **Tecmarques, Brazil**
+3. **Training simulators** from **Terco, Sweden**
+
+Partner details to confirm before marketing relies on them:
+- Partner status for Tecmarques and Terco (e.g. authorised or exclusive India partner; since when?): TODO
+- Permission to use partner logos, product photos and brochure text: TODO
+- Partner websites for reference and links: TODO
+- Which simulators on the site come from Terco: the Power System Training Simulator? The IEC 61850 and
+  AI simulators look like Syselec's own free web labs. CONFIRM: TODO
+- Note: the website itself doesn't name Tecmarques or Terco. That information comes from management.
+
+The other services below stay in this profile so that inbox replies are accurate, but they are **not**
+marketed.
+
 ## Basics
 - **Legal name:** Syselec Technologies Pvt. Ltd. (incorporated 1995 as Systematic Electronics Pvt. Ltd.)
 - **Tagline:** "Testing Redefined" (RFQ page: "Testing Redefined — T&M Solutions")
@@ -70,14 +87,14 @@ Applications: AIS, GIS, STATCOM, HVDC and SVC substations, and off-grid solar ba
 - "More than 85" jointing, outdoor and GIS termination jobs at 400/220/132/66/33/11 kV.
 - Reference projects: see `company/projects.md`.
 
-### OHE maintenance hot-line tools (online catalogue, 168 products)
+### OHE maintenance hot-line tools — from Tecmarques, Brazil (online catalogue, 168 products) — MARKETED
 Categories: Bare-hand equipment, compact networks, conductor support, de-energized network equipment,
 instruments and meters, insulated hand tools, insulated jumper tools, insulated scaffolds and ladders,
 insulating cover-up, load handling, temporary grounding and hot sticks, tool bags, warning spheres.
 Product IDs look like `SYS-TEC-TM…`; many items are "designed as per IEC, ASTM codes". Ordering is
 through "Request a Quote". **Agents never quote prices for these.**
 
-### Software
+### Software — MARKETED (FMEA)
 - **FMEA Executive (Ver 10.6):** Design and Process FMEA software based on the AIAG FMEA manual
   (4th ed.), with AIAG–VDA Action Priority support. It includes process flow charts, control plans, fault tree, event tree
   and parameter diagrams, knowledge-base search, and network floating licences. A trial download, demo videos and a feature sheet are on the site.
@@ -89,7 +106,7 @@ through "Request a Quote". **Agents never quote prices for these.**
   electronics, pharma and medical devices.
 - Also on the site: "FMEA Maturity Risk Assessment Guide" and "PD Risk Assessment Guide" (risk-analysis menu).
 
-### Training & education
+### Training & education — MARKETED (simulators from Terco, Sweden)
 - **Power System Training Simulator:** modular, mobile power-system lab with a SCADA module, for students and engineers.
 - **IEC 61850 Training Simulation:** a *free* virtual lab for diploma and engineering students; 64 experiments
   (GOOSE, sampled values, SCL, time sync, testing, cybersecurity, DER integration, migration).

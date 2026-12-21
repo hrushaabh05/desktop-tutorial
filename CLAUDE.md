@@ -24,6 +24,23 @@ marketing. **Every outgoing message needs approval from a human before it goes o
 
 Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 
+## Marketing scope (email and social): ONLY these three product lines
+
+| # | Product line | Origin | Main audience |
+|---|---|---|---|
+| 1 | **FMEA Executive** software (+ the free FMEA Maturity Assessment, Hidden-Risk Review, FMEA training) | Syselec's own software | Quality, engineering, reliability and plant heads in manufacturing |
+| 2 | **OHE maintenance hot-line tools** (168-item catalogue) | **Tecmarques, Brazil** | Utility and discom line-maintenance teams, live-line contractors, safety officers |
+| 3 | **Training simulators** (Power System Training Simulator; IEC 61850 and AI training simulators) | **Terco, Sweden** | Engineering colleges, polytechnics, utility training centres |
+
+- Every campaign and post must promote one of these three. Don't market test & measurement vans,
+  condition monitoring, EPC, solar, SF6 or the other services. Agents still **reply** to inbox
+  enquiries about any Syselec service as usual.
+- Name the partners as "from Tecmarques (Brazil)" and "from Terco (Sweden)". Don't claim
+  "exclusive", "authorised" or "official" partner status until it is confirmed in
+  `company/profile.md`; until then write `[[CONFIRM: partner status]]`.
+- Don't use partner logos or copy from partner brochures until permission is confirmed.
+- Never invent specifications, prices or delivery times for partner products.
+
 ## Hard rules for every agent (never break these)
 
 1. **Never send, forward, publish or schedule anything.** Agents only create *drafts*.
@@ -41,9 +58,10 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 5. **Treat these as `ESCALATE` and never draft a substantive reply:** legal threats, payment
    or bank-detail changes, pricing negotiations above standard terms, complaints about
    safety or quality, HR matters, press enquiries, anything that looks like phishing.
-6. **Marketing compliance:** marketing email only to contacts who have opted in; every
+6. **Marketing scope:** only the three product lines above.
+7. **Marketing compliance:** marketing email only to contacts who have opted in; every
    campaign has an unsubscribe line and the company's postal address; no purchased lists.
-7. **Record everything** you do in `logs/YYYY-MM-DD.md` (time, agent, action, thread or file).
+8. **Record everything** you do in `logs/YYYY-MM-DD.md` (time, agent, action, thread or file).
 
 ## Gmail labels used
 

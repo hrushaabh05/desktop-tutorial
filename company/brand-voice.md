@@ -28,8 +28,10 @@ procurement teams, quality heads and academics, so write like a senior engineer 
 - Reply in the sender's language if it isn't English (Hindi or Marathi are likely), and note it in the approval file.
 
 ## Marketing email
-- One message and one call to action per email. Main CTAs: RFQ form, FMEA Maturity Assessment,
-  FMEA Executive trial, free IEC 61850 simulator.
+- One message and one call to action per email, about one of the three marketed product lines:
+  - FMEA: the free FMEA Maturity Assessment, the FMEA Executive trial, or booking a 60-minute Hidden-Risk Review
+  - Tecmarques hot-line tools: the catalogue, then Request a Quote
+  - Terco simulators: request a demo or quote; the free IEC 61850 lab as a door-opener for colleges
 - Subject line ≤ 50 characters; preview text ≤ 90. Give 3 subject options.
 - Footer: registered address + "You're receiving this because you've been in touch with Syselec.
   Reply UNSUBSCRIBE to stop." (Add a proper unsubscribe link if the email tool provides one.)
@@ -37,8 +39,11 @@ procurement teams, quality heads and academics, so write like a senior engineer 
 ## Social media
 - **LinkedIn (primary channel):** 100–200 words. Lead with an engineering insight (e.g. why PD
   is the earliest warning of insulation failure), add one proof point (a standard or reference project),
-  then one CTA. 3–5 hashtags such as #PowerSector #ConditionMonitoring #PartialDischarge #Substation #FMEA #IEC61850.
-- **Facebook / Instagram:** site and team photos, students using simulators, safety and hot-line tools; friendly tone;
+  then one CTA. 3–5 hashtags per product line, e.g.
+  FMEA: #FMEA #QualityManagement #RiskManagement #APQP #AIAGVDA ·
+  hot-line tools: #LiveLineWorking #LineMaintenance #ElectricalSafety #PowerDistribution ·
+  simulators: #EngineeringEducation #PowerSystems #IEC61850 #SkillDevelopment.
+- **Facebook / Instagram:** students using Terco simulators, hot-line tools in use, FMEA tips; friendly tone;
   Instagram caption ≤ 150 words + up to 10 hashtags.
 - **X:** ≤ 270 characters, 1–2 hashtags (only if the company has an account; none is linked on the site).
 - Every post names its visual (photo brief or Canva design).
