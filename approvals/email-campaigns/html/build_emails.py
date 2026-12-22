@@ -107,16 +107,15 @@ def write(name,html):
 # ---------- SF6 ----------
 c='20261222-sf6'; u=lambda x:utm(RFQ,c,x)
 rows=section(p('Dear Sir/Madam,')+p('SF6 keeps your GIS and circuit breakers insulated and arc-free only as long as the gas stays <b>in the equipment, dry and pure</b>. A slow leak or moisture in the gas can mean low-pressure alarms, lockouts and unplanned outages. And because SF6 is one of the most potent greenhouse gases, <b>every leak counts</b>.',pad=4),pad='32px 36px 8px')
-rows+=section(h2('One team for the whole SF6 cycle','Detect &middot; Repair &middot; Check &middot; Recover')+cards([
- ('1','Leak detection','Pinpoint leaks on flanges, valves and gas compartments, so they can be fixed fast.','Quote for leak detection',u('leak-detection'),BLUE),
- ('2','Leak repair','A patented resin-based repair that can seal leaks while equipment stays charged and energised. No shutdown just to fix a leak.','Quote for leak repair',u('leak-repair'),VIOLET),
- ('3','Dew point &amp; gas quality','Check moisture and purity of the gas, so you know exactly when it needs treatment.','Quote for gas testing',u('dew-point'),INDIGO),
- ('4','Gas carts','Evacuate, filter, store and refill SF6 during maintenance. Recover and reuse it instead of venting.','Quote for gas carts',u('gas-cart'),NAVY)]).replace('One partner for the whole SF6 cycle','One team for the whole SF6 cycle'))
+rows+=section(h2('One team for the whole SF6 cycle','Detect &middot; Check &middot; Recover')+cards([
+ ('1','Leak detection','Pinpoint leaks on flanges, valves and gas compartments, so you can act before pressure drops.','Quote for leak detection',u('leak-detection'),BLUE),
+ ('2','Dew point &amp; gas quality','Check moisture and purity of the gas, so you know exactly when it needs treatment.','Quote for gas testing',u('dew-point'),VIOLET),
+ ('3','Gas carts','Evacuate, filter, store and refill SF6 during maintenance. Recover and reuse it instead of venting.','Quote for gas carts',u('gas-cart'),NAVY)],cols=3))
 rows+=section(h2('What is your biggest SF6 headache right now?','30-second poll')+p('Tap one. It takes you straight to our quote form, and tells us what to send you.',size=14,color=GREY)+
- '<div style="text-align:center;">'+chip('Low-pressure alarms',u('poll-alarms'))+chip('Leak we can&#39;t shut down for',u('poll-energised-leak'))+chip('Moisture in the gas',u('poll-moisture'))+chip('Gas recovery during overhaul',u('poll-recovery'))+'</div>',bg=LIGHT)
+ '<div style="text-align:center;">'+chip('Low-pressure alarms',u('poll-alarms'))+chip('Locating a leak',u('poll-locate-leak'))+chip('Moisture in the gas',u('poll-moisture'))+chip('Gas recovery during overhaul',u('poll-recovery'))+'</div>',bg=LIGHT)
 rows+=section(h2('Budgeting before 31 March?')+p('Tell us your equipment and requirement, and we will send you the details and a quote. Select <b>&ldquo;SF6 Gas Purification / Leak Repair&rdquo;</b> on the form.')+button('Request a quote',u('main-cta'))+'<div style="height:26px"></div>'+signature())
-write('sf6-gas-solutions.html',page('SF6 gas solutions | Syselec','Find and repair SF6 leaks, check gas quality, recover gas: Syselec for GIS and breakers.',
- 'SF6 gas solutions','Find SF6 leaks before they trip your breaker','Leak detection, leak repair (even while energised), dew point testing and gas carts for GIS and SF6 breakers.','Request a quote',u('hero'),rows,c))
+write('sf6-gas-solutions.html',page('SF6 gas solutions | Syselec','Find SF6 leaks, check gas quality, recover gas: Syselec for GIS and SF6 breakers.',
+ 'SF6 gas solutions','Find SF6 leaks before they trip your breaker','Leak detection, dew point testing and gas carts for GIS and SF6 breakers.','Request a quote',u('hero'),rows,c))
 
 # ---------- FMEA ----------
 c='20261222-fmea'; A='https://syselectechnologies.in/FMEA-lead-management/'; u=lambda x:utm(A,c,x)

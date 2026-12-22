@@ -31,7 +31,7 @@ Read `CLAUDE.md`, `company/profile.md` and `company/brand-voice.md` first.
      maintaining lines without outages, CTA to Request a Quote.
   3. **Power System Training Simulator:** hands-on power-system labs, SCADA training, IEC 61850 for students,
      CTA to Request a Quote (never offer a demo, not feasible); the free IEC 61850 lab for students.
-  4. **SF6 gas solutions:** leak detection, leak repair (also while energised), dew point / gas quality checks, gas carts for recovery and reuse;
+  4. **SF6 gas solutions:** leak detection (do not market leak repair), dew point / gas quality checks, gas carts for recovery and reuse;
      the environmental angle (SF6 is a very potent greenhouse gas); CTA to Request a Quote.
 - Don't post about T&M vans, condition monitoring, EPC, solar or other services.
 

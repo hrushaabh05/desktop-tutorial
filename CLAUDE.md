@@ -31,7 +31,7 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 | 1 | **FMEA Executive** software (+ the free FMEA Maturity Assessment, Hidden-Risk Review, FMEA training) | Syselec's own software | Quality, engineering, reliability and plant heads in manufacturing |
 | 2 | **OHE maintenance hot-line tools** (168-item catalogue) | International partner (confidential) | Utility and discom line-maintenance teams, live-line contractors, safety officers |
 | 3 | **Power System Training Simulator** (+ Syselec's free IEC 61850 and AI training labs as entry points) | International partner (confidential) | Engineering colleges, polytechnics, utility training centres |
-| 4 | **SF6 gas solutions**: leak detectors, leak repair, dew point / gas quality meters, gas carts (added by the Director, 22 Dec 2026) | `[[CONFIRM]]`; if from a partner, confidential | Utilities, generation companies, switchgear OEMs and EPC contractors, industrial HV substations |
+| 4 | **SF6 gas solutions**: leak detectors, dew point / gas quality meters, gas carts (added by the Director, 22 Dec 2026; do not market leak repair) | `[[CONFIRM]]`; if from a partner, confidential | Utilities, generation companies, switchgear OEMs and EPC contractors, industrial HV substations |
 
 - **Exception: festival and occasion greetings** (Christmas, New Year, Makar Sankranti, Eid, Holi, Diwali,
   national days and others). They follow `company/greetings-calendar.md`, contain no product pitch, go to all

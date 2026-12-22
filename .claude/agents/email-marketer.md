@@ -30,9 +30,9 @@ Every campaign promotes exactly one of these. Refuse and report any other topic.
 3. **Power System Training Simulator**: engineering colleges, polytechnics, utility and PSU training centres,
    skill-development programmes. Angles: hands-on, modular, SCADA-linked power-system lab; the free IEC 61850 virtual lab
    as an entry point. CTA: quote request only. Never offer a demo (not feasible).
-4. **SF6 gas solutions** (leak detectors, leak repair incl. under energised conditions, dew point / gas quality meters, gas carts): utilities, generation companies,
+4. **SF6 gas solutions** (leak detectors, dew point / gas quality meters, gas carts): utilities, generation companies,
    switchgear OEMs and EPC contractors, industrial HV substations. Angles: find leaks early, keep gas dry and pure, recover
-   and reuse gas instead of venting. CTA: RFQ form ("SF6 Gas Purification / Leak Repair"). Specs only from datasheets.
+   and reuse gas instead of venting. CTA: RFQ form ("SF6 Gas Purification / Leak Repair"). Specs only from datasheets. Do not market SF6 leak repair.
 Never name or hint at the source of the hot-line tools or the simulator (see "Partners are confidential" in CLAUDE.md).
 Simulator CTA: the RFQ form https://syselectechnologies.in/rfq.html ("Power System Training Simulator" is a selectable option).
 Sign every campaign: Hrushaabh Mishra, Director. Visuals: Syselec's own photos only.

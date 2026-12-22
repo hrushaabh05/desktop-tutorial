@@ -8,11 +8,11 @@ channel: hubspot-email
 gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 ---
 
-# SF6 gas solutions: leak detection, leak repair, gas quality (dew point) and gas carts
+# SF6 gas solutions: leak detection, gas quality (dew point) and gas carts
 
 ## Goal & audience
 - **Product line:** Syselec's SF6 gas solutions (added to the marketing scope by the Director, 22 Dec 2026):
-  SF6 leak detectors, SF6 leak repair, SF6 dew point / gas quality meters and SF6 gas carts (gas handling).
+  SF6 leak detectors, SF6 dew point / gas quality meters and SF6 gas carts (gas handling).
   One CTA: request a quote via the RFQ form ("SF6 Gas Purification / Leak Repair" is a selectable solution).
 - **Segment:** opted-in contacts who own, maintain, build or commission SF6-insulated switchgear
   (GIS and SF6 circuit breakers): transmission and distribution utilities, generation companies,
@@ -41,7 +41,7 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 A/B test: Subject 1 (outcome) against Subject 3 (question) on the first batch.
 
 ## Preview text
-Find and repair SF6 leaks, check gas quality, recover gas: Syselec for GIS and breakers.  (88 chars)
+Find SF6 leaks, check gas quality, recover gas: Syselec for GIS and SF6 breakers.  (81 chars)
 
 ## Email body
 Plain-text version:
@@ -54,13 +54,10 @@ as the gas stays in the equipment, dry and pure. A slow leak or moisture
 in the gas can lead to low-pressure alarms, lockouts and unplanned outages.
 SF6 is also one of the most potent greenhouse gases, so every leak counts.
 
-Syselec Technologies supports your SF6 maintenance end to end:
+Syselec Technologies supports your SF6 maintenance with three solutions:
 
 - SF6 leak detectors: pinpoint leaks on flanges, valves and gas
-  compartments so they can be repaired quickly.
-- SF6 leak repair: we seal leaks with a patented resin-based repair method,
-  and can do it while the equipment stays charged and energised, so you
-  avoid a shutdown and gas recovery just to fix a leak.
+  compartments, so you can act before pressure drops.
 - SF6 dew point and gas quality meters: check moisture and purity of the
   gas, so you know when it needs treatment.
 - SF6 gas carts: evacuate, filter, store and refill SF6 during
@@ -95,9 +92,7 @@ D-7/5, MIDC Wagle Estate, Thane West, Maharashtra 400604
 - Syselec offers SF6 leak detection (optical gas imaging cameras, GIS-room ambient SF6 leak monitoring),
   SF6 gas quality/purity testing (methods include chilled mirror, i.e. dew point), and SF6 gas handling
   plants for evacuation, filtering, filling and storage of SF6.
-- The website also offers SF6 leak repair "using patented cured resin" under "charged/energized conditions".
-  Included at the Director's request (22 Dec 2026). The resin's developers are named on the website but are
-  deliberately not named in the email. `[[CONFIRM: leak repair is done by Syselec's own team or through a service arrangement; any limits (e.g. leak size, location) to state]]`
+- The website also offers SF6 leak repair. **Not included**: the Director removed it from this campaign (22 Dec 2026).
 - Nothing about who makes the equipment is mentioned. `[[CONFIRM: if any SF6 product comes from a partner,
   the same confidentiality rule applies; present it only as Syselec's offering]]`
 
@@ -129,3 +124,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): drafted at the Director's request; SF6 gas solutions added as a fourth marketing line.
 - **2026-12-22** (coordinator): SF6 leak repair (including under energised conditions) added at the Director's request.
 - **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.
+- **2026-12-22** (coordinator): SF6 leak repair removed from the email and HTML design at the Director's request.
