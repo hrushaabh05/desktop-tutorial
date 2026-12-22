@@ -6,8 +6,8 @@ No status was changed by this digest.
 > **Inbox: md@syselec.net is now connected; no inbox run yet.** There are no email-reply items, so
 > the draft check (SENT-OR-REMOVED) had nothing to check.
 >
-> **Opted-in lists are ready** (22 Dec 2026, consent confirmed by the Director): FMEA 151 · Hot-line tools 158 ·
-> Simulator 11 contacts, in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in hm@syselec.net's Drive.
+> **Opted-in lists are ready** (22 Dec 2026, consent confirmed by the Director): FMEA 570 · Hot-line tools 158 ·
+> Simulator 430 contacts (BARC's 419 are in both FMEA and Simulator; send those two campaigns at least 3 days apart), in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in hm@syselec.net's Drive.
 > Competitor domains are excluded ("Do-not-email domains" tab). The data dates from 2017–2024: send a small first batch
 > and remove bounces. Use a neutral greeting, because names in the source are unreliable.
 
@@ -35,7 +35,7 @@ In order of suggested send date.
 |---|---|---|---|---|---|---|
 | Mon 28 Dec, 11:30 (fallback Mon 4 Jan) | hubspot-email | Power System Training Simulator | Colleges, polytechnics and training centres: request a demo or quote on the RFQ form (select "Power System Training Simulator") before the 31 March budget close; free IEC 61850 virtual lab (64 experiments) as entry point | 4 | **On hold: no opted-in education/training list.** CTA now resolved (RFQ form). Colleges may be on winter break, so the fallback date may suit better. No specs beyond the profile; no prices or lead times. | [20261222-training-simulator.md](email-campaigns/20261222-training-simulator.md) |
 | Tue 29 Dec, 11:00 (fallback Wed 6 Jan) | hubspot-email | OHE hot-line tools | Utilities and live-line contractors: browse the 168-item, 13-category catalogue, then Request a Quote before FY close | 5 | **On hold: no opted-in utilities/line-maintenance list.** Subject 1 ("without the shutdown") describes live-line work in general; body says "many jobs", not all. "Designed as per IEC and ASTM codes" is claimed for many items, not every item. No prices or lead times. | [20261222-hotline-tools.md](email-campaigns/20261222-hotline-tools.md) |
-| Wed 30 Dec, 10:30 (fallback Tue 5 Jan) | hubspot-email | FMEA Executive | Quality and plant heads: take the free 25-point FMEA Maturity & Hidden-Risk Assessment (about 10 min), then book a 60-Minute Hidden-Risk Review | 3 | **On hold: no opted-in FMEA list.** Lowest-risk item. Year-end plant shutdowns may cut attendance, so the fallback date may suit better. | [20261222-fmea-maturity-assessment.md](email-campaigns/20261222-fmea-maturity-assessment.md) |
+| **Tue 5 Jan, 10:30** (moved: BARC overlap with the 28 Dec simulator send) | hubspot-email | FMEA Executive | Quality and plant heads: take the free 25-point FMEA Maturity & Hidden-Risk Assessment (about 10 min), then book a 60-Minute Hidden-Risk Review | 3 | **On hold: no opted-in FMEA list.** Lowest-risk item. Year-end plant shutdowns may cut attendance, so the fallback date may suit better. | [20261222-fmea-maturity-assessment.md](email-campaigns/20261222-fmea-maturity-assessment.md) |
 
 All three campaigns carry the postal address and an unsubscribe line in the footer (add HubSpot's
 unsubscribe token when building). Each plans a 10/10 subject A/B test judged on click-through, or a
@@ -59,7 +59,7 @@ Answering these once clears most of the open items. Write the answer in `company
 
 | # | Decision | Where it recurs | Count |
 |---|---|---|---|
-| 1 | ~~Opted-in lists~~: **done** (FMEA 151, Hot-line 158, Simulator 11). Remaining: confirm the borderline competitor domains listed in the session summary, and import the tabs into HubSpot | All 3 campaigns | 3 files |
+| 1 | ~~Opted-in lists~~: **done** (FMEA 570, Hot-line 158, Simulator 430; BARC in both FMEA and Simulator). Remaining: confirm the borderline competitor domains listed in the session summary, and import the tabs into HubSpot | All 3 campaigns | 3 files |
 | 2 | **Target figures** (CTR, assessment completions, quote/demo requests) | All 3 campaigns | 3 files |
 | 3 | **UTM tagging convention** (`utm_source=hubspot&utm_medium=email&utm_campaign=<file id>`) | All 3 campaigns | 3 files |
 | 4 | **Personalisation token syntax** for the greeting in HubSpot | All 3 campaigns | 3 files |

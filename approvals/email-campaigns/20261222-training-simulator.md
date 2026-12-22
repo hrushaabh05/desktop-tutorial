@@ -16,7 +16,7 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 - **Segment:** opted-in contacts only. These are HoDs and lab in-charges in the electrical
   departments of engineering colleges and polytechnics, principals and training heads, and utility
   or PSU training centres and skill-development programmes that have agreed to receive Syselec emails.
-- **List status: ready (11 opted-in contacts).** Tab "Simulator" in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in hm@syselec.net's Drive. Research institutes and training/testing centres only; no colleges in the existing data. Grow this list with the lead-gen ads before a full send. Consent confirmed by the Director on 22 Dec 2026. Before sending, remove every domain on the "Do-not-email domains" tab and any "Unsubscribed" rows. The data dates from 2017–2024, so send a small first batch and remove bounces. Names in the source are unreliable, so use a neutral greeting ("Dear Sir/Madam" or "Hello") rather than a name token.
+- **List status: ready (430 opted-in contacts: 11 institutes + 419 BARC, of which 1 old-domain row is on hold).** Tab "Simulator" in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in hm@syselec.net's Drive. Research institutes, training/testing centres and BARC (barc.gov.in, barctara.gov.in); still no colleges, so grow that part with the lead-gen ads. Consent confirmed by the Director on 22 Dec 2026. Before sending, remove every domain on the "Do-not-email domains" tab and any "Unsubscribed" rows. The data dates from 2017–2024, so send a small first batch and remove bounces. Names in the source are unreliable, so use a neutral greeting ("Dear Sir/Madam" or "Hello") rather than a name token.
 - **Why now:** colleges, PSUs and government-funded institutions in India close their financial
   year on 31 March, so January to March is when lab-equipment budgets are often finalised and
   purchases raised. Mid-year is also when departments plan labs for the next academic year.
@@ -98,7 +98,7 @@ Reply UNSUBSCRIBE to stop.
 (Use HubSpot's unsubscribe link token as well when the email is built in HubSpot.)
 
 ## Send recommendation
-- **Sendable once approved**: the opted-in list exists (11 contacts; see Goal & audience). Dates below still apply; ideally send before mid-March so it lands inside the budget window. With only 11 contacts, skip the A/B test and send one subject line.
+- **Sendable once approved**: the opted-in list exists (430 contacts; see Goal & audience). Dates below still apply; ideally send before mid-March so it lands inside the budget window. BARC is also on the FMEA list; keep the two sends at least 3 days apart.
 - **Primary:** Monday 28 December 2026, 11:30 IST. Colleges and training centres generally work
   that week, and Monday late morning is after the weekly department meetings. The calendar fits
   well: three months before the 31 March year-end close.
@@ -141,3 +141,4 @@ Reply UNSUBSCRIBE to stop.
 
 
 - **2026-12-22** (coordinator): list status updated: 11 opted-in contacts in tab "Simulator" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
+- **2026-12-22** (coordinator): BARC (419 contacts) added per Director; list now 430. BARC overlaps FMEA and Simulator, so keep the sends at least 3 days apart.

@@ -15,7 +15,7 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 - **Segment:** opted-in contacts only. These are heads of quality, engineering/R&D, reliability and
   plant leadership, and APQP/DFMEA/PFMEA team members in manufacturing (automotive, heavy engineering,
   electronics, pharma and medical devices, defence, power) who have agreed to receive Syselec emails.
-- **List status: ready (151 opted-in contacts).** Tab "FMEA" in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in hm@syselec.net's Drive. Mostly manufacturing customers (cement, steel, chemicals, fertiliser, electrical manufacturers); assigned by industry, so check the list before sending. Consent confirmed by the Director on 22 Dec 2026. Before sending, remove every domain on the "Do-not-email domains" tab and any "Unsubscribed" rows. The data dates from 2017–2024, so send a small first batch and remove bounces. Names in the source are unreliable, so use a neutral greeting ("Dear Sir/Madam" or "Hello") rather than a name token.
+- **List status: ready (570 opted-in contacts: 151 manufacturing + 419 BARC, of which 1 old-domain row is on hold).** Tab "FMEA" in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in hm@syselec.net's Drive. Mostly manufacturing customers (cement, steel, chemicals, fertiliser, electrical manufacturers); assigned by industry, so check the list before sending. Consent confirmed by the Director on 22 Dec 2026. Before sending, remove every domain on the "Do-not-email domains" tab and any "Unsubscribed" rows. The data dates from 2017–2024, so send a small first batch and remove bounces. Names in the source are unreliable, so use a neutral greeting ("Dear Sir/Madam" or "Hello") rather than a name token.
 - **Why now:** quality teams set their plans and improvement goals for the new calendar year at the
   start of January. A short self-check fits that planning work and costs the reader nothing but
   about 10 minutes.
@@ -92,7 +92,7 @@ Reply UNSUBSCRIBE to stop.
 (Use HubSpot's unsubscribe link token as well when the email is built in HubSpot.)
 
 ## Send recommendation
-- **Sendable once approved**: the opted-in list exists (151 contacts; see Goal & audience). Dates below still apply.
+- **Sendable once approved**: the opted-in list exists (570 contacts; see Goal & audience). **BARC is also on the Simulator list, which goes out Mon 28 Dec, so send this on the fallback date, Tue 5 Jan 2027 (at least 3 days apart).**
 - **Primary:** Wednesday 30 December 2026, 10:30 IST. This is a working day before New Year's Eve,
   and the morning is when quality heads usually clear their inbox.
 - **Caveat:** some plants run year-end shutdowns or have reduced staff between Christmas and New
@@ -124,3 +124,4 @@ Reply UNSUBSCRIBE to stop.
 
 
 - **2026-12-22** (coordinator): list status updated: 151 opted-in contacts in tab "FMEA" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
+- **2026-12-22** (coordinator): BARC (419 contacts) added per Director; list now 570. BARC overlaps FMEA and Simulator, so keep the sends at least 3 days apart.
