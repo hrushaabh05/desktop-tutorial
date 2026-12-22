@@ -1,7 +1,7 @@
 ---
 id: 20261222-sf6-gas-solutions
 type: email-campaign
-status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED (set by a human)
+status: PAUSED   # paused by the Director, 22 Dec 2026. Do not send, publish or revise until the Director resumes it.
 created_by: email-marketer
 created: 2026-12-22
 channel: hubspot-email
@@ -127,3 +127,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.
 - **2026-12-22** (coordinator): SF6 leak repair removed from the email and HTML design at the Director's request.
 - **2026-12-22** (coordinator): SF6 list built (965 contacts, tab "SF6").
+- **2026-12-22** (coordinator): PAUSED at the Director's request. Nothing goes out until the Director resumes it.

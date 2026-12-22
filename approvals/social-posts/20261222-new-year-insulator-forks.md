@@ -1,7 +1,7 @@
 ---
 id: 20261222-new-year-insulator-forks
 type: social-post
-status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED (set by a human)
+status: PAUSED   # paused by the Director, 22 Dec 2026. Do not send, publish or revise until the Director resumes it.
 created_by: social-media-manager
 created: 2026-12-22
 channel: linkedin   # Facebook adaptation included below
@@ -79,3 +79,4 @@ Tuesday 5 January 2027, 11:00 IST (LinkedIn and Facebook). Moved from 1 Jan, whi
 
 ## Approver notes
 
+- **2026-12-22** (coordinator): PAUSED at the Director's request. Nothing goes out until the Director resumes it.

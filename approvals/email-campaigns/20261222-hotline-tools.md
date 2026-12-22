@@ -1,7 +1,7 @@
 ---
 id: 20261222-hotline-tools
 type: email-campaign
-status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED (set by a human)
+status: PAUSED   # paused by the Director, 22 Dec 2026. Do not send, publish or revise until the Director resumes it.
 created_by: email-marketer
 created: 2026-12-22
 channel: hubspot-email
@@ -148,3 +148,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): list status updated: 158 opted-in contacts in tab "Hot-line tools" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
 - **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).
 - **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.
+- **2026-12-22** (coordinator): PAUSED at the Director's request. Nothing goes out until the Director resumes it.

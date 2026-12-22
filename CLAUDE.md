@@ -24,6 +24,10 @@ marketing. **Every outgoing message needs approval from a human before it goes o
 
 Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 
+> **⏸ ALL MARKETING CAMPAIGNS ARE PAUSED** (Director, 22 Dec 2026). Do not draft, revise, schedule or
+> prepare any marketing email or product post, and don't move paused items' dates, until the Director
+> says to resume. Festival greetings, inbox triage and replies continue as normal.
+
 ## Marketing scope (email and social): ONLY these four product lines
 
 | # | Product line | Origin | Main audience |
@@ -116,7 +120,7 @@ Each file in `approvals/` starts with this header:
 ---
 id: <yyyymmdd-short-slug>
 type: email-reply | email-campaign | social-post | email-greeting
-status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED (set by a human)
+status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED / PAUSED (set by a human)
 created_by: <agent name>
 created: <ISO date>
 channel: <gmail | hubspot-email | linkedin | x | facebook | instagram>

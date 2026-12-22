@@ -1,7 +1,7 @@
 ---
 id: 20261222-fmea-maturity-assessment
 type: email-campaign
-status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED (set by a human)
+status: PAUSED   # paused by the Director, 22 Dec 2026. Do not send, publish or revise until the Director resumes it.
 created_by: email-marketer
 created: 2026-12-22
 channel: hubspot-email
@@ -131,3 +131,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): BARC (419 contacts) added per Director; list now 570. BARC overlaps FMEA and Simulator, so keep the sends at least 3 days apart.
 - **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).
 - **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.
+- **2026-12-22** (coordinator): PAUSED at the Director's request. Nothing goes out until the Director resumes it.

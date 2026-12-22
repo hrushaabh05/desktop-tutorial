@@ -1,7 +1,7 @@
 ---
 id: 20261222-tool-of-week-grounding-clamp
 type: social-post
-status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED (set by a human)
+status: PAUSED   # paused by the Director, 22 Dec 2026. Do not send, publish or revise until the Director resumes it.
 created_by: social-media-manager
 created: 2026-12-22
 channel: linkedin
@@ -69,3 +69,4 @@ Tuesday 29 December 2026, 10:30 IST (LinkedIn).
 
 ## Approver notes
 
+- **2026-12-22** (coordinator): PAUSED at the Director's request. Nothing goes out until the Director resumes it.

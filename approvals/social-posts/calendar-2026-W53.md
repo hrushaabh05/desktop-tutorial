@@ -1,7 +1,7 @@
 ---
 id: 20261222-calendar-2026-W53
 type: social-post
-status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED (set by a human)
+status: PAUSED   # paused by the Director, 22 Dec 2026. Do not send, publish or revise until the Director resumes it.
 created_by: social-media-manager
 created: 2026-12-22
 channel: linkedin   # weekly plan covering linkedin, instagram, facebook
@@ -52,3 +52,4 @@ Rotation this week: FMEA Executive 2, OHE hot-line tools 2, Power System Trainin
   reference to `20261222-power-system-lab.md`. Removed the related
   third-party-photo CONFIRM notes. Added the confirmed simulator RFQ CTA and the own-photos-only
   visual rule. Status reset to PENDING.
+- **2026-12-22** (coordinator): PAUSED at the Director's request. Nothing goes out until the Director resumes it.
