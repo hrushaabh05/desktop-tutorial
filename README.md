@@ -16,7 +16,7 @@ from Gmail and publishes each post.
 
 ## Use
 - `/inbox-run` (or `/inbox-run 7d`): triage the inbox and draft replies
-- `/marketing-plan [fmea | hotline-tools | simulators | all]`: draft this week's campaigns and social posts
+- `/marketing-plan [fmea | hotline-tools | simulators | sf6 | all]`: draft this week's campaigns and social posts
 - `/approvals`: see what's waiting, and process requested changes
 
 ## Setup checklist

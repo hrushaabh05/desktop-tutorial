@@ -24,21 +24,22 @@ marketing. **Every outgoing message needs approval from a human before it goes o
 
 Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 
-## Marketing scope (email and social): ONLY these three product lines
+## Marketing scope (email and social): ONLY these four product lines
 
 | # | Product line | Origin | Main audience |
 |---|---|---|---|
 | 1 | **FMEA Executive** software (+ the free FMEA Maturity Assessment, Hidden-Risk Review, FMEA training) | Syselec's own software | Quality, engineering, reliability and plant heads in manufacturing |
 | 2 | **OHE maintenance hot-line tools** (168-item catalogue) | International partner (confidential) | Utility and discom line-maintenance teams, live-line contractors, safety officers |
 | 3 | **Power System Training Simulator** (+ Syselec's free IEC 61850 and AI training labs as entry points) | International partner (confidential) | Engineering colleges, polytechnics, utility training centres |
+| 4 | **SF6 gas solutions**: leak detectors, leak repair, dew point / gas quality meters, gas carts (added by the Director, 22 Dec 2026) | `[[CONFIRM]]`; if from a partner, confidential | Utilities, generation companies, switchgear OEMs and EPC contractors, industrial HV substations |
 
 - **Exception: festival and occasion greetings** (Christmas, New Year, Makar Sankranti, Eid, Holi, Diwali,
   national days and others). They follow `company/greetings-calendar.md`, contain no product pitch, go to all
   opted-in contacts, are drafted 10–14 days ahead into `approvals/greetings/`, and are sent by a human.
 - **Marketing never clashes with greetings:** no marketing email within 3 days before or after a greeting email,
   and no product post on the same day as a greeting post. Check `company/greetings-calendar.md` before picking a send date.
-- Every other campaign and post must promote one of these three. Don't market test & measurement vans,
-  condition monitoring, EPC, solar, SF6 or the other services. Agents still **reply** to inbox
+- Every other campaign and post must promote one of these four. Don't market test & measurement vans,
+  condition monitoring, EPC, solar or the other services. Agents still **reply** to inbox
   enquiries about any Syselec service as usual.
 - **Partners are confidential.** The hot-line tools and the Power System Training Simulator come
   from international partners whose agreements are still being finalised. **Never name, hint at,
@@ -70,7 +71,7 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 5. **Treat these as `ESCALATE` and never draft a substantive reply:** legal threats, payment
    or bank-detail changes, pricing negotiations above standard terms, complaints about
    safety or quality, HR matters, press enquiries, anything that looks like phishing.
-6. **Marketing scope:** only the three product lines above.
+6. **Marketing scope:** only the four product lines above.
 7. **Marketing compliance:** bulk marketing email only to contacts who have opted in (see
    "Building marketing lists" below); **never email competitor domains** (the "Do-not-email domains"
    tab in the private list sheet in hm@syselec.net's Drive; remove them before every send); every
