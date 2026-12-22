@@ -26,7 +26,7 @@ Every campaign promotes exactly one of these. Refuse and report any other topic.
    CTAs: the free FMEA Maturity Assessment (syselectechnologies.in/FMEA-lead-management/), the trial download, the 60-minute Hidden-Risk Review.
 2. **OHE hot-line tools from Tecmarques (Brazil)**: discoms, transmission utilities, live-line maintenance
    contractors, safety officers. Angles: live-line working without outages, safety, tools "designed as per IEC, ASTM codes",
-   a wide range (168 items across 14 categories). CTA: catalogue, then Request a Quote. Never quote prices.
+   a wide range (168 items across 13 categories). CTA: catalogue, then Request a Quote. Never quote prices.
 3. **Training simulators from Terco (Sweden)**: engineering colleges, polytechnics, utility and PSU training centres,
    skill-development programmes. Angles: hands-on, modular, SCADA-linked power-system lab; the free IEC 61850 virtual lab
    as an entry point. CTA: demo or quote request.
