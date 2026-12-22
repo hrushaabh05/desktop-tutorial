@@ -20,7 +20,7 @@ procurement teams, quality heads and academics, so write like a senior engineer 
 - Keep to 3–6 short paragraphs; use bullets for specs and options. End with a clear next step.
 - Sign-off: "Kind regards," + signatory block:
   ```
-  <Name> | <Title>                       [[CONFIRM: signatory]]
+  Hrushaabh Mishra | Director
   Syselec Technologies Pvt. Ltd. — Testing Redefined
   D-7/5, MIDC Wagle Estate, Thane West, Maharashtra 400604
   +91 81081 23468 | md@syselec.net | www.syselectechnologies.in
@@ -30,8 +30,8 @@ procurement teams, quality heads and academics, so write like a senior engineer 
 ## Marketing email
 - One message and one call to action per email, about one of the three marketed product lines:
   - FMEA: the free FMEA Maturity Assessment, the FMEA Executive trial, or booking a 60-minute Hidden-Risk Review
-  - Tecmarques hot-line tools: the catalogue, then Request a Quote
-  - Terco simulators: request a demo or quote; the free IEC 61850 lab as a door-opener for colleges
+  - Hot-line tools: the catalogue, then Request a Quote
+  - Power System Training Simulator: request a demo or quote via the RFQ form (https://syselectechnologies.in/rfq.html); the free IEC 61850 lab as a door-opener for colleges
 - Subject line ≤ 50 characters; preview text ≤ 90. Give 3 subject options.
 - Footer: registered address + "You're receiving this because you've been in touch with Syselec.
   Reply UNSUBSCRIBE to stop." (Add a proper unsubscribe link if the email tool provides one.)
@@ -43,10 +43,11 @@ procurement teams, quality heads and academics, so write like a senior engineer 
   FMEA: #FMEA #QualityManagement #RiskManagement #APQP #AIAGVDA ·
   hot-line tools: #LiveLineWorking #LineMaintenance #ElectricalSafety #PowerDistribution ·
   simulators: #EngineeringEducation #PowerSystems #IEC61850 #SkillDevelopment.
-- **Facebook / Instagram:** students using Terco simulators, hot-line tools in use, FMEA tips; friendly tone;
+- **Facebook / Instagram:** students using the Power System Training Simulator, hot-line tools in use, FMEA tips; friendly tone;
   Instagram caption ≤ 150 words + up to 10 hashtags.
 - **X:** ≤ 270 characters, 1–2 hashtags (only if the company has an account; none is linked on the site).
-- Every post names its visual (photo brief or Canva design).
+- Every post names its visual: **Syselec's own photos only** (site work, team, labs, product shots Syselec took itself),
+  or Canva text/graphic layouts with no product imagery. No partner logos or photos, and no AI-generated product images.
 
 ## Words to avoid
 "Revolutionary", "game-changing", "best-in-class", "guaranteed", "cheapest", "No. 1",

@@ -8,7 +8,7 @@ channel: linkedin
 gmail_draft_id:
 ---
 
-Product line: Tecmarques (Brazil) hot-line tools · Theme: product insight (tool of the week) · Planned: Tue 29 Dec 2026
+Product line: OHE hot-line tools · Theme: product insight (tool of the week) · Planned: Tue 29 Dec 2026
 
 ## Post copy
 
@@ -16,7 +16,7 @@ Tool of the week: all-angle grounding clamp (with large jaw)
 
 Temporary grounding protects crews working on de-energised lines, and the clamp is where that protection starts. It has to make a secure connection to the conductor in front of you, at whatever angle the job presents.
 
-The all-angle grounding clamp with large jaw in our OHE maintenance hot-line tools catalogue has a connection range of Ø 6.5–73 mm. It sits in the temporary grounding and hot sticks category of our 168-item range from Tecmarques (Brazil) [[CONFIRM: partner status]].
+The all-angle grounding clamp with large jaw in our OHE maintenance hot-line tools catalogue has a connection range of Ø 6.5–73 mm. It sits in the temporary grounding and hot sticks category of our 168-item range.
 
 The catalogue also covers insulated hand tools, insulating cover-up, conductor support, insulated scaffolds and ladders, and more. Many items are designed as per IEC and ASTM codes.
 
@@ -24,7 +24,7 @@ The best time to match clamps to your conductor sizes and grounding sets is befo
 
 Browse the catalogue, then send us a Request a Quote with your conductor details: https://syselectechnologies.in/rfq.html
 
-(about 150 words)
+(about 145 words)
 
 ## Hashtags
 
@@ -37,16 +37,17 @@ CTA in copy: https://syselectechnologies.in/rfq.html
 
 ## Visual
 
-Image brief (no Canva or AI image generated, so the product is not misrepresented):
-- **Preferred:** a real photo of the actual all-angle grounding clamp (large jaw) from Syselec stock or a
-  demo set, on a plain grey or white background, with the jaw opened to show its range. If no unit
-  is in stock, **request an official product photo from Tecmarques** together with written
-  permission to use it: `[[CONFIRM: permission to use partner product photo]]`.
-- Do not show the Tecmarques logo or any brochure text until permission is confirmed.
-- Text overlay: "Tool of the week · All-angle grounding clamp · Ø 6.5–73 mm". Syselec logo bottom-right.
-- Format: 1080 x 1080 px.
-- Optional later series: a real photo of a line crew fitting the clamp on site (needs crew consent and,
-  if the site is a customer's, `[[CONFIRM: customer permission]]`).
+Image brief (Syselec's own photos only; no Canva design or AI image generated):
+- **Preferred:** a product shot Syselec takes itself of the all-angle grounding clamp (large jaw) on
+  Syselec premises (Thane office or store), on a plain grey or white background, jaw opened to show
+  its range. Text overlay: "Tool of the week · All-angle grounding clamp · Ø 6.5–73 mm". Syselec logo
+  bottom-right. 1080 x 1080 px. `[[CONFIRM: a unit is available at Syselec to photograph]]`
+- **Alternative:** a Canva text/graphic layout with no product imagery: "Tool of the week",
+  "All-angle grounding clamp (large jaw)", "Connection range Ø 6.5–73 mm", "Request a Quote",
+  Syselec colours and logo.
+- **Later series option:** a photo Syselec takes of its own site crew fitting the clamp. Identifiable
+  crew members need their consent; if the site belongs to a customer, `[[CONFIRM: customer permission]]`.
+- No brochure text, third-party logos or third-party photos.
 
 ## Suggested publish time
 
@@ -56,9 +57,15 @@ Tuesday 29 December 2026, 10:30 IST (LinkedIn).
 
 - Product name, connection range Ø 6.5–73 mm, category, 168-item catalogue, "designed as per IEC,
   ASTM codes" (for many items), Request a Quote ordering: `company/profile.md` and the catalogue
-  description supplied in the task brief
-  (https://www.syselectechnologies.in/ohe-maintenance-hot-line-tools/).
+  page (https://www.syselectechnologies.in/ohe-maintenance-hot-line-tools/).
 - No prices, lead times or statistics are used.
+
+## Revision history
+- **2026-12-22 (Kabir, social-media-manager):** Revised per management decisions of 2026-12-22.
+  Removed the earlier wording and its status CONFIRM tag from the copy and product-line
+  label; the tools are presented as Syselec's range. Visual brief rewritten to Syselec's own product
+  shot or a Canva text layout; removed the third-party photo request and its CONFIRM tag. Status
+  reset to PENDING.
 
 ## Approver notes
 

@@ -14,8 +14,11 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 - **Product line:** FMEA Executive (Syselec's own software). One CTA: the free assessment.
 - **Segment:** opted-in contacts only. These are heads of quality, engineering/R&D, reliability and
   plant leadership, and APQP/DFMEA/PFMEA team members in manufacturing (automotive, heavy engineering,
-  electronics, pharma and medical devices, defence, power) who have contacted Syselec before or
-  asked about FMEA. `[[CONFIRM: HubSpot list name/ID of the opted-in FMEA segment]]`
+  electronics, pharma and medical devices, defence, power) who have agreed to receive Syselec emails.
+- **List status: no opted-in list exists yet.** Lists will be built only from lead-generation ads
+  (with a consent checkbox) and website forms with consent, such as the FMEA Maturity Assessment
+  itself, plus people who wrote to Syselec and agreed to receive updates (see "Building marketing
+  lists" in CLAUDE.md). This campaign is ready, but it **cannot go out until an opted-in FMEA list exists**.
 - **Why now:** quality teams set their plans and improvement goals for the new calendar year at the
   start of January. A short self-check fits that planning work and costs the reader nothing but
   about 10 minutes.
@@ -63,8 +66,9 @@ supports AIAG–VDA Action Priority.
 
 Kind regards,
 
-[[CONFIRM: signatory name | title]]
+Hrushaabh Mishra | Director
 Syselec Technologies Pvt. Ltd. — Testing Redefined
+D-7/5, MIDC Wagle Estate, Thane West, Maharashtra 400604
 +91 81081 23468 | md@syselec.net | www.syselectechnologies.in
 ```
 
@@ -73,6 +77,11 @@ Syselec Technologies Pvt. Ltd. — Testing Redefined
 - **Link target:** https://syselectechnologies.in/FMEA-lead-management/
   `[[CONFIRM: add UTM tags, e.g. ?utm_source=hubspot&utm_medium=email&utm_campaign=20261222-fmea-maturity-assessment]]`
 - Follow-on offer, mentioned in the body but not a second CTA: the 60-Minute FMEA Hidden-Risk Review.
+
+## Visuals
+- None required (plain-text style email). If a header image is added, use **Syselec's own photos only**.
+  Photo brief: a Syselec team member reviewing an FMEA worksheet or the FMEA Executive screen on a
+  laptop, in the Thane office; no customer names or logos visible. No AI-generated product images.
 
 ## Footer
 ```
@@ -86,6 +95,8 @@ Reply UNSUBSCRIBE to stop.
 (Use HubSpot's unsubscribe link token as well when the email is built in HubSpot.)
 
 ## Send recommendation
+- **Not sendable until an opted-in FMEA list exists** (see Goal & audience). The dates below apply
+  if a list is ready in time; otherwise send on the first suitable Tuesday or Wednesday after the list is built.
 - **Primary:** Wednesday 30 December 2026, 10:30 IST. This is a working day before New Year's Eve,
   and the morning is when quality heads usually clear their inbox.
 - **Caveat:** some plants run year-end shutdowns or have reduced staff between Christmas and New
@@ -104,11 +115,14 @@ Reply UNSUBSCRIBE to stop.
   planning-season framing, with no statistics claimed.
 
 ## CONFIRM items
-- `[[CONFIRM: signatory name | title]]`
-- `[[CONFIRM: HubSpot list name/ID of the opted-in FMEA segment]]`
 - `[[CONFIRM: target figures, e.g. CTR and number of completions]]`
 - `[[CONFIRM: add UTM tags to the CTA link]]`
 - `[[CONFIRM: personalisation token syntax for the greeting in the chosen email tool]]`
+
+## Revision history
+- **2026-12-22** (email-marketer): signatory set to Hrushaabh Mishra, Director; HubSpot segment CONFIRM
+  replaced with a list-status note (no opted-in list yet; lists to come from lead-gen ads and consented
+  website forms, so the campaign is ready but on hold); added a Syselec-own-photo brief; status reset to PENDING.
 
 ## Approver notes
 

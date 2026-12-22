@@ -8,7 +8,23 @@
       "mcp__Gmail__trash_thread",
       "mcp__Gmail__delete_label",
       "mcp__Gmail__mark_message_spam",
-      "mcp__Gmail__mark_thread_spam"
+      "mcp__Gmail__mark_thread_spam",
+      "mcp__Gmail_0ce60f5f__send_message",
+      "mcp__Gmail_0ce60f5f__reply",
+      "mcp__Gmail_0ce60f5f__forward",
+      "mcp__Gmail_0ce60f5f__trash_message",
+      "mcp__Gmail_0ce60f5f__trash_thread",
+      "mcp__Gmail_0ce60f5f__delete_label",
+      "mcp__Gmail_0ce60f5f__mark_message_spam",
+      "mcp__Gmail_0ce60f5f__mark_thread_spam",
+      "mcp__Gmail_cc27fed2__send_message",
+      "mcp__Gmail_cc27fed2__reply",
+      "mcp__Gmail_cc27fed2__forward",
+      "mcp__Gmail_cc27fed2__trash_message",
+      "mcp__Gmail_cc27fed2__trash_thread",
+      "mcp__Gmail_cc27fed2__delete_label",
+      "mcp__Gmail_cc27fed2__mark_message_spam",
+      "mcp__Gmail_cc27fed2__mark_thread_spam"
     ]
   }
 }

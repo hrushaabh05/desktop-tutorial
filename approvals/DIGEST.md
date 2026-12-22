@@ -1,74 +1,81 @@
-# Approval digest — Syselec Technologies (md@syselec.net)
+# Approval digest: Syselec Technologies (md@syselec.net)
 
 Built by Nisha (approvals-manager), 2026-12-22. Nothing has been sent, scheduled or published.
 No status was changed by this digest.
 
-> **Inbox not connected yet.** The connected Gmail mailbox is not md@syselec.net, so no Gmail tool
-> was used and the draft check (SENT-OR-REMOVED) was skipped. There are no email-reply items yet.
+> **Inbox: md@syselec.net is now connected; no inbox run yet.** There are no email-reply items, so
+> the draft check (SENT-OR-REMOVED) had nothing to check.
+>
+> **Campaigns can't be sent until an opted-in list exists (see Building marketing lists).** All three
+> campaigns are written and ready for review, but none of them can go out until an opted-in HubSpot
+> list exists for its audience. Lists come only from lead-generation ads with a consent checkbox,
+> website forms with consent (FMEA Maturity Assessment, RFQ form, simulator demo requests), and
+> people who wrote to Syselec and agreed to receive updates. No purchased or scraped lists.
 
 **Status count:** 9 PENDING (3 email campaigns, 1 social calendar, 5 social posts) · 0 CHANGES-REQUESTED
 · 0 APPROVED · 0 REJECTED · 0 ESCALATED.
+
+All items are signed by Hrushaabh Mishra, Director (campaigns). Visuals: Syselec's own photos or Canva
+text layouts only; no Canva designs or AI images have been generated.
 
 ---
 
 ## 1. Needs your decision now
 
 ### Urgent email replies
-None (inbox not connected).
+None (no inbox run yet).
 
 ### Other email replies
-None (inbox not connected).
+None (no inbox run yet).
 
 ### Email campaigns (HubSpot, files only; no HubSpot draft created yet)
 
-In order of suggested send date.
+In order of suggested send date. The dates apply only if an opted-in list is ready in time;
+otherwise each file gives a "first suitable weekday after the list is built" rule.
 
 | Send (IST) | Channel | Product line | Summary | CONFIRMs | Risk notes | File |
 |---|---|---|---|---|---|---|
-| Mon 28 Dec, 11:30 (fallback Mon 4 Jan) | hubspot-email | Terco (Sweden) training simulators | Colleges and training centres: request a demo or quote before the 31 March budget close; free IEC 61850 lab as entry point | 8 | **CTA URL is missing**, so it can't be sent until this is filled in. Terco attribution of the simulator not confirmed. Subject 2 names Terco: use it only once partner status is confirmed. Colleges may be on winter break. | [20261222-terco-training-simulators.md](email-campaigns/20261222-terco-training-simulators.md) |
-| Tue 29 Dec, 11:00 (fallback Wed 6 Jan) | hubspot-email | Tecmarques (Brazil) hot-line tools | Utilities and live-line contractors: browse the 168-item catalogue, then Request a Quote before FY close | 9 (1 only if a visual is added) | Partner status not confirmed: if still open, use Subject 2 or 3. Catalogue has 13 categories (resolved 22 Dec); the email gives no count, which is fine. No prices or lead times given. | [20261222-tecmarques-hotline-tools.md](email-campaigns/20261222-tecmarques-hotline-tools.md) |
-| Wed 30 Dec, 10:30 (fallback Tue 5 Jan) | hubspot-email | FMEA Executive | Quality and plant heads: take the free 25-point FMEA Maturity & Hidden-Risk Assessment (10 min) | 5 | Lowest risk: no partner claims. Year-end shutdowns may cut attendance. | [20261222-fmea-maturity-assessment.md](email-campaigns/20261222-fmea-maturity-assessment.md) |
+| Mon 28 Dec, 11:30 (fallback Mon 4 Jan) | hubspot-email | Power System Training Simulator | Colleges, polytechnics and training centres: request a demo or quote on the RFQ form (select "Power System Training Simulator") before the 31 March budget close; free IEC 61850 virtual lab (64 experiments) as entry point | 4 | **On hold: no opted-in education/training list.** CTA now resolved (RFQ form). Colleges may be on winter break, so the fallback date may suit better. No specs beyond the profile; no prices or lead times. | [20261222-training-simulator.md](email-campaigns/20261222-training-simulator.md) |
+| Tue 29 Dec, 11:00 (fallback Wed 6 Jan) | hubspot-email | OHE hot-line tools | Utilities and live-line contractors: browse the 168-item, 13-category catalogue, then Request a Quote before FY close | 5 | **On hold: no opted-in utilities/line-maintenance list.** Subject 1 ("without the shutdown") describes live-line work in general; body says "many jobs", not all. "Designed as per IEC and ASTM codes" is claimed for many items, not every item. No prices or lead times. | [20261222-hotline-tools.md](email-campaigns/20261222-hotline-tools.md) |
+| Wed 30 Dec, 10:30 (fallback Tue 5 Jan) | hubspot-email | FMEA Executive | Quality and plant heads: take the free 25-point FMEA Maturity & Hidden-Risk Assessment (about 10 min), then book a 60-Minute Hidden-Risk Review | 3 | **On hold: no opted-in FMEA list.** Lowest-risk item. Year-end plant shutdowns may cut attendance, so the fallback date may suit better. | [20261222-fmea-maturity-assessment.md](email-campaigns/20261222-fmea-maturity-assessment.md) |
 
-All three campaigns go to opted-in HubSpot segments only, with a postal address and unsubscribe line
-in the footer. Each one plans a 10/10 subject A/B test, or a single send if the segment has fewer than about 1,000 contacts.
+All three campaigns carry the postal address and an unsubscribe line in the footer (add HubSpot's
+unsubscribe token when building). Each plans a 10/10 subject A/B test judged on click-through, or a
+single send if the segment has fewer than about 1,000 contacts.
 
 ### Social posts (week 2026-W53, files only; no Canva visuals generated)
 
 | Publish (IST) | Channel | Product line | Summary | CONFIRMs | Risk notes | File |
 |---|---|---|---|---|---|---|
-| Week plan, 28 Dec – 1 Jan | LinkedIn / Instagram / Facebook | All three | Weekly calendar with 5 posts (FMEA 2, Tecmarques 2, Terco 1); no X account | 1 | Holiday week means lower reach. Posts 3 and 5 could move to 4/5 Jan. The 31 Dec and 1 Jan posts must be scheduled by hand. | [calendar-2026-W53.md](social-posts/calendar-2026-W53.md) |
-| Mon 28 Dec, 10:00 | LinkedIn | FMEA Executive | "A completed FMEA is not always an effective one": 3 year-end checks, CTA free assessment | 0 | Ready to approve. Action Priority facts come from secondary sources, so check them against the AIAG–VDA handbook. Screenshot must use dummy data. | [20261222-fmea-effective-not-complete.md](social-posts/20261222-fmea-effective-not-complete.md) |
-| Tue 29 Dec, 10:30 | LinkedIn | Tecmarques (Brazil) hot-line tools | Tool of the week: all-angle grounding clamp, large jaw (Ø 6.5–73 mm), CTA RFQ | 3 (1 optional) | Partner status. A product photo is needed, from stock or a Tecmarques photo with permission. | [20261222-tool-of-week-grounding-clamp.md](social-posts/20261222-tool-of-week-grounding-clamp.md) |
-| Wed 30 Dec, 11:00 | LinkedIn | Terco (Sweden) training simulators | Hands-on Power System Training Simulator with SCADA module, plus the free IEC 61850 lab; CTA demo | 4 | Partner status and Terco attribution both open. Photo needs permission (institute/students or Terco). Could move to Tue 5 Jan. | [20261222-terco-power-system-lab.md](social-posts/20261222-terco-power-system-lab.md) |
-| Thu 31 Dec, 12:30 IG / 13:00 FB | Instagram + Facebook | FMEA Executive | Year-end tip: RPN vs AIAG–VDA Action Priority; CTA free assessment (link in bio) | 1 | The Instagram bio link must point to the assessment page. Don't reproduce the AP table (copyright). Schedule by hand in Meta Business Suite. | [20261222-fmea-action-priority-ig.md](social-posts/20261222-fmea-action-priority-ig.md) |
-| Fri 1 Jan, 11:00 | LinkedIn + Facebook | Tecmarques (Brazil) hot-line tools | New Year greeting featuring adjustable insulator forks; soft RFQ CTA | 2 | Partner status, photo permission. Holiday post that must be scheduled by hand. Could move to Mon 4 Jan. | [20261222-new-year-insulator-forks.md](social-posts/20261222-new-year-insulator-forks.md) |
+| Week plan, 28 Dec – 1 Jan | LinkedIn / Instagram / Facebook | All three | Weekly calendar with 5 posts (FMEA Executive 2, OHE hot-line tools 2, Power System Training Simulator 1); no X account | 1 | Holiday week means lower reach; posts 3 and 5 could move to 4/5 Jan. The 31 Dec and 1 Jan posts must be scheduled by hand after approval. | [calendar-2026-W53.md](social-posts/calendar-2026-W53.md) |
+| Mon 28 Dec, 10:00 | LinkedIn | FMEA Executive | "A completed FMEA is not always an effective one": 3 year-end checks, CTA free assessment | 0 | **Ready to approve.** Action Priority facts come from secondary sources, so check them against the AIAG–VDA handbook. Any screenshot must use dummy data. | [20261222-fmea-effective-not-complete.md](social-posts/20261222-fmea-effective-not-complete.md) |
+| Tue 29 Dec, 10:30 | LinkedIn | OHE hot-line tools | Tool of the week: all-angle grounding clamp, large jaw (Ø 6.5–73 mm), CTA RFQ | 2 (1 only for a later customer-site photo) | Needs a unit at Syselec to photograph, or use the Canva text layout instead. | [20261222-tool-of-week-grounding-clamp.md](social-posts/20261222-tool-of-week-grounding-clamp.md) |
+| Wed 30 Dec, 11:00 | LinkedIn | Power System Training Simulator | Hands-on simulator lab with SCADA module, plus the free IEC 61850 lab; CTA demo/quote via RFQ form | 2 (1 only if photographed at a college) | Needs a simulator set-up at Syselec to photograph, or the Canva layout. Consent for identifiable people. Could move to Tue 5 Jan when colleges are back. | [20261222-power-system-lab.md](social-posts/20261222-power-system-lab.md) |
+| Thu 31 Dec, 12:30 IG / 13:00 FB | Instagram + Facebook | FMEA Executive | Year-end tip: RPN vs AIAG–VDA Action Priority; CTA free assessment (link in bio on IG) | 1 | The Instagram bio link must point to the assessment page. Don't reproduce the AP table (copyright). Schedule by hand in Meta Business Suite. | [20261222-fmea-action-priority-ig.md](social-posts/20261222-fmea-action-priority-ig.md) |
+| Fri 1 Jan, 11:00 | LinkedIn + Facebook | OHE hot-line tools | New Year greeting featuring adjustable insulator forks; soft RFQ CTA | 1 | Product shot needs a unit at Syselec (team photo or Canva layout are alternatives). Holiday post, schedule by hand. Could move to Mon 4 Jan. | [20261222-new-year-insulator-forks.md](social-posts/20261222-new-year-insulator-forks.md) |
 
 ### Confirm once, unblocks many
 
-Answering these once clears most of the open CONFIRM items. Write the answer in `company/profile.md`
-(the open TODOs there are partner status, Terco attribution and signatory), and then the agents can fill it into every file.
+Answering these once clears most of the open items. Write the answer in `company/profile.md` (or in
+`## Approver notes` of any one file) and the agents can carry it into every file.
 
 | # | Decision | Where it recurs | Count |
 |---|---|---|---|
-| 1 | **Tecmarques partner status wording** (e.g. "authorised India partner", or simply "from Tecmarques (Brazil)") | Tecmarques campaign, grounding-clamp post, insulator-forks post (LinkedIn + FB), calendar | 4 files |
-| 2 | **Terco partner status wording** | Terco campaign, Terco post, calendar | 3 files |
-| 3 | **Terco attribution**: is the Power System Training Simulator the Terco product? | Terco campaign, Terco post | 2 files |
-| 4 | **Signatory name and title** for md@syselec.net | All 3 campaigns (also needed for future email replies) | 3 files |
-| 5 | **HubSpot opted-in segment lists** (name/ID): FMEA, utilities/line maintenance, education/training | All 3 campaigns (one list each) | 3 files |
-| 6 | **Partner photo/logo permission**: Tecmarques and Terco product photos, or confirm Syselec has its own stock photos | Tecmarques campaign (only if a visual is added), grounding-clamp, insulator-forks and Terco posts | 4 files |
-| 7 | **Target figures** (CTR, completions, quote/demo requests) | All 3 campaigns | 3 files |
-| 8 | **UTM tagging convention** (`utm_source=hubspot&utm_medium=email&utm_campaign=<file id>`) | All 3 campaigns | 3 files |
-| 9 | **Personalisation token syntax** for the greeting in HubSpot | All 3 campaigns | 3 files |
-| 10 | **Demo/quote CTA URL**: can training simulators be selected on https://syselectechnologies.in/rfq.html? | Terco campaign (blocks sending). The Terco post already uses rfq.html | 2 files |
-| 11 | **Consent for people in photos** (institute/students, customer site, crew) | Terco post, grounding-clamp post (optional) | 2 files |
+| 1 | **Opted-in HubSpot lists** (blocker for sending): approve the plan to build them from lead-gen ads with a consent checkbox and consented website forms, then name the list for each audience (FMEA; utilities/line maintenance; education/training) | All 3 campaigns | 3 files |
+| 2 | **Target figures** (CTR, assessment completions, quote/demo requests) | All 3 campaigns | 3 files |
+| 3 | **UTM tagging convention** (`utm_source=hubspot&utm_medium=email&utm_campaign=<file id>`) | All 3 campaigns | 3 files |
+| 4 | **Personalisation token syntax** for the greeting in HubSpot | All 3 campaigns | 3 files |
+| 5 | **Syselec's own product photos**: is a unit available to photograph (grounding clamp, insulator forks, simulator set-up)? If not, the Canva text layouts are used | Grounding-clamp, insulator-forks and power-system-lab posts (plus any optional campaign header image) | 3 files |
+| 6 | ~~Website URLs correct~~: **resolved**. Both pages were loaded from the live site on 21 Dec and are recorded in company/profile.md. Remove the CONFIRM tags when approving. | Hot-line tools and training simulator campaigns | 2 files |
+| 7 | **Consent and site permission for photos** (customer site, college/students, identifiable staff) | Grounding-clamp post (later series), power-system-lab post | 2 files |
+| 8 | **Instagram bio link** set to the FMEA assessment page | FMEA IG post, calendar | 2 files |
 
-One-off items: standard reply promise (e.g. "within one business day") and the number of catalogue
-categories (resolved: 13), both in the Tecmarques campaign; Instagram bio link updated (IG post, calendar).
+One-off item: the standard reply promise (e.g. "within one business day") in the hot-line tools campaign.
 
 ---
 
 ## 2. Escalated
-None. The inbox is not connected yet, so no threads have been triaged.
+None. No inbox run yet, so no threads have been triaged.
 
 ## 3. Changes requested
 None.
@@ -82,6 +89,7 @@ None.
 
 - **Email replies:** open the Gmail draft, fill in any `[[CONFIRM]]`, and press Send yourself;
   or set `status: CHANGES-REQUESTED` with notes under `## Approver notes`.
-- **Campaigns and posts:** fill in or answer the `[[CONFIRM]]` items, set `status: APPROVED` in the
-  file header (or `CHANGES-REQUESTED` / `REJECTED` with notes), then build and send it in HubSpot, or
-  publish it from Canva or the social platform yourself. Agents never send, schedule or publish.
+- **Campaigns and posts:** answer the `[[CONFIRM]]` items, set `status: APPROVED` in the file header
+  (or `CHANGES-REQUESTED` / `REJECTED` with notes), then build and send it in HubSpot, or publish it
+  from Canva or the social platform yourself. Campaigns go only to an opted-in list. Agents never
+  send, schedule or publish.

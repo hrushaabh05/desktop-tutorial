@@ -53,15 +53,19 @@ https://syselectechnologies.in/FMEA-lead-management/ (Instagram: via bio link; F
 
 ## Visual
 
-Image brief (no Canva design generated this week):
-- **Instagram:** a 3-slide carousel, 1080 x 1350 px, built by the team from real material:
+Image brief (Syselec's own material only; no Canva design or AI image generated this week):
+- **Instagram:** a 3-slide carousel, 1080 x 1350 px, built by the team as Canva text/graphic layouts
+  with no product imagery:
   1. Title slide: "RPN vs Action Priority", Syselec colours, logo.
-  2. A simple, generic example: two rows with the same RPN but different severity. Use invented
-     example ratings clearly marked "example", or a screenshot from FMEA Executive with dummy data.
-  3. A screenshot of the FMEA Executive Action Priority column (dummy data) + "Free 10-min FMEA
-     Maturity Assessment, link in bio".
+  2. A simple, generic example drawn as a text table: two rows with the same RPN but different
+     severity, using invented ratings clearly marked "example".
+  3. CTA slide: "Free 10-min FMEA Maturity Assessment, link in bio". Optionally include a screen
+     capture Syselec takes itself of the Action Priority column in its own FMEA Executive software
+     (dummy data only).
 - **Facebook:** slide 3 alone as a single image.
 - Do not reproduce the AIAG–VDA AP table itself (copyrighted handbook content).
+- If a photo of the team is used instead, it must be taken by Syselec, and identifiable people need
+  their consent.
 
 ## Suggested publish time
 
@@ -79,6 +83,11 @@ please schedule manually in Meta Business Suite after approval.
   - https://www.slideshare.net/RanjeetDongre1/scac2019fmeahandbooksgfinal13sept2019pdf
   - https://ifactoryapp.com/tools/ppap-pfmea/pfmea-action-priority-table-guide
 - No statistics are used.
+
+## Revision history
+- **2026-12-22 (Kabir, social-media-manager):** Revised per management decisions of 2026-12-22.
+  Visual brief rewritten to Canva text/graphic layouts and Syselec's own software screen capture
+  only, with a consent note for any team photo. Post copy unchanged. Status reset to PENDING.
 
 ## Approver notes
 

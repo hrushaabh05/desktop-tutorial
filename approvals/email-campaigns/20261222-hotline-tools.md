@@ -1,5 +1,5 @@
 ---
-id: 20261222-tecmarques-hotline-tools
+id: 20261222-hotline-tools
 type: email-campaign
 status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED (set by a human)
 created_by: email-marketer
@@ -8,14 +8,18 @@ channel: hubspot-email
 gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 ---
 
-# OHE maintenance hot-line tools from Tecmarques (Brazil): catalogue, then Request a Quote
+# OHE maintenance hot-line tools: catalogue, then Request a Quote
 
 ## Goal & audience
-- **Product line:** OHE maintenance hot-line tools from Tecmarques (Brazil)
-  `[[CONFIRM: partner status]]`. One CTA: view the catalogue (and from there, Request a Quote).
+- **Product line:** Syselec's OHE maintenance hot-line tools (168-item catalogue). One CTA: view the
+  catalogue (and from there, Request a Quote).
 - **Segment:** opted-in contacts only. These are line-maintenance engineers, O&M heads and safety
   officers at discoms and transmission utilities, and live-line maintenance contractors, who have
-  contacted Syselec before. `[[CONFIRM: HubSpot list name/ID of the opted-in utilities / line-maintenance segment]]`
+  agreed to receive Syselec emails.
+- **List status: no opted-in list exists yet.** Lists will be built only from lead-generation ads
+  (with a consent checkbox) and website forms with consent, such as the RFQ form, plus people who
+  wrote to Syselec and agreed to receive updates (see "Building marketing lists" in CLAUDE.md). This
+  campaign is ready, but it **cannot go out until an opted-in utilities / line-maintenance list exists**.
 - **Why now:** utilities and PSUs in India close their financial year on 31 March, so January to
   March is when many maintenance and safety-equipment purchases for the year are planned and
   raised. The start of the calendar year is also when O&M teams plan the year's maintenance work.
@@ -23,7 +27,7 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
   Secondary: click-through rate to the catalogue. `[[CONFIRM: target figures]]`
 
 ## Subject line options
-1. Live-line tools from Tecmarques (Brazil)  (40 chars)
+1. Live-line maintenance without the shutdown  (42 chars)
 2. Live-line maintenance: 168 tools, one catalogue  (47 chars)
 3. Plan 2027 line maintenance with the right tools  (47 chars)
 
@@ -42,16 +46,16 @@ trained crews carry out maintenance on energised lines, so many jobs can be
 done without taking the line out of service. The tools must be right for the
 job and for the crew's safety.
 
-Syselec offers OHE maintenance hot-line tools from Tecmarques (Brazil)
-[[CONFIRM: partner status wording]]. The online catalogue lists 168 products,
-including:
+Syselec's online catalogue of OHE maintenance hot-line tools lists 168
+products across 13 categories, including:
 
 - Hot sticks and temporary grounding
 - Insulated hand tools and insulated jumper tools
 - Insulating cover-up
 - Insulated scaffolds and ladders
-- Bare-hand equipment and conductor support
-- Load handling, instruments and meters, tool bags and warning spheres
+- Bare-hand equipment, compact networks and conductor support
+- De-energized network equipment and load handling
+- Instruments and meters, tool bags and warning spheres
 
 Many items are designed as per IEC and ASTM codes.
 
@@ -66,18 +70,25 @@ Our team will reply with the details for your requirement.
 
 Kind regards,
 
-[[CONFIRM: signatory name | title]]
+Hrushaabh Mishra | Director
 Syselec Technologies Pvt. Ltd. — Testing Redefined
+D-7/5, MIDC Wagle Estate, Thane West, Maharashtra 400604
 +91 81081 23468 | md@syselec.net | www.syselectechnologies.in
 ```
 
 ## Call to action
 - **Button / link text:** Browse the catalogue and request a quote
 - **Link target:** https://www.syselectechnologies.in/ohe-maintenance-hot-line-tools/
-  (Request a Quote is on the catalogue items.)
-  `[[CONFIRM: add UTM tags, e.g. ?utm_source=hubspot&utm_medium=email&utm_campaign=20261222-tecmarques-hotline-tools]]`
+  (Request a Quote is on the catalogue items.) `[[CONFIRM: catalogue page URL is correct]]`
+  `[[CONFIRM: add UTM tags, e.g. ?utm_source=hubspot&utm_medium=email&utm_campaign=20261222-hotline-tools]]`
 - No prices, discounts, lead times or delivery dates in the email or in follow-up replies without
   approval. Quotes go through the RFQ process.
+
+## Visuals
+- None required (plain-text style email). If a header image is added, use **Syselec's own photos only**.
+  Photo brief: a Syselec crew or engineer with insulated hot sticks or cover-up at a line or
+  substation site, PPE worn correctly, no third-party logos or customer branding visible. Photo must
+  be one Syselec took itself. No AI-generated product images.
 
 ## Footer
 ```
@@ -91,16 +102,17 @@ Reply UNSUBSCRIBE to stop.
 (Use HubSpot's unsubscribe link token as well when the email is built in HubSpot.)
 
 ## Send recommendation
+- **Not sendable until an opted-in list exists** (see Goal & audience). The dates below apply if a
+  list is ready in time; otherwise send on the first suitable Tuesday or Wednesday after it is built,
+  ideally before mid-March so it lands inside the financial-year purchase window.
 - **Primary:** Tuesday 29 December 2026, 11:00 IST. Utility offices work normally that week, and
   the late morning is after the daily O&M briefings.
 - **Fallback:** Wednesday 6 January 2027, 11:00 IST, if the approver prefers to send after the New
   Year.
-- **A/B test (subject line):** Subject 1 (names the partner and origin) against Subject 2 (range,
+- **A/B test (subject line):** Subject 1 (outcome: no shutdown) against Subject 2 (range,
   168 tools). Send to 20% of the segment, split 10%/10%. Pick the winner by click-through rate to
   the catalogue after 4 hours, then send it to the other 80%. If the segment has fewer than about
-  1,000 contacts, skip the split and send Subject 2 to everyone. **If partner status isn't
-  confirmed before sending, use Subject 2 or 3**, which still name the product without naming the
-  partner in the subject.
+  1,000 contacts, skip the split and send Subject 2 to everyone. Keep Subject 3 for a later resend.
 - Never schedule automatically. A human sends it after approval.
 
 ## Seasonal context
@@ -108,24 +120,28 @@ Reply UNSUBSCRIBE to stop.
   raise many purchases. Framing only, with no statistics claimed.
 
 ## Notes for the approver
-- Category list: the profile lists 13 categories (above, grouped). The email-marketer brief says
-  "14 categories", so the email deliberately gives no category count.
-  `[[CONFIRM: number of catalogue categories]]`
-- No Tecmarques logo, product photos or brochure text are used. `[[CONFIRM: logo/photo permission]]`
-  is needed before any visual is added.
+- Category count: the profile lists 13 categories, so the email now states "13 categories" and lists
+  all of them (grouped).
 - "Many items are designed as per IEC and ASTM codes" follows the profile wording. It doesn't claim
   this for every item.
+- Subject 1 says "without the shutdown" as a description of live-line working in general; the body
+  says "many jobs", not all, so no guaranteed outcome is claimed.
 
 ## CONFIRM items
-- `[[CONFIRM: partner status wording]]` (e.g. authorised or exclusive India partner, or simply "from Tecmarques (Brazil)")
-- `[[CONFIRM: signatory name | title]]`
-- `[[CONFIRM: HubSpot list name/ID of the opted-in utilities / line-maintenance segment]]`
 - `[[CONFIRM: target figures]]`
 - `[[CONFIRM: standard reply promise]]`
+- `[[CONFIRM: catalogue page URL is correct]]`
 - `[[CONFIRM: add UTM tags to the CTA link]]`
-- `[[CONFIRM: number of catalogue categories (13 in profile vs 14 in brief)]]`
-- `[[CONFIRM: logo/photo permission]]` (only if a visual is added)
 - `[[CONFIRM: personalisation token syntax for the greeting in the chosen email tool]]`
+
+## Revision history
+- **2026-12-22** (email-marketer): applied management's confidentiality decision: the hot-line tools
+  are presented simply as Syselec's offering; id and filename now `20261222-hotline-tools`; subject
+  line 1, title, UTM tag and notes rewritten; related status, attribution and photo-permission CONFIRM
+  items deleted. Signatory set to Hrushaabh Mishra, Director. HubSpot segment CONFIRM replaced with a
+  list-status note (no opted-in list yet; lists to come from lead-gen ads and consented website forms,
+  so the campaign is ready but on hold). Category count resolved to 13 from the profile. Added a
+  Syselec-own-photo brief. Status reset to PENDING.
 
 ## Approver notes
 

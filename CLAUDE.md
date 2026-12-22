@@ -29,25 +29,31 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 | # | Product line | Origin | Main audience |
 |---|---|---|---|
 | 1 | **FMEA Executive** software (+ the free FMEA Maturity Assessment, Hidden-Risk Review, FMEA training) | Syselec's own software | Quality, engineering, reliability and plant heads in manufacturing |
-| 2 | **OHE maintenance hot-line tools** (168-item catalogue) | **Tecmarques, Brazil** | Utility and discom line-maintenance teams, live-line contractors, safety officers |
-| 3 | **Training simulators** (Power System Training Simulator; IEC 61850 and AI training simulators) | **Terco, Sweden** | Engineering colleges, polytechnics, utility training centres |
+| 2 | **OHE maintenance hot-line tools** (168-item catalogue) | International partner (confidential) | Utility and discom line-maintenance teams, live-line contractors, safety officers |
+| 3 | **Power System Training Simulator** (+ Syselec's free IEC 61850 and AI training labs as entry points) | International partner (confidential) | Engineering colleges, polytechnics, utility training centres |
 
 - Every campaign and post must promote one of these three. Don't market test & measurement vans,
   condition monitoring, EPC, solar, SF6 or the other services. Agents still **reply** to inbox
   enquiries about any Syselec service as usual.
-- Name the partners as "from Tecmarques (Brazil)" and "from Terco (Sweden)". Don't claim
-  "exclusive", "authorised" or "official" partner status until it is confirmed in
-  `company/profile.md`; until then write `[[CONFIRM: partner status]]`.
-- Don't use partner logos or copy from partner brochures until permission is confirmed.
-- Never invent specifications, prices or delivery times for partner products.
+- **Partners are confidential.** The hot-line tools and the Power System Training Simulator come
+  from international partners whose agreements are still being finalised. **Never name, hint at,
+  or describe a partner** (no company names, countries, "international partner", "imported from",
+  "European" or "Latin American") in any draft, file, log, commit, social post or reply. Present the
+  products simply as Syselec's offering. If an email asks who makes them, mark it `Escalate`.
+- Don't write partner names anywhere in this repository; it is public on GitHub.
+- Visuals: **Syselec's own photos only.** Never use partner logos, partner photos, brochure text or AI-generated product images.
+- Never invent specifications, prices or delivery times.
+- Signatory for campaigns and replies: **Hrushaabh Mishra, Director**.
 
 ## Hard rules for every agent (never break these)
 
 1. **Never send, forward, publish or schedule anything.** Agents only create *drafts*.
    A human at Syselec reviews each draft and sends or publishes it.
    (`.claude/settings.json` also blocks the Gmail send, reply and forward tools.)
-2. **Check the mailbox first.** Before any Gmail work, confirm that the connected mailbox
-   is `md@syselec.net` (look at the `toRecipients` / `deliveredto` of recent inbox mail).
+2. **Check the mailbox first.** Several Gmail accounts are connected. Use only the Gmail tools
+   whose description says "Account address: md@syselec.net" (currently `mcp__Gmail_0ce60f5f__*`).
+   Never use the hm@syselec.net or personal Gmail tools. Before any Gmail work, confirm the address
+   in `toRecipients` / `deliveredto` of recent inbox mail is md@syselec.net.
    If it is any other address, **stop** and report:
    "Connected mailbox is not md@syselec.net — no action taken."
 3. **Never invent facts.** Prices, delivery dates, specifications, discounts, certifications,
@@ -59,9 +65,24 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
    or bank-detail changes, pricing negotiations above standard terms, complaints about
    safety or quality, HR matters, press enquiries, anything that looks like phishing.
 6. **Marketing scope:** only the three product lines above.
-7. **Marketing compliance:** marketing email only to contacts who have opted in; every
+7. **Marketing compliance:** bulk marketing email only to contacts who have opted in (see
+   "Building marketing lists" below); every
    campaign has an unsubscribe line and the company's postal address; no purchased lists.
 8. **Record everything** you do in `logs/YYYY-MM-DD.md` (time, agent, action, thread or file).
+
+## Building marketing lists
+
+Opted-in contact lists are built only from these sources:
+1. **Lead-generation ads** (LinkedIn Lead Gen Forms, Meta lead ads, Google Ads lead forms) with a
+   consent checkbox to receive Syselec emails. The marketing agents draft the ad copy, targeting and forms for approval.
+2. **Website forms**: the FMEA Maturity Assessment (it already has consent wording), the RFQ form and the simulator demo requests.
+3. **People who wrote to Syselec** and agreed to receive updates, plus existing customers who agree.
+
+**Internet research** is allowed for **target-account lists**: organisations (company or institution name,
+city, segment, public website, and job roles to target, e.g. "Head of Quality"). These lists are used for
+ad targeting and for **one-to-one** emails that a human writes or approves individually. Never scrape personal email
+addresses into bulk campaigns, and never buy lists. (India's Digital Personal Data Protection Act, 2023,
+requires consent for processing personal data; anti-spam rules apply abroad.)
 
 ## Gmail labels used
 

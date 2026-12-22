@@ -5,19 +5,17 @@
 > Agents may state only facts written here or in the email thread. Items marked
 > **TODO/CONFIRM** must become `[[CONFIRM: …]]` in drafts.
 
-## Marketing focus (set by management, 2026-12-21)
+## Marketing focus (set by management, 2026-12-22)
 Marketing promotes **only**:
-1. **FMEA Executive** software and related FMEA services (Syselec's own product)
-2. **OHE maintenance hot-line tools** from **Tecmarques, Brazil**
-3. **Training simulators** from **Terco, Sweden**
+1. **FMEA Executive** software and related FMEA services
+2. **OHE maintenance hot-line tools** (168-item catalogue)
+3. **Power System Training Simulator**, with the free IEC 61850 and AI training labs (Syselec's own web labs) as entry points
 
-Partner details to confirm before marketing relies on them:
-- Partner status for Tecmarques and Terco (e.g. authorised or exclusive India partner; since when?): TODO
-- Permission to use partner logos, product photos and brochure text: TODO
-- Partner websites for reference and links: TODO
-- Which simulators on the site come from Terco: the Power System Training Simulator? The IEC 61850 and
-  AI simulators look like Syselec's own free web labs. CONFIRM: TODO
-- Note: the website itself doesn't name Tecmarques or Terco. That information comes from management.
+The hot-line tools and the Power System Training Simulator come from international partners under
+agreements that are still being finalised. **They are confidential: never name or hint at them.**
+Present these products as Syselec's offering. Visuals: Syselec's own photos only.
+
+Signatory: **Hrushaabh Mishra, Director**, Syselec Technologies Pvt. Ltd.
 
 The other services below stay in this profile so that inbox replies are accurate, but they are **not**
 marketed.
@@ -38,7 +36,7 @@ marketed.
 - **CIN:** U31909MH1995PTC093419 · **GST:** 27AAACS8589F1ZW
 - **Certification:** "ISO 9001:2008 certified" (site wording). CONFIRM whether it is current,
   because ISO 9001:2008 has been superseded by ISO 9001:2015. Don't quote it in marketing until confirmed.
-- **Signatory for md@syselec.net replies:** TODO (name and title, e.g. "Managing Director")
+- **Signatory for md@syselec.net replies and campaigns:** Hrushaabh Mishra, Director
 
 ### History (the site is inconsistent, so CONFIRM before using any year in marketing)
 - Home page: "Since its inception in 1987…"
@@ -87,7 +85,8 @@ Applications: AIS, GIS, STATCOM, HVDC and SVC substations, and off-grid solar ba
 - "More than 85" jointing, outdoor and GIS termination jobs at 400/220/132/66/33/11 kV.
 - Reference projects: see `company/projects.md`.
 
-### OHE maintenance hot-line tools — from Tecmarques, Brazil (online catalogue, 168 products) — MARKETED
+### OHE maintenance hot-line tools (online catalogue, 168 products) — MARKETED
+Catalogue page (verified 2026-12-21): https://www.syselectechnologies.in/ohe-maintenance-hot-line-tools/
 Categories: Bare-hand equipment, compact networks, conductor support, de-energized network equipment,
 instruments and meters, insulated hand tools, insulated jumper tools, insulated scaffolds and ladders,
 insulating cover-up, load handling, temporary grounding and hot sticks, tool bags, warning spheres.
@@ -106,9 +105,9 @@ through "Request a Quote". **Agents never quote prices for these.**
   electronics, pharma and medical devices.
 - Also on the site: "FMEA Maturity Risk Assessment Guide" and "PD Risk Assessment Guide" (risk-analysis menu).
 
-### Training & education — MARKETED (simulators from Terco, Sweden)
+### Training & education — MARKETED
 - **Power System Training Simulator:** modular, mobile power-system lab with a SCADA module, for students and engineers.
-- **IEC 61850 Training Simulation:** a *free* virtual lab for diploma and engineering students; 64 experiments
+- **IEC 61850 Training Simulation** (https://www.syselectechnologies.in/iec-61850-training-simulation/, verified 2026-12-21): a *free* virtual lab for diploma and engineering students; 64 experiments
   (GOOSE, sampled values, SCL, time sync, testing, cybersecurity, DER integration, migration).
 - **AI Training Simulator:** a virtual lab for diploma students (all branches).
 
@@ -121,6 +120,7 @@ through "Request a Quote". **Agents never quote prices for these.**
 - Manufacturing quality teams (FMEA software); colleges and polytechnics (training simulators).
 
 ## How enquiries come in
+- The RFQ form lists **"Power System Training Simulator"** as a selectable solution, so it serves as the demo/quote link for simulators.
 - RFQ form: https://syselectechnologies.in/rfq.html. It collects company, contact, site and location,
   the solutions needed, scope, timeline (Immediate / 1 month / 1–3 months / 3+) and priority (Standard / Urgent / Critical outage).
 - A "Critical outage" or "Urgent" RFQ counts as **Urgent** in triage.

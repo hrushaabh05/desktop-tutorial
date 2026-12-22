@@ -39,14 +39,15 @@ https://syselectechnologies.in/FMEA-lead-management/
 
 ## Visual
 
-Image brief (no Canva design generated this week):
-- **Preferred:** a clean screenshot of FMEA Executive (Ver 10.6) showing a PFMEA worksheet with the
-  Action Priority column visible. Use dummy or generic data only (for example "Bracket welding"),
-  with no customer part numbers or names.
-- Crop to 1200 x 627 px (LinkedIn link-post ratio) or 1080 x 1080 px. Add a simple text overlay:
-  "Completed ≠ effective". Syselec logo bottom-right; tagline "Testing Redefined" optional.
-- **Alternative:** a real photo of a Syselec quality engineer at a whiteboard listing the three checks
-  above (with the person's consent).
+Image brief (Syselec's own material only; no Canva design or AI image generated this week):
+- **Preferred:** a Canva text/graphic layout with no product imagery: Syselec colours, headline
+  "Completed ≠ effective", the three checks above as short bullets, Syselec logo bottom-right,
+  tagline "Testing Redefined" optional. 1200 x 627 px (LinkedIn) or 1080 x 1080 px.
+- **Alternative 1:** a screen capture Syselec takes itself of its own FMEA Executive (Ver 10.6)
+  software, showing a PFMEA worksheet with the Action Priority column visible. Dummy or generic data
+  only (for example "Bracket welding"), with no customer part numbers or names.
+- **Alternative 2:** a photo Syselec takes of a member of its team at a whiteboard in the Thane
+  office listing the three checks. Identifiable people need their consent before publishing.
 
 ## Suggested publish time
 
@@ -61,6 +62,12 @@ Monday 28 December 2026, 10:00 IST (LinkedIn).
   - https://www.bioprocessonline.com/doc/is-it-time-to-say-goodbye-to-fmea-risk-priority-number-rpn-scores-0001
   - https://www.slideshare.net/RanjeetDongre1/scac2019fmeahandbooksgfinal13sept2019pdf
 - No statistics are used.
+
+## Revision history
+- **2026-12-22 (Kabir, social-media-manager):** Revised per management decisions of 2026-12-22.
+  Visual brief rewritten to Syselec's own material only (Canva text layout preferred; own software
+  screen capture or own team photo as alternatives, with consent for identifiable people). Post copy
+  unchanged. Status reset to PENDING.
 
 ## Approver notes
 

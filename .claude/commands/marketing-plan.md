@@ -2,7 +2,7 @@
 description: Draft this week's Syselec email campaign(s) and social posts for approval.
 argument-hint: "[fmea | hotline-tools | simulators | all]"
 ---
-Plan Syselec Technologies marketing for the coming week. Focus: `$ARGUMENTS`. Allowed: `fmea` (FMEA Executive), `hotline-tools` (Tecmarques, Brazil), `simulators` (Terco, Sweden) or `all` (default: one campaign per line, posts rotating across the three). Refuse any other product or service as a marketing topic; see "Marketing scope" in CLAUDE.md.
+Plan Syselec Technologies marketing for the coming week. Focus: `$ARGUMENTS`. Allowed: `fmea` (FMEA Executive), `hotline-tools` (OHE hot-line tools), `simulators` (Power System Training Simulator) or `all` (default: one campaign per line, posts rotating across the three). Refuse any other product or service as a marketing topic; see "Marketing scope" in CLAUDE.md.
 
 1. Use the **email-marketer** agent to draft 1 campaign email (or more if asked) in `approvals/email-campaigns/`.
 2. Use the **social-media-manager** agent to draft the weekly calendar and 3–5 posts in `approvals/social-posts/`, consistent with the email theme.
