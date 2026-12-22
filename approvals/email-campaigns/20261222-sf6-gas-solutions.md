@@ -17,10 +17,11 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 - **Segment:** opted-in contacts who own, maintain, build or commission SF6-insulated switchgear
   (GIS and SF6 circuit breakers): transmission and distribution utilities, generation companies,
   switchgear OEMs and substation EPC contractors, industrial plants with their own HV substations, and BARC.
-- **List status: being built** (tab "SF6" in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)"
+- **List status: ready (965 opted-in contacts: utilities 165, generation 160, OEM/EPC 160, industrial HV substations 40, BARC and other research/nuclear 440; 1 old-domain row on hold).** Tab "SF6" in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)"
   in hm@syselec.net's Drive). Consent confirmed by the Director on 22 Dec 2026. Before sending, remove every
   domain on the "Do-not-email domains" tab and any "Unsubscribed", "Bounced" or "Verify – old domain" rows.
-  The data dates from 2017–2024, so send a small first batch and remove bounces. Use a neutral greeting.
+  The data dates from 2017–2024, so send a small first batch and remove bounces (3 addresses look misspelt). Use a neutral greeting.
+  Overlaps other lists by design: all 158 hot-line contacts (their email goes 6 Jan) and the 419 BARC contacts (FMEA 7 Jan, simulator 4 Jan), so 19 Jan keeps at least 12 days between emails to the same people.
 - **Why now:** utilities and PSUs close their financial year on 31 March, so January–March is when test
   and maintenance equipment for the year is budgeted and bought. SF6 is a very potent greenhouse gas,
   so finding and stopping leaks matters for both reliability and the environment.
@@ -125,3 +126,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): SF6 leak repair (including under energised conditions) added at the Director's request.
 - **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.
 - **2026-12-22** (coordinator): SF6 leak repair removed from the email and HTML design at the Director's request.
+- **2026-12-22** (coordinator): SF6 list built (965 contacts, tab "SF6").
