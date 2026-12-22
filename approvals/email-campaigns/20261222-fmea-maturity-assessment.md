@@ -23,6 +23,12 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
   rate on the CTA link, then requests for the 60-Minute FMEA Hidden-Risk Review.
   `[[CONFIRM: target figures, e.g. CTR and number of completions]]`
 
+## Designed HTML email
+- **Use this for sending:** [html/fmea-maturity-assessment.html](html/fmea-maturity-assessment.html), preview: [html/previews/fmea-maturity-assessment.png](html/previews/fmea-maturity-assessment.png).
+  Syselec website colours (blue #178af0, navy #0d1272), Poppins font (Arial fallback), logo from the website,
+  clickable choices (each tracked with its own UTM tag) and a mobile layout. The plain-text version below stays as the text part.
+  In HubSpot, replace `{{unsubscribe_link}}` with HubSpot's unsubscribe token.
+
 ## Subject line options
 1. How mature is your FMEA? A free 10-minute check  (47 chars)
 2. Completed FMEA or effective FMEA?  (33 chars)
@@ -124,3 +130,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): list status updated: 151 opted-in contacts in tab "FMEA" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
 - **2026-12-22** (coordinator): BARC (419 contacts) added per Director; list now 570. BARC overlaps FMEA and Simulator, so keep the sends at least 3 days apart.
 - **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).
+- **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.

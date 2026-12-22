@@ -27,6 +27,12 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 - **Success metric:** RFQ submissions for SF6 solutions from this email (primary). Secondary: click-through rate.
   `[[CONFIRM: target figures]]`
 
+## Designed HTML email
+- **Use this for sending:** [html/sf6-gas-solutions.html](html/sf6-gas-solutions.html), preview: [html/previews/sf6-gas-solutions.png](html/previews/sf6-gas-solutions.png).
+  Syselec website colours (blue #178af0, navy #0d1272), Poppins font (Arial fallback), logo from the website,
+  clickable choices (each tracked with its own UTM tag) and a mobile layout. The plain-text version below stays as the text part.
+  In HubSpot, replace `{{unsubscribe_link}}` with HubSpot's unsubscribe token.
+
 ## Subject line options
 1. Find SF6 leaks before they trip your breaker  (45 chars)
 2. SF6 leaks, moisture and gas handling, sorted  (46 chars)
@@ -122,3 +128,4 @@ Reply UNSUBSCRIBE to stop.
 ## Revision log
 - **2026-12-22** (coordinator): drafted at the Director's request; SF6 gas solutions added as a fourth marketing line.
 - **2026-12-22** (coordinator): SF6 leak repair (including under energised conditions) added at the Director's request.
+- **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.

@@ -23,6 +23,12 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 - **Success metric:** Request-a-Quote submissions for hot-line tools from this email (primary).
   Secondary: click-through rate to the catalogue. `[[CONFIRM: target figures]]`
 
+## Designed HTML email
+- **Use this for sending:** [html/hotline-tools.html](html/hotline-tools.html), preview: [html/previews/hotline-tools.png](html/previews/hotline-tools.png).
+  Syselec website colours (blue #178af0, navy #0d1272), Poppins font (Arial fallback), logo from the website,
+  clickable choices (each tracked with its own UTM tag) and a mobile layout. The plain-text version below stays as the text part.
+  In HubSpot, replace `{{unsubscribe_link}}` with HubSpot's unsubscribe token.
+
 ## Subject line options
 1. Live-line maintenance without the shutdown  (42 chars)
 2. Live-line maintenance: 168 tools, one catalogue  (47 chars)
@@ -141,3 +147,4 @@ Reply UNSUBSCRIBE to stop.
 
 - **2026-12-22** (coordinator): list status updated: 158 opted-in contacts in tab "Hot-line tools" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
 - **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).
+- **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.

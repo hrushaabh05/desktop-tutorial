@@ -24,6 +24,12 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
   form (primary). Secondary: click-through rate, and visits to the free IEC 61850 lab.
   `[[CONFIRM: target figures]]`
 
+## Designed HTML email
+- **Use this for sending:** [html/training-simulator.html](html/training-simulator.html), preview: [html/previews/training-simulator.png](html/previews/training-simulator.png).
+  Syselec website colours (blue #178af0, navy #0d1272), Poppins font (Arial fallback), logo from the website,
+  clickable choices (each tracked with its own UTM tag) and a mobile layout. The plain-text version below stays as the text part.
+  In HubSpot, replace `{{unsubscribe_link}}` with HubSpot's unsubscribe token.
+
 ## Subject line options
 1. A hands-on power-system lab for your students  (45 chars)
 2. Power System Training Simulator: get a quote  (46 chars)
@@ -142,3 +148,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): BARC (419 contacts) added per Director; list now 430. BARC overlaps FMEA and Simulator, so keep the sends at least 3 days apart.
 - **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).
 - **2026-12-22** (coordinator): demo offer removed per Director (demos are not feasible); CTA is now a quote request only.
+- **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.
