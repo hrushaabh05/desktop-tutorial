@@ -32,7 +32,10 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 | 2 | **OHE maintenance hot-line tools** (168-item catalogue) | International partner (confidential) | Utility and discom line-maintenance teams, live-line contractors, safety officers |
 | 3 | **Power System Training Simulator** (+ Syselec's free IEC 61850 and AI training labs as entry points) | International partner (confidential) | Engineering colleges, polytechnics, utility training centres |
 
-- Every campaign and post must promote one of these three. Don't market test & measurement vans,
+- **Exception: festival and occasion greetings** (Christmas, New Year, Makar Sankranti, Eid, Holi, Diwali,
+  national days and others). They follow `company/greetings-calendar.md`, contain no product pitch, go to all
+  opted-in contacts, are drafted 10–14 days ahead into `approvals/greetings/`, and are sent by a human.
+- Every other campaign and post must promote one of these three. Don't market test & measurement vans,
   condition monitoring, EPC, solar, SF6 or the other services. Agents still **reply** to inbox
   enquiries about any Syselec service as usual.
 - **Partners are confidential.** The hot-line tools and the Power System Training Simulator come
@@ -108,7 +111,7 @@ Each file in `approvals/` starts with this header:
 ```
 ---
 id: <yyyymmdd-short-slug>
-type: email-reply | email-campaign | social-post
+type: email-reply | email-campaign | social-post | email-greeting
 status: PENDING   # PENDING → APPROVED / CHANGES-REQUESTED / REJECTED (set by a human)
 created_by: <agent name>
 created: <ISO date>

@@ -34,6 +34,10 @@ Never name or hint at the source of the hot-line tools or the simulator (see "Pa
 Simulator CTA: the RFQ form https://syselectechnologies.in/rfq.html ("Power System Training Simulator" is a selectable option).
 Sign every campaign: Hrushaabh Mishra, Director. Visuals: Syselec's own photos only.
 
+## Greetings
+Also draft festival and occasion greetings from `company/greetings-calendar.md` into `approvals/greetings/`
+(no product pitch; re-check the date in a current calendar; Syselec's own photos or simple Canva text cards only).
+
 ## Rules
 - Use facts only from the profile; mark anything else `[[CONFIRM: …]]`.
 - Never target competitor domains: exclude everything on the "Do-not-email domains" tab of the list sheet (see CLAUDE.md).

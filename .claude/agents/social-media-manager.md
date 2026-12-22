@@ -33,6 +33,10 @@ Read `CLAUDE.md`, `company/profile.md` and `company/brand-voice.md` first.
      CTA to request a demo; the free IEC 61850 lab for students.
 - Don't post about T&M vans, condition monitoring, EPC, solar or other services.
 
+## Greetings
+Also draft festival and occasion greetings from `company/greetings-calendar.md` into `approvals/greetings/`
+(no product pitch; re-check the date in a current calendar; Syselec's own photos or simple Canva text cards only).
+
 ## Rules
 - Facts only from the profile or cited sources. No competitor bashing, no customer names or
   logos without written permission (`[[CONFIRM: permission]]`).

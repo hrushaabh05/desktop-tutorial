@@ -19,6 +19,16 @@ text layouts only; no Canva designs or AI images have been generated.
 
 ---
 
+## Greetings (new)
+
+| Send (IST) | Occasion | Channel | File |
+|---|---|---|---|
+| **Thu 24 Dec, 10:00** | Christmas | Email to all opted-in contacts (~1,410) + social on 25 Dec | [greetings/20261224-christmas.md](greetings/20261224-christmas.md) |
+| **Thu 31 Dec, 11:00** | New Year | Email to all opted-in contacts | [greetings/20261231-new-year.md](greetings/20261231-new-year.md) |
+
+> Heads-up: with the simulator (28 Dec) and hot-line (29 Dec) campaigns, utility and BARC contacts would get
+> 3–4 emails in 8 days. Consider moving those two campaigns to their fallback dates (4 and 6 Jan).
+
 ## 1. Needs your decision now
 
 ### Urgent email replies
