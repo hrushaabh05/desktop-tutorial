@@ -82,9 +82,9 @@ Opted-in contact lists are built only from these sources:
 **Where lists live:** the private Google Sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in
 hm@syselec.net's Drive (tabs per campaign, plus "Do-not-email domains" and "Removed"). Never copy
 email addresses, names or phone numbers into this repository; refer to lists by tab name and count only.
-Never email a competitor's domain: also check new contacts against the "Do-not-email domains" tab, and
-add a domain there whenever a competitor is spotted (distributors or makers of T&M equipment,
-hot-line tools, training simulators or FMEA software).
+Never email a competitor's domain: check new contacts against the "Do-not-email domains" tab.
+**Only the Director adds competitor domains.** Agents may *suggest* a candidate in their report, but never
+block it themselves, and never re-suggest a domain listed under "Reviewed – NOT competitors" in that tab.
 
 **Internet research** is allowed for **target-account lists**: organisations (company or institution name,
 city, segment, public website, and job roles to target, e.g. "Head of Quality"). These lists are used for

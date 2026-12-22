@@ -59,7 +59,7 @@ Answering these once clears most of the open items. Write the answer in `company
 
 | # | Decision | Where it recurs | Count |
 |---|---|---|---|
-| 1 | ~~Opted-in lists~~: **done** (FMEA 570, Hot-line 158, Simulator 430; BARC in both FMEA and Simulator). Remaining: confirm the borderline competitor domains listed in the session summary, and import the tabs into HubSpot | All 3 campaigns | 3 files |
+| 1 | ~~Opted-in lists~~: **done** (FMEA 570, Hot-line 158, Simulator 430; BARC in both FMEA and Simulator). Remaining: import the tabs into HubSpot or create Gmail drafts (competitor review done: none blocked) | All 3 campaigns | 3 files |
 | 2 | **Target figures** (CTR, assessment completions, quote/demo requests) | All 3 campaigns | 3 files |
 | 3 | **UTM tagging convention** (`utm_source=hubspot&utm_medium=email&utm_campaign=<file id>`) | All 3 campaigns | 3 files |
 | 4 | **Personalisation token syntax** for the greeting in HubSpot | All 3 campaigns | 3 files |
