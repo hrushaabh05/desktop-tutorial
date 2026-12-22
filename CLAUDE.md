@@ -66,7 +66,8 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
    safety or quality, HR matters, press enquiries, anything that looks like phishing.
 6. **Marketing scope:** only the three product lines above.
 7. **Marketing compliance:** bulk marketing email only to contacts who have opted in (see
-   "Building marketing lists" below); every
+   "Building marketing lists" below); **never email competitor domains** (the "Do-not-email domains"
+   tab in the private list sheet in hm@syselec.net's Drive; remove them before every send); every
    campaign has an unsubscribe line and the company's postal address; no purchased lists.
 8. **Record everything** you do in `logs/YYYY-MM-DD.md` (time, agent, action, thread or file).
 
@@ -77,6 +78,13 @@ Opted-in contact lists are built only from these sources:
    consent checkbox to receive Syselec emails. The marketing agents draft the ad copy, targeting and forms for approval.
 2. **Website forms**: the FMEA Maturity Assessment (it already has consent wording), the RFQ form and the simulator demo requests.
 3. **People who wrote to Syselec** and agreed to receive updates, plus existing customers who agree.
+
+**Where lists live:** the private Google Sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in
+hm@syselec.net's Drive (tabs per campaign, plus "Do-not-email domains" and "Removed"). Never copy
+email addresses, names or phone numbers into this repository; refer to lists by tab name and count only.
+Never email a competitor's domain: also check new contacts against the "Do-not-email domains" tab, and
+add a domain there whenever a competitor is spotted (distributors or makers of T&M equipment,
+hot-line tools, training simulators or FMEA software).
 
 **Internet research** is allowed for **target-account lists**: organisations (company or institution name,
 city, segment, public website, and job roles to target, e.g. "Head of Quality"). These lists are used for

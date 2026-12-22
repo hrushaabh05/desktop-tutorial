@@ -6,11 +6,10 @@ No status was changed by this digest.
 > **Inbox: md@syselec.net is now connected; no inbox run yet.** There are no email-reply items, so
 > the draft check (SENT-OR-REMOVED) had nothing to check.
 >
-> **Campaigns can't be sent until an opted-in list exists (see Building marketing lists).** All three
-> campaigns are written and ready for review, but none of them can go out until an opted-in HubSpot
-> list exists for its audience. Lists come only from lead-generation ads with a consent checkbox,
-> website forms with consent (FMEA Maturity Assessment, RFQ form, simulator demo requests), and
-> people who wrote to Syselec and agreed to receive updates. No purchased or scraped lists.
+> **Opted-in lists are ready** (22 Dec 2026, consent confirmed by the Director): FMEA 151 · Hot-line tools 158 ·
+> Simulator 11 contacts, in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in hm@syselec.net's Drive.
+> Competitor domains are excluded ("Do-not-email domains" tab). The data dates from 2017–2024: send a small first batch
+> and remove bounces. Use a neutral greeting, because names in the source are unreliable.
 
 **Status count:** 9 PENDING (3 email campaigns, 1 social calendar, 5 social posts) · 0 CHANGES-REQUESTED
 · 0 APPROVED · 0 REJECTED · 0 ESCALATED.
@@ -30,8 +29,7 @@ None (no inbox run yet).
 
 ### Email campaigns (HubSpot, files only; no HubSpot draft created yet)
 
-In order of suggested send date. The dates apply only if an opted-in list is ready in time;
-otherwise each file gives a "first suitable weekday after the list is built" rule.
+In order of suggested send date.
 
 | Send (IST) | Channel | Product line | Summary | CONFIRMs | Risk notes | File |
 |---|---|---|---|---|---|---|
@@ -61,7 +59,7 @@ Answering these once clears most of the open items. Write the answer in `company
 
 | # | Decision | Where it recurs | Count |
 |---|---|---|---|
-| 1 | **Opted-in HubSpot lists** (blocker for sending): approve the plan to build them from lead-gen ads with a consent checkbox and consented website forms, then name the list for each audience (FMEA; utilities/line maintenance; education/training) | All 3 campaigns | 3 files |
+| 1 | ~~Opted-in lists~~: **done** (FMEA 151, Hot-line 158, Simulator 11). Remaining: confirm the borderline competitor domains listed in the session summary, and import the tabs into HubSpot | All 3 campaigns | 3 files |
 | 2 | **Target figures** (CTR, assessment completions, quote/demo requests) | All 3 campaigns | 3 files |
 | 3 | **UTM tagging convention** (`utm_source=hubspot&utm_medium=email&utm_campaign=<file id>`) | All 3 campaigns | 3 files |
 | 4 | **Personalisation token syntax** for the greeting in HubSpot | All 3 campaigns | 3 files |

@@ -36,6 +36,7 @@ Sign every campaign: Hrushaabh Mishra, Director. Visuals: Syselec's own photos o
 
 ## Rules
 - Use facts only from the profile; mark anything else `[[CONFIRM: …]]`.
+- Never target competitor domains: exclude everything on the "Do-not-email domains" tab of the list sheet (see CLAUDE.md).
 - Audience = opted-in contacts only (see "Building marketing lists" in CLAUDE.md). Never scrape personal addresses into
   campaigns or import purchased lists. You may draft lead-gen ad campaigns (copy, targeting, form fields with consent wording)
   and research **target-account lists** of organisations from public web sources, saved under `approvals/lists/` for approval.

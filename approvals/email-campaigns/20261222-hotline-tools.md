@@ -16,10 +16,7 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 - **Segment:** opted-in contacts only. These are line-maintenance engineers, O&M heads and safety
   officers at discoms and transmission utilities, and live-line maintenance contractors, who have
   agreed to receive Syselec emails.
-- **List status: no opted-in list exists yet.** Lists will be built only from lead-generation ads
-  (with a consent checkbox) and website forms with consent, such as the RFQ form, plus people who
-  wrote to Syselec and agreed to receive updates (see "Building marketing lists" in CLAUDE.md). This
-  campaign is ready, but it **cannot go out until an opted-in utilities / line-maintenance list exists**.
+- **List status: ready (158 opted-in contacts).** Tab "Hot-line tools" in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in hm@syselec.net's Drive. Transmission and distribution utilities (state transcos, discoms, POWERGRID, private utilities). 95 use free-mail addresses. Consent confirmed by the Director on 22 Dec 2026. Before sending, remove every domain on the "Do-not-email domains" tab and any "Unsubscribed" rows. The data dates from 2017–2024, so send a small first batch and remove bounces. Names in the source are unreliable, so use a neutral greeting ("Dear Sir/Madam" or "Hello") rather than a name token.
 - **Why now:** utilities and PSUs in India close their financial year on 31 March, so January to
   March is when many maintenance and safety-equipment purchases for the year are planned and
   raised. The start of the calendar year is also when O&M teams plan the year's maintenance work.
@@ -102,9 +99,7 @@ Reply UNSUBSCRIBE to stop.
 (Use HubSpot's unsubscribe link token as well when the email is built in HubSpot.)
 
 ## Send recommendation
-- **Not sendable until an opted-in list exists** (see Goal & audience). The dates below apply if a
-  list is ready in time; otherwise send on the first suitable Tuesday or Wednesday after it is built,
-  ideally before mid-March so it lands inside the financial-year purchase window.
+- **Sendable once approved**: the opted-in list exists (158 contacts; see Goal & audience). Dates below still apply; ideally send before mid-March so it lands inside the financial-year purchase window.
 - **Primary:** Tuesday 29 December 2026, 11:00 IST. Utility offices work normally that week, and
   the late morning is after the daily O&M briefings.
 - **Fallback:** Wednesday 6 January 2027, 11:00 IST, if the approver prefers to send after the New
@@ -145,3 +140,5 @@ Reply UNSUBSCRIBE to stop.
 
 ## Approver notes
 
+
+- **2026-12-22** (coordinator): list status updated: 158 opted-in contacts in tab "Hot-line tools" of the private list sheet; competitor-domain exclusion and neutral greeting noted.

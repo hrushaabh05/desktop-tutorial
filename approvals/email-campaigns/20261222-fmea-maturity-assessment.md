@@ -15,10 +15,7 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 - **Segment:** opted-in contacts only. These are heads of quality, engineering/R&D, reliability and
   plant leadership, and APQP/DFMEA/PFMEA team members in manufacturing (automotive, heavy engineering,
   electronics, pharma and medical devices, defence, power) who have agreed to receive Syselec emails.
-- **List status: no opted-in list exists yet.** Lists will be built only from lead-generation ads
-  (with a consent checkbox) and website forms with consent, such as the FMEA Maturity Assessment
-  itself, plus people who wrote to Syselec and agreed to receive updates (see "Building marketing
-  lists" in CLAUDE.md). This campaign is ready, but it **cannot go out until an opted-in FMEA list exists**.
+- **List status: ready (151 opted-in contacts).** Tab "FMEA" in the private sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in hm@syselec.net's Drive. Mostly manufacturing customers (cement, steel, chemicals, fertiliser, electrical manufacturers); assigned by industry, so check the list before sending. Consent confirmed by the Director on 22 Dec 2026. Before sending, remove every domain on the "Do-not-email domains" tab and any "Unsubscribed" rows. The data dates from 2017–2024, so send a small first batch and remove bounces. Names in the source are unreliable, so use a neutral greeting ("Dear Sir/Madam" or "Hello") rather than a name token.
 - **Why now:** quality teams set their plans and improvement goals for the new calendar year at the
   start of January. A short self-check fits that planning work and costs the reader nothing but
   about 10 minutes.
@@ -95,8 +92,7 @@ Reply UNSUBSCRIBE to stop.
 (Use HubSpot's unsubscribe link token as well when the email is built in HubSpot.)
 
 ## Send recommendation
-- **Not sendable until an opted-in FMEA list exists** (see Goal & audience). The dates below apply
-  if a list is ready in time; otherwise send on the first suitable Tuesday or Wednesday after the list is built.
+- **Sendable once approved**: the opted-in list exists (151 contacts; see Goal & audience). Dates below still apply.
 - **Primary:** Wednesday 30 December 2026, 10:30 IST. This is a working day before New Year's Eve,
   and the morning is when quality heads usually clear their inbox.
 - **Caveat:** some plants run year-end shutdowns or have reduced staff between Christmas and New
@@ -126,3 +122,5 @@ Reply UNSUBSCRIBE to stop.
 
 ## Approver notes
 
+
+- **2026-12-22** (coordinator): list status updated: 151 opted-in contacts in tab "FMEA" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
