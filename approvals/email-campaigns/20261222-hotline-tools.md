@@ -100,10 +100,8 @@ Reply UNSUBSCRIBE to stop.
 
 ## Send recommendation
 - **Sendable once approved**: the opted-in list exists (158 contacts; see Goal & audience). Dates below still apply; ideally send before mid-March so it lands inside the financial-year purchase window.
-- **Primary:** Tuesday 29 December 2026, 11:00 IST. Utility offices work normally that week, and
-  the late morning is after the daily O&M briefings.
-- **Fallback:** Wednesday 6 January 2027, 11:00 IST, if the approver prefers to send after the New
-  Year.
+- **Send: Wednesday 6 January 2027, 11:00 IST.** Moved from 29 Dec so it doesn't clash with the
+  Christmas (24 Dec) and New Year (31 Dec) greetings; it is 6 days after New Year and 8 days before Makar Sankranti (14 Jan).
 - **A/B test (subject line):** Subject 1 (outcome: no shutdown) against Subject 2 (range,
   168 tools). Send to 20% of the segment, split 10%/10%. Pick the winner by click-through rate to
   the catalogue after 4 hours, then send it to the other 80%. If the segment has fewer than about
@@ -142,3 +140,4 @@ Reply UNSUBSCRIBE to stop.
 
 
 - **2026-12-22** (coordinator): list status updated: 158 opted-in contacts in tab "Hot-line tools" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
+- **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).

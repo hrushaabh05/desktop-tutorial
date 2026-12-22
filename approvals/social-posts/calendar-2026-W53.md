@@ -21,11 +21,13 @@ and publishes each one. Nothing has been scheduled in HubSpot, Canva or on any n
 | 2 | Tue 29 Dec, 10:30 | LinkedIn | OHE hot-line tools | Tool of the week: all-angle grounding clamp (with large jaw) | Request a Quote enquiries from line-maintenance teams | `20261222-tool-of-week-grounding-clamp.md` |
 | 3 | Wed 30 Dec, 11:00 | LinkedIn | Power System Training Simulator | Customer value: hands-on power-system lab with SCADA module, plus the free IEC 61850 lab | Demo/quote requests via the RFQ form from colleges and training centres; IEC 61850 lab sign-ups | `20261222-power-system-lab.md` |
 | 4 | Thu 31 Dec, 12:30 (IG) / 13:00 (FB) | Instagram + Facebook adaptation | FMEA Executive | Product insight: RPN vs AIAG–VDA Action Priority, year-end tip | Engagement and assessment visits (link in bio) | `20261222-fmea-action-priority-ig.md` |
-| 5 | Fri 1 Jan (holiday), 11:00 | LinkedIn + Facebook adaptation | OHE hot-line tools | Light "New Year" post with adjustable insulator forks | Goodwill and brand recall; soft RFQ CTA | `20261222-new-year-insulator-forks.md` |
+| 5 | **Tue 5 Jan, 11:00** (moved from 1 Jan) | LinkedIn + Facebook adaptation | OHE hot-line tools | Adjustable insulator forks (New Year wording removed) | Request a Quote enquiries | `20261222-new-year-insulator-forks.md` |
 
 Rotation this week: FMEA Executive 2, OHE hot-line tools 2, Power System Training Simulator 1.
 
 ## Notes for the approver
+- **No clash with greetings.** 25 Dec and 1 Jan carry only the Christmas and New Year greeting posts
+  (`approvals/greetings/`). No product post is published on a greeting day.
 - **Holiday week.** Reach on 28–31 Dec and 1 Jan is usually lower. The 1 Jan post is kept short and
   seasonal. If you prefer, move posts 3 and 5 to Mon 4 / Tue 5 Jan 2027.
 - **Publishing on 31 Dec and 1 Jan** falls outside office hours or on a holiday. Please schedule

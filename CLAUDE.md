@@ -35,6 +35,8 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 - **Exception: festival and occasion greetings** (Christmas, New Year, Makar Sankranti, Eid, Holi, Diwali,
   national days and others). They follow `company/greetings-calendar.md`, contain no product pitch, go to all
   opted-in contacts, are drafted 10–14 days ahead into `approvals/greetings/`, and are sent by a human.
+- **Marketing never clashes with greetings:** no marketing email within 3 days before or after a greeting email,
+  and no product post on the same day as a greeting post. Check `company/greetings-calendar.md` before picking a send date.
 - Every other campaign and post must promote one of these three. Don't market test & measurement vans,
   condition monitoring, EPC, solar, SF6 or the other services. Agents still **reply** to inbox
   enquiries about any Syselec service as usual.

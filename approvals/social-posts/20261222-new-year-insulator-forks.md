@@ -8,7 +8,7 @@ channel: linkedin   # Facebook adaptation included below
 gmail_draft_id:
 ---
 
-Product line: OHE hot-line tools · Theme: event (New Year) + tool feature · Planned: Fri 1 Jan 2027 (holiday, lighter post)
+Product line: OHE hot-line tools · Theme: event (New Year) + tool feature · Planned: **Tue 5 Jan 2027** (moved from 1 Jan so it doesn't share the day with the New Year greeting; drop the "New Year" wording from the copy)
 
 ## Post copy
 
@@ -61,8 +61,7 @@ Image brief (Syselec's own photos only; no Canva design or AI image generated):
 
 ## Suggested publish time
 
-Friday 1 January 2027, 11:00 IST (LinkedIn and Facebook). 1 Jan is treated as a holiday, so please
-schedule manually in each network's own scheduler after approval. Option: move to Mon 4 Jan 2027.
+Tuesday 5 January 2027, 11:00 IST (LinkedIn and Facebook). Moved from 1 Jan, which now carries only the New Year greeting.
 
 ## Sources
 

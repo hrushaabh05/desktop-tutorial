@@ -99,11 +99,9 @@ Reply UNSUBSCRIBE to stop.
 
 ## Send recommendation
 - **Sendable once approved**: the opted-in list exists (430 contacts; see Goal & audience). Dates below still apply; ideally send before mid-March so it lands inside the budget window. BARC is also on the FMEA list; keep the two sends at least 3 days apart.
-- **Primary:** Monday 28 December 2026, 11:30 IST. Colleges and training centres generally work
-  that week, and Monday late morning is after the weekly department meetings. The calendar fits
-  well: three months before the 31 March year-end close.
-- **Caveat:** some colleges have a winter break in late December. If the approver expects that for
-  this segment, the fallback is **Monday 4 January 2027, 11:30 IST**.
+- **Send: Monday 4 January 2027, 11:30 IST.** Moved from 28 Dec so it doesn't clash with the
+  Christmas (24 Dec) and New Year (31 Dec) greetings, and avoids the late-December college break.
+  The FMEA email (which also reaches BARC) follows on Thu 7 Jan, 3 days later.
 - **A/B test (subject line):** Subject 1 (benefit-led) against Subject 3 (budget-timing question).
   Send to 20% of the segment, split 10%/10%. Pick the winner by click-through rate (RFQ link plus
   IEC 61850 link) after 4 hours, then send it to the other 80%. If the segment has fewer than about
@@ -142,3 +140,4 @@ Reply UNSUBSCRIBE to stop.
 
 - **2026-12-22** (coordinator): list status updated: 11 opted-in contacts in tab "Simulator" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
 - **2026-12-22** (coordinator): BARC (419 contacts) added per Director; list now 430. BARC overlaps FMEA and Simulator, so keep the sends at least 3 days apart.
+- **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).

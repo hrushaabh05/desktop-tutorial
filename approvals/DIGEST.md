@@ -24,10 +24,10 @@ text layouts only; no Canva designs or AI images have been generated.
 | Send (IST) | Occasion | Channel | File |
 |---|---|---|---|
 | **Thu 24 Dec, 10:00** | Christmas | Email to all opted-in contacts (~1,410) + social on 25 Dec | [greetings/20261224-christmas.md](greetings/20261224-christmas.md) |
-| **Thu 31 Dec, 11:00** | New Year | Email to all opted-in contacts | [greetings/20261231-new-year.md](greetings/20261231-new-year.md) |
+| **Thu 31 Dec, 11:00** | New Year | Email to all opted-in contacts + social on 1 Jan | [greetings/20261231-new-year.md](greetings/20261231-new-year.md) |
 
-> Heads-up: with the simulator (28 Dec) and hot-line (29 Dec) campaigns, utility and BARC contacts would get
-> 3–4 emails in 8 days. Consider moving those two campaigns to their fallback dates (4 and 6 Jan).
+> **No clashes:** marketing emails now go out Mon 4 Jan (simulator), Wed 6 Jan (hot-line) and Thu 7 Jan (FMEA),
+> at least 4 days after the New Year greeting and 7 days before Makar Sankranti (14 Jan). 25 Dec and 1 Jan are greeting-only on social.
 
 ## 1. Needs your decision now
 
@@ -43,9 +43,9 @@ In order of suggested send date.
 
 | Send (IST) | Channel | Product line | Summary | CONFIRMs | Risk notes | File |
 |---|---|---|---|---|---|---|
-| Mon 28 Dec, 11:30 (fallback Mon 4 Jan) | hubspot-email | Power System Training Simulator | Colleges, polytechnics and training centres: request a demo or quote on the RFQ form (select "Power System Training Simulator") before the 31 March budget close; free IEC 61850 virtual lab (64 experiments) as entry point | 4 | **On hold: no opted-in education/training list.** CTA now resolved (RFQ form). Colleges may be on winter break, so the fallback date may suit better. No specs beyond the profile; no prices or lead times. | [20261222-training-simulator.md](email-campaigns/20261222-training-simulator.md) |
-| Tue 29 Dec, 11:00 (fallback Wed 6 Jan) | hubspot-email | OHE hot-line tools | Utilities and live-line contractors: browse the 168-item, 13-category catalogue, then Request a Quote before FY close | 5 | **On hold: no opted-in utilities/line-maintenance list.** Subject 1 ("without the shutdown") describes live-line work in general; body says "many jobs", not all. "Designed as per IEC and ASTM codes" is claimed for many items, not every item. No prices or lead times. | [20261222-hotline-tools.md](email-campaigns/20261222-hotline-tools.md) |
-| **Tue 5 Jan, 10:30** (moved: BARC overlap with the 28 Dec simulator send) | hubspot-email | FMEA Executive | Quality and plant heads: take the free 25-point FMEA Maturity & Hidden-Risk Assessment (about 10 min), then book a 60-Minute Hidden-Risk Review | 3 | **On hold: no opted-in FMEA list.** Lowest-risk item. Year-end plant shutdowns may cut attendance, so the fallback date may suit better. | [20261222-fmea-maturity-assessment.md](email-campaigns/20261222-fmea-maturity-assessment.md) |
+| **Mon 4 Jan, 11:30** | hubspot-email | Power System Training Simulator | Colleges, polytechnics and training centres: request a demo or quote on the RFQ form (select "Power System Training Simulator") before the 31 March budget close; free IEC 61850 virtual lab (64 experiments) as entry point | 4 | **On hold: no opted-in education/training list.** CTA now resolved (RFQ form). Colleges may be on winter break, so the fallback date may suit better. No specs beyond the profile; no prices or lead times. | [20261222-training-simulator.md](email-campaigns/20261222-training-simulator.md) |
+| **Wed 6 Jan, 11:00** | hubspot-email | OHE hot-line tools | Utilities and live-line contractors: browse the 168-item, 13-category catalogue, then Request a Quote before FY close | 5 | **On hold: no opted-in utilities/line-maintenance list.** Subject 1 ("without the shutdown") describes live-line work in general; body says "many jobs", not all. "Designed as per IEC and ASTM codes" is claimed for many items, not every item. No prices or lead times. | [20261222-hotline-tools.md](email-campaigns/20261222-hotline-tools.md) |
+| **Thu 7 Jan, 10:30** | hubspot-email | FMEA Executive | Quality and plant heads: take the free 25-point FMEA Maturity & Hidden-Risk Assessment (about 10 min), then book a 60-Minute Hidden-Risk Review | 3 | **On hold: no opted-in FMEA list.** Lowest-risk item. Year-end plant shutdowns may cut attendance, so the fallback date may suit better. | [20261222-fmea-maturity-assessment.md](email-campaigns/20261222-fmea-maturity-assessment.md) |
 
 All three campaigns carry the postal address and an unsubscribe line in the footer (add HubSpot's
 unsubscribe token when building). Each plans a 10/10 subject A/B test judged on click-through, or a
@@ -60,7 +60,7 @@ single send if the segment has fewer than about 1,000 contacts.
 | Tue 29 Dec, 10:30 | LinkedIn | OHE hot-line tools | Tool of the week: all-angle grounding clamp, large jaw (Ø 6.5–73 mm), CTA RFQ | 2 (1 only for a later customer-site photo) | Needs a unit at Syselec to photograph, or use the Canva text layout instead. | [20261222-tool-of-week-grounding-clamp.md](social-posts/20261222-tool-of-week-grounding-clamp.md) |
 | Wed 30 Dec, 11:00 | LinkedIn | Power System Training Simulator | Hands-on simulator lab with SCADA module, plus the free IEC 61850 lab; CTA demo/quote via RFQ form | 2 (1 only if photographed at a college) | Needs a simulator set-up at Syselec to photograph, or the Canva layout. Consent for identifiable people. Could move to Tue 5 Jan when colleges are back. | [20261222-power-system-lab.md](social-posts/20261222-power-system-lab.md) |
 | Thu 31 Dec, 12:30 IG / 13:00 FB | Instagram + Facebook | FMEA Executive | Year-end tip: RPN vs AIAG–VDA Action Priority; CTA free assessment (link in bio on IG) | 1 | The Instagram bio link must point to the assessment page. Don't reproduce the AP table (copyright). Schedule by hand in Meta Business Suite. | [20261222-fmea-action-priority-ig.md](social-posts/20261222-fmea-action-priority-ig.md) |
-| Fri 1 Jan, 11:00 | LinkedIn + Facebook | OHE hot-line tools | New Year greeting featuring adjustable insulator forks; soft RFQ CTA | 1 | Product shot needs a unit at Syselec (team photo or Canva layout are alternatives). Holiday post, schedule by hand. Could move to Mon 4 Jan. | [20261222-new-year-insulator-forks.md](social-posts/20261222-new-year-insulator-forks.md) |
+| **Tue 5 Jan, 11:00** (moved off New Year's Day) | LinkedIn + Facebook | OHE hot-line tools | Adjustable insulator forks; soft RFQ CTA | 1 | Product shot needs a unit at Syselec (team photo or Canva layout are alternatives). Holiday post, schedule by hand. Could move to Mon 4 Jan. | [20261222-new-year-insulator-forks.md](social-posts/20261222-new-year-insulator-forks.md) |
 
 ### Confirm once, unblocks many
 

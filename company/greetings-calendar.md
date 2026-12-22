@@ -28,8 +28,9 @@ Eid depends on the moon sighting, so send Eid greetings on the day itself or the
 | Christmas / New Year 2027–28 | 25 Dec / 1 Jan | Fixed | 24 Dec / 31 Dec | Email + social |
 
 **Email frequency:** at most 6 greeting emails a year (Christmas, New Year, Sankranti, Eid al-Fitr, Holi, Diwali).
-The rest are social only, so contacts aren't over-mailed. Keep greetings at least 3 days away from a
-marketing campaign to the same people.
+The rest are social only, so contacts aren't over-mailed. **Marketing never clashes with greetings** (Director, 22 Dec 2026): no marketing email
+within 3 days before or after a greeting email, and no product post on a greeting post's day. Greeting dates take priority:
+if a clash appears, the marketing item moves.
 
 **Tone:** warm, brief, inclusive and respectful of every faith; no product mentions; no partner references;
 signed by Hrushaabh Mishra, Director. Visuals: Syselec's own photos or a simple Canva text/graphic design.

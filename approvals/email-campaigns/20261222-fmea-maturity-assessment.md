@@ -92,12 +92,10 @@ Reply UNSUBSCRIBE to stop.
 (Use HubSpot's unsubscribe link token as well when the email is built in HubSpot.)
 
 ## Send recommendation
-- **Sendable once approved**: the opted-in list exists (570 contacts; see Goal & audience). **BARC is also on the Simulator list, which goes out Mon 28 Dec, so send this on the fallback date, Tue 5 Jan 2027 (at least 3 days apart).**
-- **Primary:** Wednesday 30 December 2026, 10:30 IST. This is a working day before New Year's Eve,
-  and the morning is when quality heads usually clear their inbox.
-- **Caveat:** some plants run year-end shutdowns or have reduced staff between Christmas and New
-  Year. If the approver expects low attendance that week, the fallback is **Tuesday 5 January 2027,
-  10:30 IST**, when new-year planning has started.
+- **Sendable once approved**: the opted-in list exists (570 contacts; see Goal & audience).
+- **Send: Thursday 7 January 2027, 10:30 IST.** Chosen so marketing never clashes with greetings:
+  it is 7 days after the New Year greeting (31 Dec) and 7 days before the Makar Sankranti greeting (14 Jan),
+  and 3 days after the simulator email (4 Jan), which also reaches the BARC contacts. New-year planning has started by then.
 - **A/B test (subject line):** Subject 1 (a question with a clear benefit) against Subject 3 (a
   new-year framing). Send to 20% of the segment, split 10%/10%. Pick the winner by click-through
   rate on the assessment link (not open rate, because Apple Mail Privacy Protection inflates opens)
@@ -125,3 +123,4 @@ Reply UNSUBSCRIBE to stop.
 
 - **2026-12-22** (coordinator): list status updated: 151 opted-in contacts in tab "FMEA" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
 - **2026-12-22** (coordinator): BARC (419 contacts) added per Director; list now 570. BARC overlaps FMEA and Simulator, so keep the sends at least 3 days apart.
+- **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).
