@@ -30,7 +30,7 @@ Read `CLAUDE.md`, `company/profile.md` and `company/brand-voice.md` first.
   2. **OHE hot-line tools:** live-line safety, a "tool of the week" from the catalogue (use the real catalogue name and application only),
      maintaining lines without outages, CTA to Request a Quote.
   3. **Power System Training Simulator:** hands-on power-system labs, SCADA training, IEC 61850 for students,
-     CTA to request a demo; the free IEC 61850 lab for students.
+     CTA to Request a Quote (never offer a demo, not feasible); the free IEC 61850 lab for students.
 - Don't post about T&M vans, condition monitoring, EPC, solar or other services.
 
 ## Greetings

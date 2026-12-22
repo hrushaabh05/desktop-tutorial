@@ -47,6 +47,7 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
   products simply as Syselec's offering. If an email asks who makes them, mark it `Escalate`.
 - Don't write partner names anywhere in this repository; it is public on GitHub.
 - Visuals: **Syselec's own photos only.** Never use partner logos, partner photos, brochure text or AI-generated product images.
+- **Never offer simulator demos** (not feasible). The simulator CTA is a quote request via the RFQ form.
 - Never invent specifications, prices or delivery times.
 - Signatory for campaigns and replies: **Hrushaabh Mishra, Director**.
 
@@ -81,7 +82,7 @@ Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 Opted-in contact lists are built only from these sources:
 1. **Lead-generation ads** (LinkedIn Lead Gen Forms, Meta lead ads, Google Ads lead forms) with a
    consent checkbox to receive Syselec emails. The marketing agents draft the ad copy, targeting and forms for approval.
-2. **Website forms**: the FMEA Maturity Assessment (it already has consent wording), the RFQ form and the simulator demo requests.
+2. **Website forms**: the FMEA Maturity Assessment (it already has consent wording), the RFQ form (including simulator quote requests).
 3. **People who wrote to Syselec** and agreed to receive updates, plus existing customers who agree.
 
 **Where lists live:** the private Google Sheet "Syselec Marketing Lists – Opted-in (Dec 2026)" in

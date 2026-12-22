@@ -120,7 +120,7 @@ through "Request a Quote". **Agents never quote prices for these.**
 - Manufacturing quality teams (FMEA software); colleges and polytechnics (training simulators).
 
 ## How enquiries come in
-- The RFQ form lists **"Power System Training Simulator"** as a selectable solution, so it serves as the demo/quote link for simulators.
+- The RFQ form lists **"Power System Training Simulator"** as a selectable solution, so it serves as the quote link for simulators. **Simulator demos are not feasible: never offer one** (Director, 22 Dec 2026).
 - RFQ form: https://syselectechnologies.in/rfq.html. It collects company, contact, site and location,
   the solutions needed, scope, timeline (Immediate / 1 month / 1–3 months / 3+) and priority (Standard / Urgent / Critical outage).
 - A "Critical outage" or "Urgent" RFQ counts as **Urgent** in triage.

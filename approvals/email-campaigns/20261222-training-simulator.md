@@ -8,10 +8,10 @@ channel: hubspot-email
 gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 ---
 
-# Power System Training Simulator: request a demo or quote
+# Power System Training Simulator: request a quote
 
 ## Goal & audience
-- **Product line:** Syselec's Power System Training Simulator. One CTA: request a demo or quote via
+- **Product line:** Syselec's Power System Training Simulator. One CTA: request a quote via
   the RFQ form. Our free IEC 61850 virtual lab is mentioned as an entry point.
 - **Segment:** opted-in contacts only. These are HoDs and lab in-charges in the electrical
   departments of engineering colleges and polytechnics, principals and training heads, and utility
@@ -20,13 +20,13 @@ gmail_draft_id: none (files only; no Gmail or HubSpot draft created)
 - **Why now:** colleges, PSUs and government-funded institutions in India close their financial
   year on 31 March, so January to March is when lab-equipment budgets are often finalised and
   purchases raised. Mid-year is also when departments plan labs for the next academic year.
-- **Success metric:** demo or quote requests for the Power System Training Simulator via the RFQ
+- **Success metric:** quote requests for the Power System Training Simulator via the RFQ
   form (primary). Secondary: click-through rate, and visits to the free IEC 61850 lab.
   `[[CONFIRM: target figures]]`
 
 ## Subject line options
 1. A hands-on power-system lab for your students  (45 chars)
-2. Power System Training Simulator: book a demo  (44 chars)
+2. Power System Training Simulator: get a quote  (46 chars)
 3. Planning your lab budget before 31 March?  (41 chars)
 
 ## Preview text
@@ -50,10 +50,10 @@ engineers that hands-on experience:
 - Designed for both students and practising engineers
 
 If your department or training centre is finalising lab budgets before the
-financial year closes on 31 March, we can arrange a demo and send a quote
+financial year closes on 31 March, we can send you the details and a quote
 for your requirement.
 
-Request a demo or quote on our RFQ form, and select
+Request a quote on our RFQ form, and select
 "Power System Training Simulator" under the solutions you need:
 https://syselectechnologies.in/rfq.html
 
@@ -72,7 +72,7 @@ D-7/5, MIDC Wagle Estate, Thane West, Maharashtra 400604
 ```
 
 ## Call to action
-- **Primary button / link text:** Request a demo or quote
+- **Primary button / link text:** Request a quote
 - **Link target:** https://syselectechnologies.in/rfq.html. The RFQ form lists "Power System Training
   Simulator" as a selectable solution; the email tells readers to select it.
 - **Entry-point link (secondary, text link only):** our free IEC 61850 virtual lab,
@@ -83,7 +83,7 @@ D-7/5, MIDC Wagle Estate, Thane West, Maharashtra 400604
 ## Visuals
 - None required (plain-text style email). If a header image is added, use **Syselec's own photos only**.
   Photo brief: students or engineers working at the Power System Training Simulator (or on the
-  IEC 61850 virtual lab on a screen) at a Syselec demo or a college lab, photographed by Syselec,
+  IEC 61850 virtual lab on a screen) at Syselec's premises or a customer's college lab, photographed by Syselec,
   with consent from anyone identifiable and no third-party logos visible. No AI-generated product images.
 
 ## Footer
@@ -141,3 +141,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): list status updated: 11 opted-in contacts in tab "Simulator" of the private list sheet; competitor-domain exclusion and neutral greeting noted.
 - **2026-12-22** (coordinator): BARC (419 contacts) added per Director; list now 430. BARC overlaps FMEA and Simulator, so keep the sends at least 3 days apart.
 - **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).
+- **2026-12-22** (coordinator): demo offer removed per Director (demos are not feasible); CTA is now a quote request only.

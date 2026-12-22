@@ -20,7 +20,7 @@ Our Power System Training Simulator is a modular, mobile power-system lab with a
 
 For colleges starting with substation automation, we also offer a free IEC 61850 Training Simulation: a virtual lab for diploma and engineering students with 64 experiments, covering GOOSE, sampled values, SCL, time sync, testing, cybersecurity, DER integration and migration.
 
-Heads of department and training-centre managers: request a demo or quote for the Power System Training Simulator through our RFQ form (select "Power System Training Simulator"): https://syselectechnologies.in/rfq.html
+Heads of department and training-centre managers: request a quote for the Power System Training Simulator through our RFQ form (select "Power System Training Simulator"): https://syselectechnologies.in/rfq.html
 
 Students: try the free IEC 61850 lab at https://www.syselectechnologies.in/iec-61850-training-simulation/
 
@@ -32,14 +32,14 @@ Students: try the free IEC 61850 lab at https://www.syselectechnologies.in/iec-6
 
 ## Link
 
-Primary (demo/quote request, RFQ form; "Power System Training Simulator" is a selectable solution): https://syselectechnologies.in/rfq.html
+Primary (quote request, RFQ form; "Power System Training Simulator" is a selectable solution): https://syselectechnologies.in/rfq.html
 Secondary (free lab): https://www.syselectechnologies.in/iec-61850-training-simulation/
 
 ## Visual
 
 Image brief (Syselec's own photos only; no Canva design or AI image generated):
 - **Preferred:** a photo Syselec takes itself of the Power System Training Simulator lab set-up on
-  Syselec premises (Thane office or demo room), showing the panel and the SCADA screen. Hands on the
+  Syselec premises (Thane office), showing the panel and the SCADA screen. Hands on the
   panel rather than faces if consent is not available; identifiable people need their consent.
   `[[CONFIRM: a simulator set-up is available at Syselec to photograph]]`
 - **If photographed at a college:** the photo is still taken by Syselec, but needs the institute's

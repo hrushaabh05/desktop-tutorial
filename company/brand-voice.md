@@ -31,7 +31,7 @@ procurement teams, quality heads and academics, so write like a senior engineer 
 - One message and one call to action per email, about one of the three marketed product lines:
   - FMEA: the free FMEA Maturity Assessment, the FMEA Executive trial, or booking a 60-minute Hidden-Risk Review
   - Hot-line tools: the catalogue, then Request a Quote
-  - Power System Training Simulator: request a demo or quote via the RFQ form (https://syselectechnologies.in/rfq.html); the free IEC 61850 lab as a door-opener for colleges
+  - Power System Training Simulator: request a quote via the RFQ form (never offer demos) (https://syselectechnologies.in/rfq.html); the free IEC 61850 lab as a door-opener for colleges
 - Subject line ≤ 50 characters; preview text ≤ 90. Give 3 subject options.
 - Footer: registered address + "You're receiving this because you've been in touch with Syselec.
   Reply UNSUBSCRIBE to stop." (Add a proper unsubscribe link if the email tool provides one.)
