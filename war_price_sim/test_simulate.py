@@ -1,8 +1,9 @@
 """python3 -m unittest test_simulate"""
-import unittest
+import json, os, re, shutil, subprocess, unittest
 import numpy as np
 import simulate as s
 import simulate_cuba as cu
+import build_kids_page
 
 N, P = 20_000, s.load()
 med = lambda r, i, m="commodity": float(np.median(r[i][m]))
@@ -43,6 +44,26 @@ class Cuba(unittest.TestCase):
     def test_every_item_is_simulated(self):
         r = cu.run("open", "m12", 100, 1)
         self.assertEqual(set(r) - {"_D"}, {i[0] for i in cu.ITEMS})
+
+class KidsPage(unittest.TestCase):
+    html = open(os.path.join(s.HERE, "kids.html")).read()
+    def test_page_data_is_current(self):
+        raw = re.search(r"/\*DATA\*/(\{.*?\})/\*END\*/", self.html, re.S).group(1)
+        self.assertEqual(json.loads(raw), json.loads(json.dumps(build_kids_page.data())), "run build_kids_page.py")
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_browser_model_matches_python(self):
+        js = re.search(r'<script id="engine">(.*?)</script>', self.html, re.S).group(1) + """
+        const D=JSON.parse(require('fs').readFileSync(0,'utf8')),o={};
+        for(const s in D.scen)for(const h in D.hor){const c={};for(let i=0;i<20000;i++){const r=roll(D,700021+i,s,h);
+          for(const p in r)for(const m of['commodity','retail'])((c[m]??={})[p]??=[]).push(r[p][m])}
+          for(const m in c)for(const p in c[m]){const v=c[m][p].sort((a,b)=>a-b);o[[s,h,m,p]]=[.05,.5,.95].map(q=>v[Math.floor(q*v.length)])}}
+        console.log(JSON.stringify(o))"""
+        d = build_kids_page.data()
+        got = json.loads(subprocess.run(["node", "-e", js], input=json.dumps(d), capture_output=True, text=True, check=True).stdout)
+        for k, v in got.items():
+            sc, h, m, p = k.split(",")
+            for a, b, tol in zip(v, d["R"][sc][h][m][p], (.04, .04, .09)):
+                self.assertLess(abs((1 + a) / (1 + b) - 1), tol, k)
 
 if __name__ == "__main__":
     unittest.main()

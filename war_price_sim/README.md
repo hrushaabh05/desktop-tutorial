@@ -7,6 +7,7 @@ It is a hypothetical scenario tool, not a forecast.
 python3 simulate.py                      # 100,000 draws, about 4 seconds; needs only numpy
 python3 simulate.py --draws 20000 --seed 1
 python3 simulate_cuba.py                 # war on Cuba instead
+python3 build_kids_page.py               # refresh kids.html after changing inputs or results
 python3 -m unittest test_simulate
 ```
 
@@ -15,6 +16,8 @@ python3 -m unittest test_simulate
 | `build_inputs.py` | Every product assumption with its source. Edit here, then rerun it to rewrite `products.csv` |
 | `simulate.py` | The model. War scenarios and time horizons are at the top |
 | `simulate_cuba.py` | The Cuba model, with its inputs and sources at the top |
+| `kids.html` | Interactive explainer for 12-year-olds. Open it in a browser; it runs the same model live |
+| `build_kids_page.py` | Copies the inputs and saved results into `kids.html` |
 | `results/cuba_*.csv` | Cuba results, and how they change with the assumptions |
 | `results/summary.csv` | Medians, ranges and probabilities by scenario, horizon, product and price type |
 | `results/sensitivity.csv` | Median results when one assumption changes |
