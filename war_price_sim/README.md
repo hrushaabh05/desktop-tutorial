@@ -25,7 +25,8 @@ There is no probability attached to any of them.
 ## How far to trust it
 
 - **Trade shares** are graded in `products.csv`: A, US import shares from a named source; B, partly estimated; C, estimated.
-  They were read from search results, not the original datasets.
+  Mineral shares were checked against the USGS Mineral Commodity Summaries 2026. The rest were read from search
+  results and secondary reports, not the original datasets.
 - **Elasticities, stock buffers, rerouting and most pass-through rates are judgement.** Oil elasticities and coffee
   pass-through have published anchors. Halving all elasticities roughly triples the coffee result.
 - **Backtest:** the range covers the 2026 Hormuz oil shock. The 1990 Gulf War price rise sits at the model's

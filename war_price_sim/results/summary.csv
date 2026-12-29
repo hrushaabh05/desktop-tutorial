@@ -35,14 +35,14 @@ two,m3,copper,Refined copper,Electrical wire,Metals and minerals,A,commodity,0.0
 two,m3,copper,Refined copper,Electrical wire,Metals and minerals,A,retail,0.0133,0.0,0.0148,0.0283,0.0439,0.0673,0.1258,0.054,0.097,0.0046,0.0
 two,m3,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,commodity,0.0185,0.0,0.024,0.0423,0.0613,0.0871,0.1435,0.0697,0.1731,0.0036,0.0
 two,m3,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,retail,0.0185,0.0,0.0022,0.0041,0.0061,0.0091,0.0157,0.0072,0.0,0.0,0.0
-two,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.0289,0.0,0.0115,0.0245,0.0419,0.0717,0.1564,0.0579,0.139,0.0132,0.0001
-two,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.0289,0.0,0.0004,0.001,0.0017,0.0029,0.0066,0.0024,0.0,0.0,0.0
-two,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.0112,0.0,0.0051,0.0111,0.019,0.0325,0.0698,0.0259,0.0171,0.0004,0.0
-two,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.0112,0.0,0.0001,0.0003,0.0006,0.001,0.0022,0.0008,0.0,0.0,0.0
+two,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.029,0.0,0.0116,0.0246,0.042,0.072,0.157,0.0582,0.1401,0.0134,0.0001
+two,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.029,0.0,0.0004,0.001,0.0017,0.003,0.0067,0.0024,0.0,0.0,0.0
+two,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.0104,0.0,0.0046,0.0101,0.0175,0.03,0.0646,0.0239,0.0137,0.0003,0.0
+two,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.0104,0.0,0.0001,0.0003,0.0005,0.0009,0.0021,0.0007,0.0,0.0,0.0
 two,m3,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,commodity,0.0198,0.0,0.0107,0.0217,0.0359,0.0598,0.1246,0.048,0.0892,0.0051,0.0
 two,m3,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,retail,0.0198,0.0,0.0015,0.0032,0.0054,0.0092,0.02,0.0074,0.0001,0.0,0.0
-two,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.0161,0.0,0.025,0.0444,0.0646,0.0924,0.1542,0.074,0.2041,0.0061,0.0
-two,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.0161,0.0,0.0011,0.0021,0.0032,0.0048,0.0085,0.0038,0.0,0.0,0.0
+two,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.0163,0.0,0.0253,0.0448,0.0651,0.0931,0.1555,0.0747,0.2087,0.0064,0.0
+two,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.0163,0.0,0.0012,0.0022,0.0032,0.0048,0.0086,0.0039,0.0,0.0,0.0
 two,m3,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,commodity,0.0276,0.0,0.0145,0.0263,0.0407,0.0645,0.1288,0.0525,0.0984,0.0059,0.0
 two,m3,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,retail,0.0276,0.0,0.0016,0.0031,0.0049,0.008,0.0167,0.0065,0.0,0.0,0.0
 two,m3,pulp,Eucalyptus pulp,"Toilet paper, tissues",Other goods,B,commodity,0.0434,0.0,0.019,0.0342,0.0529,0.0835,0.1672,0.0681,0.1765,0.0148,0.0001
@@ -83,14 +83,14 @@ two,m12,copper,Refined copper,Electrical wire,Metals and minerals,A,commodity,0.
 two,m12,copper,Refined copper,Electrical wire,Metals and minerals,A,retail,0.0131,0.0,0.0077,0.014,0.0213,0.0325,0.061,0.0262,0.0088,0.0001,0.0
 two,m12,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,commodity,0.0165,0.0,0.01,0.0167,0.0237,0.0332,0.0548,0.0269,0.0032,0.0,0.0
 two,m12,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,retail,0.0165,0.0,0.001,0.0018,0.0027,0.004,0.0069,0.0032,0.0,0.0,0.0
-two,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.0277,0.0,0.0064,0.0128,0.0212,0.0351,0.0733,0.0282,0.0208,0.0006,0.0
-two,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.0277,0.0,0.0003,0.0006,0.001,0.0017,0.0036,0.0013,0.0,0.0,0.0
-two,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.0115,0.0,0.003,0.0062,0.0103,0.0172,0.0358,0.0138,0.0012,0.0,0.0
-two,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.0115,0.0,0.0001,0.0002,0.0004,0.0006,0.0013,0.0005,0.0,0.0,0.0
+two,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.0279,0.0,0.0064,0.0129,0.0213,0.0354,0.0739,0.0284,0.0213,0.0006,0.0
+two,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.0279,0.0,0.0003,0.0006,0.001,0.0017,0.0036,0.0013,0.0,0.0,0.0
+two,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.0102,0.0,0.0027,0.0055,0.0092,0.0153,0.0317,0.0122,0.0006,0.0,0.0
+two,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.0102,0.0,0.0001,0.0002,0.0003,0.0005,0.0012,0.0004,0.0,0.0,0.0
 two,m12,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,commodity,0.0176,0.0,0.0056,0.0107,0.0171,0.0278,0.0561,0.0223,0.0072,0.0001,0.0
 two,m12,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,retail,0.0176,0.0,0.0009,0.0018,0.003,0.0049,0.0104,0.004,0.0,0.0,0.0
-two,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.0135,0.0,0.0097,0.0166,0.0238,0.0337,0.0561,0.0272,0.0042,0.0,0.0
-two,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.0135,0.0,0.0005,0.0009,0.0014,0.002,0.0036,0.0016,0.0,0.0,0.0
+two,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.0137,0.0,0.0098,0.0168,0.0241,0.0341,0.057,0.0276,0.0045,0.0,0.0
+two,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.0137,0.0,0.0005,0.0009,0.0014,0.002,0.0036,0.0016,0.0,0.0,0.0
 two,m12,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,commodity,0.0208,0.0,0.0084,0.0144,0.0211,0.0313,0.0565,0.0254,0.0055,0.0,0.0
 two,m12,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,retail,0.0208,0.0,0.0011,0.0019,0.0029,0.0045,0.0085,0.0036,0.0,0.0,0.0
 two,m12,pulp,Eucalyptus pulp,"Toilet paper, tissues",Other goods,B,commodity,0.034,0.0,0.0106,0.0181,0.0266,0.0396,0.0724,0.0322,0.0162,0.0002,0.0
@@ -131,14 +131,14 @@ andean,m3,copper,Refined copper,Electrical wire,Metals and minerals,A,commodity,
 andean,m3,copper,Refined copper,Electrical wire,Metals and minerals,A,retail,0.0439,0.0,0.0495,0.086,0.1278,0.1906,0.3509,0.1556,0.6615,0.1324,0.001
 andean,m3,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,commodity,0.036,0.0,0.0449,0.0783,0.1133,0.1612,0.2666,0.129,0.5911,0.0625,0.0
 andean,m3,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,retail,0.036,0.0,0.0041,0.0075,0.0113,0.0167,0.0291,0.0133,0.0001,0.0,0.0
-andean,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.0566,0.0,0.0236,0.0499,0.0846,0.1433,0.3082,0.1156,0.4143,0.0839,0.0012
-andean,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.0566,0.0,0.0009,0.0019,0.0034,0.0059,0.0131,0.0048,0.0,0.0,0.0
-andean,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.0232,0.0,0.0115,0.0239,0.0399,0.0661,0.1351,0.0523,0.1086,0.0062,0.0
-andean,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.0232,0.0,0.0003,0.0007,0.0012,0.002,0.0043,0.0016,0.0,0.0,0.0
+andean,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.0569,0.0,0.0237,0.0501,0.085,0.144,0.31,0.1161,0.4165,0.085,0.0012
+andean,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.0569,0.0,0.0009,0.0019,0.0034,0.0059,0.0132,0.0048,0.0,0.0,0.0
+andean,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.0204,0.0,0.0094,0.0204,0.0346,0.0579,0.1191,0.0456,0.0792,0.0037,0.0
+andean,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.0204,0.0,0.0003,0.0006,0.001,0.0018,0.0038,0.0014,0.0,0.0,0.0
 andean,m3,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,commodity,0.0389,0.0,0.0217,0.044,0.072,0.1184,0.2418,0.0948,0.3294,0.0458,0.0003
 andean,m3,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,retail,0.0389,0.0,0.003,0.0064,0.0108,0.0183,0.0388,0.0147,0.0022,0.0,0.0
-andean,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.1492,0.0,0.2279,0.3553,0.4925,0.6953,1.2107,0.5797,0.9998,0.9251,0.0929
-andean,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.1492,0.0,0.0103,0.0171,0.0247,0.0363,0.0664,0.0299,0.0125,0.0003,0.0
+andean,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.1496,0.0,0.2287,0.3563,0.4944,0.6978,1.2152,0.582,0.9998,0.9258,0.0942
+andean,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.1496,0.0,0.0103,0.0172,0.0248,0.0364,0.0667,0.03,0.0127,0.0003,0.0
 andean,m3,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,commodity,0.0541,0.0,0.029,0.0527,0.0816,0.1279,0.2489,0.1033,0.3782,0.0493,0.0002
 andean,m3,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,retail,0.0541,0.0,0.0032,0.0061,0.0098,0.0158,0.0323,0.0128,0.0008,0.0,0.0
 andean,m3,pulp,Eucalyptus pulp,"Toilet paper, tissues",Other goods,B,commodity,0.0847,0.0,0.0382,0.0694,0.1073,0.169,0.337,0.1377,0.5426,0.1087,0.0011
@@ -179,14 +179,14 @@ andean,m12,copper,Refined copper,Electrical wire,Metals and minerals,A,commodity
 andean,m12,copper,Refined copper,Electrical wire,Metals and minerals,A,retail,0.0468,0.0,0.0274,0.0467,0.0685,0.1013,0.1826,0.0821,0.257,0.0161,0.0
 andean,m12,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,commodity,0.0321,0.0,0.0189,0.0313,0.0442,0.0618,0.1007,0.05,0.0516,0.0004,0.0
 andean,m12,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,retail,0.0321,0.0,0.002,0.0035,0.0051,0.0074,0.0127,0.0059,0.0,0.0,0.0
-andean,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.0546,0.0,0.013,0.0261,0.0427,0.0699,0.1423,0.0559,0.1226,0.0084,0.0
-andean,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.0546,0.0,0.0006,0.0012,0.002,0.0033,0.007,0.0027,0.0,0.0,0.0
-andean,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.0246,0.0,0.007,0.0139,0.0225,0.0362,0.072,0.0288,0.0175,0.0003,0.0
-andean,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.0246,0.0,0.0002,0.0005,0.0008,0.0013,0.0027,0.001,0.0,0.0,0.0
+andean,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.055,0.0,0.0131,0.0263,0.043,0.0704,0.1435,0.0564,0.1249,0.0087,0.0
+andean,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.055,0.0,0.0006,0.0012,0.002,0.0033,0.0071,0.0027,0.0,0.0,0.0
+andean,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.0201,0.0,0.0055,0.0111,0.0182,0.0296,0.0592,0.0235,0.0086,0.0001,0.0
+andean,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.0201,0.0,0.0002,0.0004,0.0006,0.0011,0.0022,0.0008,0.0,0.0,0.0
 andean,m12,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,commodity,0.0346,0.0,0.0113,0.0217,0.0344,0.0549,0.108,0.044,0.0627,0.0023,0.0
 andean,m12,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,retail,0.0346,0.0,0.0018,0.0036,0.0059,0.0098,0.0201,0.0078,0.0001,0.0,0.0
-andean,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.1292,0.0,0.0895,0.1351,0.181,0.2454,0.3899,0.203,0.9157,0.237,0.0003
-andean,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.1292,0.0,0.0046,0.0074,0.0104,0.0148,0.0249,0.0121,0.0001,0.0,0.0
+andean,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.1297,0.0,0.0898,0.1356,0.1816,0.2466,0.3925,0.2041,0.9173,0.2403,0.0003
+andean,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.1297,0.0,0.0046,0.0075,0.0105,0.0148,0.0251,0.0121,0.0001,0.0,0.0
 andean,m12,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,commodity,0.0408,0.0,0.017,0.0291,0.0426,0.0623,0.109,0.0502,0.0672,0.0012,0.0
 andean,m12,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,retail,0.0408,0.0,0.0022,0.0039,0.0059,0.0089,0.0164,0.0072,0.0,0.0,0.0
 andean,m12,pulp,Eucalyptus pulp,"Toilet paper, tissues",Other goods,B,commodity,0.0668,0.0,0.0214,0.0368,0.0538,0.0796,0.1427,0.0644,0.1452,0.0053,0.0
@@ -227,14 +227,14 @@ continent,m3,copper,Refined copper,Electrical wire,Metals and minerals,A,commodi
 continent,m3,copper,Refined copper,Electrical wire,Metals and minerals,A,retail,0.149,0.001,0.1932,0.3338,0.5004,0.7694,1.552,0.6426,0.9977,0.8817,0.1447
 continent,m3,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,commodity,0.2012,0.0,0.246,0.3839,0.5297,0.743,1.2738,0.6184,0.9999,0.946,0.11
 continent,m3,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,retail,0.2012,0.0,0.0222,0.0369,0.0533,0.0776,0.1396,0.0638,0.1344,0.0061,0.0
-continent,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.329,0.0014,0.292,0.5025,0.7531,1.1701,2.4089,0.9856,0.9999,0.973,0.3307
-continent,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.329,0.0014,0.0107,0.0194,0.0303,0.0486,0.1028,0.0407,0.0537,0.0049,0.0
-continent,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.1274,0.0,0.1172,0.1905,0.2691,0.3847,0.6676,0.3158,0.9753,0.5568,0.0106
-continent,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.1274,0.0,0.0032,0.0055,0.0081,0.012,0.0218,0.0098,0.0001,0.0,0.0
+continent,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.3304,0.0014,0.2937,0.5058,0.7588,1.1804,2.4376,0.9944,0.9999,0.9736,0.3351
+continent,m3,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.3304,0.0014,0.0107,0.0196,0.0305,0.0491,0.1038,0.041,0.0553,0.0051,0.0
+continent,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.1183,0.0,0.1085,0.1747,0.2449,0.3473,0.5909,0.2847,0.9651,0.4836,0.0057
+continent,m3,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.1183,0.0,0.003,0.005,0.0074,0.0109,0.0194,0.0088,0.0,0.0,0.0
 continent,m3,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,commodity,0.2263,0.0002,0.2214,0.3699,0.5366,0.7977,1.4812,0.6598,0.9993,0.9216,0.1492
 continent,m3,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,retail,0.2263,0.0002,0.0303,0.0535,0.0807,0.1242,0.2409,0.102,0.3683,0.045,0.0005
-continent,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.1744,0.0001,0.2888,0.4522,0.6284,0.8894,1.5638,0.7427,1.0,0.9753,0.186
-continent,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.1744,0.0001,0.013,0.0218,0.0315,0.0463,0.0856,0.0383,0.0306,0.0012,0.0
+continent,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.1769,0.0001,0.2927,0.4596,0.6391,0.9058,1.5979,0.7568,1.0,0.9769,0.1952
+continent,m3,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.1769,0.0001,0.0132,0.0221,0.0321,0.0472,0.0873,0.0391,0.033,0.0013,0.0
 continent,m3,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,commodity,0.3119,0.0001,0.2476,0.3954,0.5551,0.8049,1.4624,0.6714,0.9999,0.948,0.1486
 continent,m3,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,retail,0.3119,0.0001,0.0269,0.0457,0.0672,0.1008,0.1923,0.0833,0.2537,0.0225,0.0001
 continent,m3,pulp,Eucalyptus pulp,"Toilet paper, tissues",Other goods,B,commodity,0.4856,0.0022,0.3601,0.6047,0.8955,1.3725,2.8165,1.1597,1.0,0.9909,0.428
@@ -275,14 +275,14 @@ continent,m12,copper,Refined copper,Electrical wire,Metals and minerals,A,commod
 continent,m12,copper,Refined copper,Electrical wire,Metals and minerals,A,retail,0.1532,0.0,0.1027,0.1687,0.2419,0.3507,0.6176,0.2863,0.955,0.4752,0.0079
 continent,m12,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,commodity,0.1879,0.0,0.1037,0.155,0.2065,0.2775,0.4361,0.2304,0.9583,0.3301,0.0007
 continent,m12,lithium,Lithium carbonate,EV batteries,Metals and minerals,A,retail,0.1879,0.0,0.0107,0.0171,0.0239,0.0334,0.0556,0.0273,0.0036,0.0,0.0
-continent,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.3282,0.0,0.1376,0.229,0.3323,0.4905,0.9061,0.4048,0.988,0.6958,0.0364
-continent,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.3282,0.0,0.0058,0.0101,0.0153,0.0235,0.0448,0.0192,0.0036,0.0001,0.0
-continent,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.1344,0.0,0.0604,0.0982,0.1392,0.1987,0.3419,0.1623,0.7383,0.1371,0.0003
-continent,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.1344,0.0,0.0019,0.0033,0.0048,0.0071,0.0128,0.0058,0.0,0.0,0.0
+continent,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,commodity,0.3305,0.0,0.1385,0.231,0.3357,0.4962,0.921,0.4099,0.9883,0.7015,0.0385
+continent,m12,niobium,Ferroniobium,High-strength steel,Metals and minerals,A,retail,0.3305,0.0,0.0058,0.0102,0.0155,0.0238,0.0455,0.0194,0.0039,0.0001,0.0
+continent,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,commodity,0.1201,0.0,0.0546,0.0872,0.1216,0.1709,0.2841,0.1396,0.6544,0.08,0.0001
+continent,m12,rhenium,Rhenium,Jet engine parts,Metals and minerals,A,retail,0.1201,0.0,0.0017,0.0029,0.0042,0.0061,0.0108,0.005,0.0,0.0,0.0
 continent,m12,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,commodity,0.207,0.0,0.0949,0.1565,0.2233,0.3253,0.5733,0.2659,0.9388,0.4181,0.0059
 continent,m12,iodine,Iodine,"Contrast agents, disinfectants",Metals and minerals,A,retail,0.207,0.0,0.0149,0.026,0.0385,0.0583,0.1073,0.0473,0.063,0.0021,0.0
-continent,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.1533,0.0,0.113,0.169,0.2252,0.3037,0.4801,0.2521,0.9741,0.4065,0.0013
-continent,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.1533,0.0,0.0058,0.0093,0.013,0.0183,0.0307,0.015,0.0001,0.0,0.0
+continent,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,commodity,0.1562,0.0,0.115,0.1724,0.2301,0.3108,0.4928,0.258,0.9766,0.4258,0.0016
+continent,m12,tin,Refined tin,"Solder, canned food",Metals and minerals,A,retail,0.1562,0.0,0.0059,0.0095,0.0133,0.0187,0.0315,0.0153,0.0002,0.0,0.0
 continent,m12,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,commodity,0.2459,0.0,0.1042,0.1563,0.2084,0.2807,0.4431,0.2327,0.9589,0.339,0.0006
 continent,m12,pigiron,Merchant pig iron,Steel products,Metals and minerals,A,retail,0.2459,0.0,0.0128,0.0206,0.0289,0.0407,0.0682,0.0332,0.0095,0.0,0.0
 continent,m12,pulp,Eucalyptus pulp,"Toilet paper, tissues",Other goods,B,commodity,0.3989,0.0,0.1427,0.223,0.3074,0.4309,0.7288,0.3555,0.9921,0.666,0.0142

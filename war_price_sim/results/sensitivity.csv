@@ -17,10 +17,10 @@ Base case,shrimp,0.2059,0.1133
 Base case,crude,0.1797,0.0897
 Base case,copper,0.83,0.5004
 Base case,lithium,0.5297,0.0533
-Base case,niobium,0.7531,0.0303
-Base case,rhenium,0.2691,0.0081
+Base case,niobium,0.7588,0.0305
+Base case,rhenium,0.2449,0.0074
 Base case,iodine,0.5366,0.0807
-Base case,tin,0.6284,0.0315
+Base case,tin,0.6391,0.0321
 Base case,pigiron,0.5551,0.0672
 Base case,pulp,0.8955,0.135
 Elasticities halved,coffee,4.4311,1.3427
@@ -41,10 +41,10 @@ Elasticities halved,shrimp,0.4164,0.2294
 Elasticities halved,crude,0.2898,0.1451
 Elasticities halved,copper,2.0303,1.2267
 Elasticities halved,lithium,1.1292,0.1139
-Elasticities halved,niobium,2.0413,0.0821
-Elasticities halved,rhenium,0.602,0.0182
+Elasticities halved,niobium,2.0607,0.0829
+Elasticities halved,rhenium,0.5418,0.0163
 Elasticities halved,iodine,1.3367,0.2014
-Elasticities halved,tin,1.4128,0.0712
+Elasticities halved,tin,1.4454,0.0728
 Elasticities halved,pigiron,1.3186,0.1602
 Elasticities halved,pulp,2.4472,0.3697
 Elasticities doubled,coffee,0.6567,0.1984
@@ -65,10 +65,10 @@ Elasticities doubled,shrimp,0.1127,0.062
 Elasticities doubled,crude,0.125,0.0623
 Elasticities doubled,copper,0.4215,0.253
 Elasticities doubled,lithium,0.2944,0.0295
-Elasticities doubled,niobium,0.3312,0.0133
-Elasticities doubled,rhenium,0.1295,0.0039
+Elasticities doubled,niobium,0.3332,0.0134
+Elasticities doubled,rhenium,0.1187,0.0036
 Elasticities doubled,iodine,0.2462,0.037
-Elasticities doubled,tin,0.3353,0.0168
+Elasticities doubled,tin,0.3396,0.017
 Elasticities doubled,pigiron,0.2738,0.0331
 Elasticities doubled,pulp,0.4059,0.0611
 Rerouting much easier,coffee,0.8342,0.252
@@ -89,10 +89,10 @@ Rerouting much easier,shrimp,0.15,0.0825
 Rerouting much easier,crude,0.1533,0.0763
 Rerouting much easier,copper,0.5349,0.3228
 Rerouting much easier,lithium,0.3396,0.034
-Rerouting much easier,niobium,0.4846,0.0194
-Rerouting much easier,rhenium,0.2186,0.0066
+Rerouting much easier,niobium,0.4914,0.0197
+Rerouting much easier,rhenium,0.1808,0.0054
 Rerouting much easier,iodine,0.3956,0.0595
-Rerouting much easier,tin,0.3803,0.0191
+Rerouting much easier,tin,0.3913,0.0196
 Rerouting much easier,pigiron,0.2974,0.0359
 Rerouting much easier,pulp,0.4791,0.0722
 Leaky embargo (60%),coffee,1.0081,0.3046
@@ -113,10 +113,10 @@ Leaky embargo (60%),shrimp,0.1616,0.0886
 Leaky embargo (60%),crude,0.1602,0.0797
 Leaky embargo (60%),copper,0.6178,0.3719
 Leaky embargo (60%),lithium,0.4071,0.0408
-Leaky embargo (60%),niobium,0.5228,0.0209
-Leaky embargo (60%),rhenium,0.206,0.0062
+Leaky embargo (60%),niobium,0.5271,0.0211
+Leaky embargo (60%),rhenium,0.1847,0.0055
 Leaky embargo (60%),iodine,0.4011,0.0602
-Leaky embargo (60%),tin,0.4715,0.0236
+Leaky embargo (60%),tin,0.4803,0.0241
 Leaky embargo (60%),pigiron,0.388,0.0466
 Leaky embargo (60%),pulp,0.5853,0.0882
 Heavy export damage (50%),coffee,1.8732,0.5673
@@ -137,10 +137,10 @@ Heavy export damage (50%),shrimp,0.2524,0.1391
 Heavy export damage (50%),crude,0.2883,0.1445
 Heavy export damage (50%),copper,1.0818,0.6527
 Heavy export damage (50%),lithium,0.6261,0.063
-Heavy export damage (50%),niobium,1.0201,0.041
-Heavy export damage (50%),rhenium,0.3601,0.0108
+Heavy export damage (50%),niobium,1.0332,0.0415
+Heavy export damage (50%),rhenium,0.312,0.0094
 Heavy export damage (50%),iodine,0.7451,0.1122
-Heavy export damage (50%),tin,0.7585,0.0381
+Heavy export damage (50%),tin,0.7806,0.0392
 Heavy export damage (50%),pigiron,0.6383,0.0773
 Heavy export damage (50%),pulp,1.1205,0.1689
 No export damage,coffee,1.0722,0.3237
