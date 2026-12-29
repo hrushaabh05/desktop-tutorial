@@ -2,6 +2,7 @@
 import unittest
 import numpy as np
 import simulate as s
+import simulate_cuba as cu
 
 N, P = 20_000, s.load()
 med = lambda r, i, m="commodity": float(np.median(r[i][m]))
@@ -28,6 +29,20 @@ class Model(unittest.TestCase):
     def test_medians_stable_across_seeds(self):
         a, b = s.run(P, "continent", "m3", 100_000, 1), s.run(P, "continent", "m3", 100_000, 2)
         for p in P: self.assertAlmostEqual(med(a, p["id"]), med(b, p["id"]), delta=.03)
+
+class Cuba(unittest.TestCase):
+    m = staticmethod(lambda sc, i, **k: float(np.median(cu.run(sc, "m3", N, 3, **k)[i])))
+    def test_open_lanes_mean_small_changes(self):
+        for i, *_ in cu.ITEMS:
+            if i != "cigars": self.assertLess(abs(self.m("open", i)), .05, i)
+    def test_goods_stuck_at_home_get_cheaper_there(self):
+        self.assertLess(self.m("shut", "natgas"), 0); self.assertGreater(self.m("shut", "lng"), 0)
+    def test_no_stuck_oil_means_gasoline_follows_world_price(self):
+        self.assertGreater(self.m("shut", "gasoline", trapped=0), 0)
+        self.assertLess(self.m("shut", "gasoline", trapped=1), 0)
+    def test_every_item_is_simulated(self):
+        r = cu.run("open", "m12", 100, 1)
+        self.assertEqual(set(r) - {"_D"}, {i[0] for i in cu.ITEMS})
 
 if __name__ == "__main__":
     unittest.main()

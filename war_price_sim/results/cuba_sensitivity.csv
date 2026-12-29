@@ -1,0 +1,6 @@
+case,oil,gasoline,sflgas,natgas,lng
+Base case,0.3058,-0.0242,0.3527,-0.1082,0.2549
+Elasticities halved,0.5403,-0.0651,0.8757,-0.2047,0.5747
+Elasticities doubled,0.1971,-0.0029,0.1808,-0.0557,0.1202
+Little gets stuck at home,0.3067,0.108,0.5086,-0.108,0.256
+Nearly all gets stuck at home,0.3067,-0.1366,0.2351,-0.108,0.256

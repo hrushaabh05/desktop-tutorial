@@ -6,6 +6,7 @@ It is a hypothetical scenario tool, not a forecast.
 ```
 python3 simulate.py                      # 100,000 draws, about 4 seconds; needs only numpy
 python3 simulate.py --draws 20000 --seed 1
+python3 simulate_cuba.py                 # war on Cuba instead
 python3 -m unittest test_simulate
 ```
 
@@ -13,6 +14,8 @@ python3 -m unittest test_simulate
 |---|---|
 | `build_inputs.py` | Every product assumption with its source. Edit here, then rerun it to rewrite `products.csv` |
 | `simulate.py` | The model. War scenarios and time horizons are at the top |
+| `simulate_cuba.py` | The Cuba model, with its inputs and sources at the top |
+| `results/cuba_*.csv` | Cuba results, and how they change with the assumptions |
 | `results/summary.csv` | Medians, ranges and probabilities by scenario, horizon, product and price type |
 | `results/sensitivity.csv` | Median results when one assumption changes |
 | `results/backtest.csv` | The model against the 1990 and 2026 oil shocks |
@@ -35,3 +38,14 @@ There is no probability attached to any of them.
   US since the January 2026 intervention.
 - **Left out:** retaliation, third-party sanctions, price controls, deep recession, exchange rates, harvest seasons, and
   any product without a clear South American supply link.
+
+## Cuba
+
+Cuba needs a different model. The US embargo means almost no Cuban goods reach the US, and Cuba's main nickel and
+cobalt operation (Moa) halted in June 2026. The exposure is US Gulf trade passing through the Straits of Florida and
+the Yucatan Channel. `simulate_cuba.py` runs three assumed outcomes: lanes stay open, ships harassed, lanes mostly shut.
+
+- Goods stuck in the Gulf get dearer abroad and cheaper at home, so several US prices fall.
+- The sign of the US average gasoline result depends on how cut off the US market becomes. That is an assumption.
+- How much shipping is lost in each outcome is assumed, not estimated from data.
+- Left out: Cuban strikes on US ports or refineries, closed airspace, cruises, travel and refugee costs.

@@ -1,0 +1,85 @@
+scenario,horizon,id,item,where,grade,why,p_fall,p5,p25,p50,p75,p95,mean,p_up10,p_up25,p_double
+open,m3,cigars,Cuban cigars,abroad,C,Blockade stops exports. Not legal to sell in the US,0.0,0.19,0.3206,0.4683,0.6964,1.2916,0.5742,0.9981,0.8713,0.1045
+open,m3,lng,Liquefied natural gas,abroad,B,US Gulf cargoes delayed,0.0,0.0004,0.001,0.0019,0.0035,0.0083,0.0028,0.0,0.0,0.0
+open,m3,oil,"Crude oil, world price",abroad,B,"US Gulf exports delayed, plus a fear premium",0.0,0.0032,0.0067,0.0106,0.016,0.0269,0.0122,0.0,0.0,0.0
+open,m3,sflgas,"Gasoline, southeast Florida",us,B,Fuel arrives by sea through the Straits,0.0011,0.0024,0.0042,0.0062,0.009,0.0155,0.0073,0.0,0.0,0.0
+open,m3,bananas,Bananas,us,C,Many land at Gulf and Florida ports,0.0,0.0024,0.0039,0.0055,0.0077,0.0126,0.0063,0.0,0.0,0.0
+open,m3,coffee,Ground coffee,us,C,"Beans land at New Orleans, Houston and Florida",0.0,0.0004,0.0007,0.001,0.0014,0.0025,0.0012,0.0,0.0,0.0
+open,m3,goods,Imported goods in containers,us,C,"Freight and insurance cost, Gulf share only",0.0,0.0003,0.0004,0.0006,0.0008,0.0014,0.0007,0.0,0.0,0.0
+open,m3,nickel,Nickel,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.002,0.0029,0.0039,0.0051,0.0076,0.0042,0.0,0.0,0.0
+open,m3,cobalt,Cobalt,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.002,0.0029,0.0039,0.0051,0.0076,0.0042,0.0,0.0,0.0
+open,m3,gasoline,"Gasoline, US average",us,C,Dearer world oil against fuel stuck at home,0.2132,-0.0019,0.0002,0.0013,0.003,0.0067,0.0017,0.0,0.0,0.0
+open,m3,chicken,Chicken,us,B,"Sales to Cuba end, leaving slightly more at home",1.0,-0.0174,-0.0117,-0.0089,-0.0068,-0.0045,-0.0097,0.0,0.0,0.0
+open,m3,corn,"Corn, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0016,-0.0006,-0.0003,-0.0002,-0.0001,-0.0005,0.0,0.0,0.0
+open,m3,soy,"Soybeans, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0033,-0.0013,-0.0007,-0.0003,-0.0001,-0.0011,0.0,0.0,0.0
+open,m3,natgas,"Natural gas, US",us,B,"LNG exports delayed, leaving more at home",1.0,-0.0044,-0.0019,-0.001,-0.0006,-0.0002,-0.0015,0.0,0.0,0.0
+open,m12,cigars,Cuban cigars,abroad,C,Blockade stops exports. Not legal to sell in the US,0.0,0.2192,0.3536,0.4956,0.7065,1.2272,0.583,0.9993,0.916,0.0965
+open,m12,lng,Liquefied natural gas,abroad,B,US Gulf cargoes delayed,0.0,0.0001,0.0002,0.0003,0.0005,0.0012,0.0004,0.0,0.0,0.0
+open,m12,oil,"Crude oil, world price",abroad,B,"US Gulf exports delayed, plus a fear premium",0.0,0.0008,0.0017,0.0028,0.0044,0.0075,0.0033,0.0,0.0,0.0
+open,m12,sflgas,"Gasoline, southeast Florida",us,B,Fuel arrives by sea through the Straits,0.0001,0.0008,0.0013,0.0018,0.0025,0.004,0.002,0.0,0.0,0.0
+open,m12,bananas,Bananas,us,C,Many land at Gulf and Florida ports,0.0,0.0009,0.0015,0.0021,0.0029,0.0048,0.0024,0.0,0.0,0.0
+open,m12,coffee,Ground coffee,us,C,"Beans land at New Orleans, Houston and Florida",0.0,0.0001,0.0002,0.0003,0.0005,0.0007,0.0004,0.0,0.0,0.0
+open,m12,goods,Imported goods in containers,us,C,"Freight and insurance cost, Gulf share only",0.0,0.0001,0.0002,0.0002,0.0003,0.0005,0.0003,0.0,0.0,0.0
+open,m12,nickel,Nickel,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.001,0.0015,0.0019,0.0026,0.0038,0.0021,0.0,0.0,0.0
+open,m12,cobalt,Cobalt,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.001,0.0015,0.0019,0.0025,0.0038,0.0021,0.0,0.0,0.0
+open,m12,gasoline,"Gasoline, US average",us,C,Dearer world oil against fuel stuck at home,0.1129,-0.0002,0.0002,0.0005,0.0009,0.002,0.0006,0.0,0.0,0.0
+open,m12,chicken,Chicken,us,B,"Sales to Cuba end, leaving slightly more at home",1.0,-0.0087,-0.0059,-0.0045,-0.0034,-0.0023,-0.0048,0.0,0.0,0.0
+open,m12,corn,"Corn, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0002,-0.0001,-0.0,-0.0,-0.0,-0.0001,0.0,0.0,0.0
+open,m12,soy,"Soybeans, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0005,-0.0002,-0.0001,-0.0001,-0.0,-0.0002,0.0,0.0,0.0
+open,m12,natgas,"Natural gas, US",us,B,"LNG exports delayed, leaving more at home",1.0,-0.0007,-0.0003,-0.0002,-0.0001,-0.0,-0.0002,0.0,0.0,0.0
+harassed,m3,cigars,Cuban cigars,abroad,C,Blockade stops exports. Not legal to sell in the US,0.0,0.19,0.3206,0.4683,0.6964,1.2916,0.5742,0.9981,0.8713,0.1045
+harassed,m3,lng,Liquefied natural gas,abroad,B,US Gulf cargoes delayed,0.0,0.0108,0.0253,0.0457,0.0816,0.1856,0.0655,0.1805,0.0225,0.0002
+harassed,m3,oil,"Crude oil, world price",abroad,B,"US Gulf exports delayed, plus a fear premium",0.0,0.0276,0.0517,0.0776,0.1141,0.197,0.0907,0.3295,0.0198,0.0
+harassed,m3,sflgas,"Gasoline, southeast Florida",us,B,Fuel arrives by sea through the Straits,0.0092,0.0146,0.0358,0.0607,0.1041,0.2391,0.0865,0.2657,0.0453,0.0009
+harassed,m3,bananas,Bananas,us,C,Many land at Gulf and Florida ports,0.0,0.0138,0.0229,0.0329,0.0472,0.0802,0.0381,0.0198,0.0001,0.0
+harassed,m3,coffee,Ground coffee,us,C,"Beans land at New Orleans, Houston and Florida",0.0,0.0034,0.0063,0.0098,0.0155,0.0304,0.0125,0.0005,0.0,0.0
+harassed,m3,goods,Imported goods in containers,us,C,"Freight and insurance cost, Gulf share only",0.0,0.0015,0.0025,0.0035,0.005,0.0084,0.0041,0.0,0.0,0.0
+harassed,m3,nickel,Nickel,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.002,0.0029,0.0039,0.0051,0.0076,0.0042,0.0,0.0,0.0
+harassed,m3,cobalt,Cobalt,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.002,0.0029,0.0039,0.0051,0.0076,0.0042,0.0,0.0,0.0
+harassed,m3,gasoline,"Gasoline, US average",us,C,Dearer world oil against fuel stuck at home,0.5492,-0.0564,-0.0169,-0.0021,0.0092,0.0304,-0.0062,0.0006,0.0,0.0
+harassed,m3,chicken,Chicken,us,B,"Sales to Cuba end, leaving slightly more at home",1.0,-0.0174,-0.0117,-0.0089,-0.0068,-0.0045,-0.0097,0.0,0.0,0.0
+harassed,m3,corn,"Corn, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0316,-0.0139,-0.0076,-0.004,-0.0016,-0.011,0.0,0.0,0.0
+harassed,m3,soy,"Soybeans, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0637,-0.0283,-0.0155,-0.0082,-0.0033,-0.0222,0.0,0.0,0.0
+harassed,m3,natgas,"Natural gas, US",us,B,"LNG exports delayed, leaving more at home",1.0,-0.0852,-0.0408,-0.0236,-0.0134,-0.0058,-0.0317,0.0,0.0,0.0
+harassed,m12,cigars,Cuban cigars,abroad,C,Blockade stops exports. Not legal to sell in the US,0.0,0.2192,0.3536,0.4956,0.7065,1.2272,0.583,0.9993,0.916,0.0965
+harassed,m12,lng,Liquefied natural gas,abroad,B,US Gulf cargoes delayed,0.0,0.0016,0.0037,0.0067,0.0121,0.0282,0.0098,0.0008,0.0,0.0
+harassed,m12,oil,"Crude oil, world price",abroad,B,"US Gulf exports delayed, plus a fear premium",0.0,0.0058,0.0113,0.017,0.025,0.0413,0.0195,0.0004,0.0,0.0
+harassed,m12,sflgas,"Gasoline, southeast Florida",us,B,Fuel arrives by sea through the Straits,0.0045,0.0041,0.0082,0.0126,0.0195,0.0382,0.0158,0.002,0.0,0.0
+harassed,m12,bananas,Bananas,us,C,Many land at Gulf and Florida ports,0.0,0.0046,0.0076,0.0107,0.015,0.0247,0.0121,0.0,0.0,0.0
+harassed,m12,coffee,Ground coffee,us,C,"Beans land at New Orleans, Houston and Florida",0.0,0.0009,0.0015,0.0023,0.0034,0.0062,0.0028,0.0,0.0,0.0
+harassed,m12,goods,Imported goods in containers,us,C,"Freight and insurance cost, Gulf share only",0.0,0.0005,0.0008,0.0012,0.0016,0.0026,0.0013,0.0,0.0,0.0
+harassed,m12,nickel,Nickel,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.001,0.0015,0.0019,0.0026,0.0038,0.0021,0.0,0.0,0.0
+harassed,m12,cobalt,Cobalt,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.001,0.0015,0.0019,0.0025,0.0038,0.0021,0.0,0.0,0.0
+harassed,m12,gasoline,"Gasoline, US average",us,C,Dearer world oil against fuel stuck at home,0.4201,-0.0091,-0.0018,0.0007,0.0031,0.0082,0.0003,0.0,0.0,0.0
+harassed,m12,chicken,Chicken,us,B,"Sales to Cuba end, leaving slightly more at home",1.0,-0.0087,-0.0059,-0.0045,-0.0034,-0.0023,-0.0048,0.0,0.0,0.0
+harassed,m12,corn,"Corn, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0053,-0.0022,-0.0012,-0.0006,-0.0002,-0.0018,0.0,0.0,0.0
+harassed,m12,soy,"Soybeans, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0109,-0.0045,-0.0024,-0.0012,-0.0005,-0.0036,0.0,0.0,0.0
+harassed,m12,natgas,"Natural gas, US",us,B,"LNG exports delayed, leaving more at home",1.0,-0.0147,-0.0065,-0.0036,-0.002,-0.0008,-0.0052,0.0,0.0,0.0
+shut,m3,cigars,Cuban cigars,abroad,C,Blockade stops exports. Not legal to sell in the US,0.0,0.19,0.3206,0.4683,0.6964,1.2916,0.5742,0.9981,0.8713,0.1045
+shut,m3,lng,Liquefied natural gas,abroad,B,US Gulf cargoes delayed,0.0,0.07,0.1521,0.2549,0.4166,0.8359,0.3308,0.8868,0.5102,0.0292
+shut,m3,oil,"Crude oil, world price",abroad,B,"US Gulf exports delayed, plus a fear premium",0.0,0.1163,0.2083,0.3058,0.4437,0.7536,0.3545,0.9701,0.638,0.0157
+shut,m3,sflgas,"Gasoline, southeast Florida",us,B,Fuel arrives by sea through the Straits,0.0041,0.0773,0.1966,0.3527,0.6368,1.6013,0.5548,0.9187,0.6555,0.1219
+shut,m3,bananas,Bananas,us,C,Many land at Gulf and Florida ports,0.0,0.0473,0.0797,0.1143,0.1622,0.265,0.1298,0.5992,0.0625,0.0
+shut,m3,coffee,Ground coffee,us,C,"Beans land at New Orleans, Houston and Florida",0.0,0.0151,0.0284,0.0433,0.0646,0.1128,0.0511,0.0764,0.0012,0.0
+shut,m3,goods,Imported goods in containers,us,C,"Freight and insurance cost, Gulf share only",0.0,0.0051,0.0084,0.0117,0.016,0.0247,0.0129,0.0,0.0,0.0
+shut,m3,nickel,Nickel,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.002,0.0029,0.0039,0.0051,0.0076,0.0042,0.0,0.0,0.0
+shut,m3,cobalt,Cobalt,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.002,0.0029,0.0039,0.0051,0.0076,0.0042,0.0,0.0,0.0
+shut,m3,gasoline,"Gasoline, US average",us,C,Dearer world oil against fuel stuck at home,0.6392,-0.1772,-0.078,-0.0242,0.021,0.0972,-0.0302,0.0472,0.0027,0.0
+shut,m3,chicken,Chicken,us,B,"Sales to Cuba end, leaving slightly more at home",1.0,-0.0174,-0.0117,-0.0089,-0.0068,-0.0045,-0.0097,0.0,0.0,0.0
+shut,m3,corn,"Corn, US farm price",us,C,Gulf grain exports delayed,1.0,-0.1064,-0.0581,-0.0361,-0.0213,-0.0095,-0.0442,0.0,0.0,0.0
+shut,m3,soy,"Soybeans, US farm price",us,C,Gulf grain exports delayed,1.0,-0.2023,-0.1134,-0.0714,-0.0428,-0.0193,-0.086,0.0,0.0,0.0
+shut,m3,natgas,"Natural gas, US",us,B,"LNG exports delayed, leaving more at home",1.0,-0.2564,-0.1587,-0.1082,-0.0703,-0.0349,-0.122,0.0,0.0,0.0
+shut,m12,cigars,Cuban cigars,abroad,C,Blockade stops exports. Not legal to sell in the US,0.0,0.2192,0.3536,0.4956,0.7065,1.2272,0.583,0.9993,0.916,0.0965
+shut,m12,lng,Liquefied natural gas,abroad,B,US Gulf cargoes delayed,0.0,0.0083,0.0192,0.0341,0.0596,0.1282,0.0469,0.0926,0.0058,0.0
+shut,m12,oil,"Crude oil, world price",abroad,B,"US Gulf exports delayed, plus a fear premium",0.0,0.0208,0.0386,0.0573,0.0832,0.139,0.0658,0.1549,0.003,0.0
+shut,m12,sflgas,"Gasoline, southeast Florida",us,B,Fuel arrives by sea through the Straits,0.0071,0.013,0.0296,0.0486,0.0803,0.1712,0.065,0.1669,0.017,0.0001
+shut,m12,bananas,Bananas,us,C,Many land at Gulf and Florida ports,0.0,0.0137,0.0226,0.032,0.0452,0.0743,0.0364,0.0127,0.0,0.0
+shut,m12,coffee,Ground coffee,us,C,"Beans land at New Orleans, Houston and Florida",0.0,0.0031,0.0056,0.0084,0.0127,0.0233,0.0102,0.0001,0.0,0.0
+shut,m12,goods,Imported goods in containers,us,C,"Freight and insurance cost, Gulf share only",0.0,0.0015,0.0024,0.0034,0.0048,0.0078,0.0039,0.0,0.0,0.0
+shut,m12,nickel,Nickel,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.001,0.0015,0.0019,0.0026,0.0038,0.0021,0.0,0.0,0.0
+shut,m12,cobalt,Cobalt,both,A,Cuba is under 1% of supply and mostly stopped already,0.0,0.001,0.0015,0.0019,0.0025,0.0038,0.0021,0.0,0.0,0.0
+shut,m12,gasoline,"Gasoline, US average",us,C,Dearer world oil against fuel stuck at home,0.5457,-0.0404,-0.0123,-0.0014,0.007,0.0226,-0.0042,0.0001,0.0,0.0
+shut,m12,chicken,Chicken,us,B,"Sales to Cuba end, leaving slightly more at home",1.0,-0.0087,-0.0059,-0.0045,-0.0034,-0.0023,-0.0048,0.0,0.0,0.0
+shut,m12,corn,"Corn, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0224,-0.0102,-0.0057,-0.0031,-0.0012,-0.008,0.0,0.0,0.0
+shut,m12,soy,"Soybeans, US farm price",us,C,Gulf grain exports delayed,1.0,-0.0451,-0.0207,-0.0116,-0.0062,-0.0025,-0.0161,0.0,0.0,0.0
+shut,m12,natgas,"Natural gas, US",us,B,"LNG exports delayed, leaving more at home",1.0,-0.0603,-0.0299,-0.0177,-0.0101,-0.0044,-0.0231,0.0,0.0,0.0
