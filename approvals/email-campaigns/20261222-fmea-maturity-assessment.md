@@ -132,3 +132,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): send date moved per Director so marketing never clashes with greetings (no marketing email within 3 days of a greeting email).
 - **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.
 - **2026-12-22** (coordinator): PAUSED at the Director's request. Nothing goes out until the Director resumes it.
+- **2027-01-01** (coordinator): at the Director's request, built n8n workflows "Syselec FMEA emailer (md@syselec.net)" and "Syselec unsubscribe" (unpublished, nothing sent). Manual start, test mode on, sends only from md@syselec.net (stops otherwise), reads the opted-in tabs read-only, skips unsubscribed/already-sent/blocked, 100 per run. Campaign status here is still PAUSED until the Director approves.
