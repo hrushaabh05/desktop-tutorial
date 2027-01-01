@@ -24,7 +24,8 @@ marketing. **Every outgoing message needs approval from a human before it goes o
 
 Workflows: `/inbox-run`, `/marketing-plan`, `/approvals`.
 
-> **⏸ ALL MARKETING CAMPAIGNS ARE PAUSED** (Director, 22 Dec 2026). Do not draft, revise, schedule or
+> **⏸ ALL MARKETING CAMPAIGNS ARE PAUSED** (Director, 22 Dec 2026), **except the FMEA Maturity Assessment email**
+> (approved 1 Jan 2027; FMEA list only, sent by a human through the n8n workflow from md@syselec.net). Do not draft, revise, schedule or
 > prepare any marketing email or product post, and don't move paused items' dates, until the Director
 > says to resume. Festival greetings, inbox triage and replies continue as normal.
 

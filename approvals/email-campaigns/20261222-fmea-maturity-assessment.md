@@ -1,7 +1,7 @@
 ---
 id: 20261222-fmea-maturity-assessment
 type: email-campaign
-status: PAUSED   # paused by the Director, 22 Dec 2026. Do not send, publish or revise until the Director resumes it.
+status: APPROVED   # approved by the Director, 1 Jan 2027 (FMEA list only, via n8n from md@syselec.net). Other campaigns stay PAUSED.
 created_by: email-marketer
 created: 2026-12-22
 channel: hubspot-email
@@ -133,3 +133,4 @@ Reply UNSUBSCRIBE to stop.
 - **2026-12-22** (coordinator): designed HTML version added (brand colours, interactive choices) at the Director's request.
 - **2026-12-22** (coordinator): PAUSED at the Director's request. Nothing goes out until the Director resumes it.
 - **2027-01-01** (coordinator): at the Director's request, built n8n workflows "Syselec FMEA emailer (md@syselec.net)" and "Syselec unsubscribe" (unpublished, nothing sent). Manual start, test mode on, sends only from md@syselec.net (stops otherwise), reads the opted-in tabs read-only, skips unsubscribed/already-sent/blocked, 100 per run. Campaign status here is still PAUSED until the Director approves.
+- **2027-01-01** (Director): APPROVED. Send to the FMEA tab only (570), from md@syselec.net via the n8n workflow, on 4–10 Jan (clear of the Makar Sankranti greeting window, 11–17 Jan). Unsubscribe workflow published. Test email received at md@syselec.net.

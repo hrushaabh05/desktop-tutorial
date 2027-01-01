@@ -1,7 +1,7 @@
 # Approval digest: Syselec Technologies (md@syselec.net)
 
 
-> **⏸ ALL MARKETING CAMPAIGNS PAUSED** (Director, 22 Dec 2026): the 4 campaign emails (simulator, hot-line, FMEA, SF6) and the 5 product social posts.
+> **⏸ ALL MARKETING CAMPAIGNS PAUSED** (Director, 22 Dec 2026): the simulator, hot-line and SF6 campaign emails and the 5 product social posts. **FMEA email APPROVED 1 Jan 2027** (FMEA list, 570, send 4–10 Jan via n8n from md@syselec.net).
 > Nothing in the campaign and social sections below goes out. Lists and designs are kept, so they can be resumed later.
 > **Still active:** the Christmas (24 Dec) and New Year (31 Dec) greetings.
 
